@@ -1,0 +1,41 @@
+institution,unit,entries,unique,included,excluded,unresolved
+kuleuven,"Art & Technology, Brussels",1,1,0,0,1
+kuleuven,Computer Science,10,10,0,10,0
+kuleuven,"Computer Science, Kulak Kortrijk Campus",2,2,2,0,0
+kuleuven,"Computer Security and Industrial Cryptography (COSIC), Diepenbeek Campus",2,2,1,0,1
+kuleuven,"Computer Security and Industrial Cryptography (COSIC), Leuven (Arenberg)",7,7,7,0,0
+kuleuven,"Declarative Languages and Artificial Intelligence (DTAI), Bruges Campus",1,1,1,0,0
+kuleuven,"Declarative Languages and Artificial Intelligence (DTAI), De Nayer (Sint-Katelijne-Waver) Campus",2,2,2,0,0
+kuleuven,"Declarative Languages and Artificial Intelligence (DTAI), Diepenbeek Campus",1,1,1,0,0
+kuleuven,"Declarative Languages and Artificial Intelligence (DTAI), Geel Campus",1,1,1,0,0
+kuleuven,"Declarative Languages and Artificial Intelligence (DTAI), Leuven (Arenberg)",9,9,9,0,0
+kuleuven,"Distributed and Secure Software (DistriNet), Bruges Campus",2,2,2,0,0
+kuleuven,"Distributed and Secure Software (DistriNet), Diepenbeek Campus",1,1,1,0,0
+kuleuven,"Distributed and Secure Software (DistriNet), Ghent and Aalst Campuses",2,2,2,0,0
+kuleuven,"Distributed and Secure Software (DistriNet), Group T Leuven Campus",2,2,2,0,0
+kuleuven,"Distributed and Secure Software (DistriNet), Leuven (Arenberg)",10,10,10,0,0
+kuleuven,"Dynamical Systems, Signal Processing and Data Analytics (STADIUS), Leuven (Arenberg)",2,2,2,0,0
+kuleuven,Engineering Science,2,2,0,0,2
+kuleuven,"Human-Computer Interaction (HCI), Group T Leuven Campus",3,3,3,0,0
+kuleuven,"Human-Computer Interaction (HCI), Leuven (Arenberg)",4,4,4,0,0
+kuleuven,"Numerical Analysis and Applied Mathematics (NUMA), Geel Campus",1,1,1,0,0
+kuleuven,"Numerical Analysis and Applied Mathematics (NUMA), Ghent and Aalst Campuses",2,2,2,0,0
+kuleuven,"Numerical Analysis and Applied Mathematics (NUMA), Leuven (Arenberg)",14,14,11,0,3
+kuleuven,"Processing Speech and Images (PSI), De Nayer (Sint-Katelijne-Waver) Campus",2,2,2,0,0
+kuleuven,"Processing Speech and Images (PSI), Leuven (Arenberg)",5,5,5,0,0
+kuleuven,"Waves: Core Research and Engineering (WaveCore), Leuven (Arenberg)",1,1,1,0,0
+uantwerp,Computer Science,121,121,16,96,9
+uantwerp,Electronics & ICT,120,120,7,103,10
+ugent,ELIS / CSL,9,9,4,0,5
+ugent,ELIS / Foundations,9,9,0,0,9
+ugent,ELIS / IDLab,21,21,18,0,3
+ugent,IDLab (INTEC / ELIS),52,52,24,0,28
+ugent,WINST,11,11,10,0,1
+uhasselt,ACSL,48,48,11,37,0
+uhasselt,DINCOMP,25,25,5,20,0
+uhasselt,Digital Future Lab,6,6,5,0,1
+uhasselt,HCIH,7,7,1,6,0
+vub,AI Lab,15,15,11,2,2
+vub,Data Lab,13,13,0,0,13
+vub,SOFT,6,6,6,0,0
+vub,WISE,1,1,1,0,0

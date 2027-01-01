@@ -1,0 +1,102 @@
+venue,stream,booktitles,type,issues,field,theory,kind,icore2026,source,selection
+STOC,conf/stoc,STOC,inproceedings,,Algorithms,1,conference,A*,core2,Core
+FOCS,conf/focs,FOCS,inproceedings,,Algorithms,1,conference,A*,core8,Core
+SODA,conf/soda,SODA,inproceedings,,Algorithms,1,conference,A*,core2,Core
+ICALP,conf/icalp,ICALP,inproceedings,,Algorithms,1,conference,A*,core9,Core
+STACS,conf/stacs,STACS,inproceedings,,Algorithms,1,conference,A,core17,Core
+ESA,conf/esa,ESA,inproceedings,,Algorithms,1,conference,A,core5,Core
+MFCS,conf/mfcs,MFCS,inproceedings,,Algorithms,1,conference,B,core16,Core
+CCC,conf/coco,CCC,inproceedings,,Algorithms,1,conference,A,core6,Core
+ITCS,conf/innovations,ITCS,inproceedings,,Algorithms,1,conference,A,core9,Core
+LICS,conf/lics,LICS,inproceedings,,Logic,1,conference,A*,core8,Core
+CSL,conf/csl,CSL,inproceedings,,Logic,1,conference,B,core2,Core
+FoSSaCS,conf/fossacs,FoSSaCS,inproceedings,,Logic,1,conference,B,core5,Core
+POPL,conf/popl,POPL,inproceedings,,Logic,1,conference,A*,core2,Core
+DLT,conf/dlt,DLT,inproceedings,,Logic,1,conference,C,core4,Specialist
+FSTTCS,conf/fsttcs,FSTTCS,inproceedings,,Logic,1,conference,,,Core
+CiE,conf/cie,CiE,inproceedings,,Logic,1,conference,C,core3,Specialist
+CAV,conf/cav,CAV,inproceedings,,Verification,1,conference,A*,core3,Core
+CONCUR,conf/concur,CONCUR,inproceedings,,Verification,1,conference,B,core11,Core
+TACAS,conf/tacas,TACAS,inproceedings,,Verification,1,conference,A,core20,Core
+ATVA,conf/atva,ATVA,inproceedings,,Verification,1,conference,B,core16,Specialist
+FM,conf/fm,FM,inproceedings,,Verification,1,conference,B,core16,Specialist
+FMCAD,conf/fmcad,FMCAD,inproceedings,,Verification,1,conference,B,core5,Specialist
+PODS,conf/pods,PODS,inproceedings,,Database theory,1,conference,A*,coreall,Core
+ICDT,conf/icdt,ICDT,inproceedings,,Database theory,1,conference,A,core11,Core
+CRYPTO,conf/crypto,CRYPTO,inproceedings,,Cryptography,1,conference,A*,core2,Core
+EUROCRYPT,conf/eurocrypt,EUROCRYPT,inproceedings,,Cryptography,1,conference,A*,core15,Core
+ASIACRYPT,conf/asiacrypt,ASIACRYPT,inproceedings,,Cryptography,1,conference,A,core15,Core
+TCC,conf/tcc,TCC|TCC (A1)|TCC (A2)|TCC (B1)|TCC (B2),inproceedings,,Cryptography,1,conference,B,core19,Core
+EC,conf/sigecom,EC,inproceedings,,Game theory,1,conference,A*,coreall,Core
+SAGT,conf/sagt,SAGT,inproceedings,,Game theory,1,conference,B,core16,Specialist
+AAAI,conf/aaai,AAAI,inproceedings,,AI,0,conference,A*,core18,Core
+IJCAI,conf/ijcai,IJCAI,inproceedings,,AI,0,conference,A*,core15,Core
+KR,conf/kr,KR,inproceedings,,AI,0,conference,A*,core15,Core
+AAMAS,conf/atal,AAMAS,inproceedings,,AI,0,conference,,,Core
+AAMAS,conf/ifaamas,AAMAS,inproceedings,,AI,0,conference,A,core15,Core
+ICML,conf/icml,ICML,inproceedings,,Machine learning,0,conference,A*,core13,Core
+NeurIPS,conf/nips,NeurIPS|NIPS,inproceedings,,Machine learning,0,conference,A*,core2,Core
+ICLR,conf/iclr,ICLR,inproceedings,,Machine learning,0,conference,A*,core13,Core
+KDD,conf/kdd,KDD,inproceedings,,Machine learning,0,conference,A*,coreall,Core
+PKDD,conf/pkdd,ECML/PKDD,inproceedings,,Machine learning,0,conference,A,core5,Core
+CVPR,conf/cvpr,CVPR,inproceedings,,Vision,0,conference,A*,core6,Core
+ICCV,conf/iccv,ICCV,inproceedings,,Vision,0,conference,A*,core6,Core
+ECCV,conf/eccv,ECCV,inproceedings,,Vision,0,conference,A*,core5,Core
+ACL,conf/acl,ACL|ACL/IJCNLP|ACL (Long Papers),inproceedings,,NLP,0,conference,A*,core3,Core
+EMNLP,conf/emnlp,EMNLP|EMNLP/IJCNLP,inproceedings,,NLP,0,conference,A*,core4,Core
+NAACL,conf/naacl,NAACL-HLT|NAACL,inproceedings,,NLP,0,conference,A,core18,Core
+SOSP,conf/sosp,SOSP,inproceedings,,Systems,0,conference,A*,coreall,Core
+OSDI,conf/osdi,OSDI,inproceedings,,Systems,0,conference,A*,core20,Core
+EuroSys,conf/eurosys,EuroSys,inproceedings,,Systems,0,conference,A,core5,Core
+ASPLOS,conf/asplos,ASPLOS,inproceedings,,Systems,0,conference,A*,core2,Core
+SIGMOD,conf/sigmod,SIGMOD Conference,inproceedings,,Databases,0,conference,A*,coreall,Core
+ICDE,conf/icde,ICDE,inproceedings,,Databases,0,conference,A*,core11,Core
+VLDB,conf/vldb,VLDB,inproceedings,,Databases,0,conference,A*,core15,Core
+WWW,conf/www,WWW,inproceedings,,Databases,0,conference,A*,core18,Core
+PLDI,conf/pldi,PLDI,inproceedings,,Programming languages,0,conference,A*,core2,Core
+ICFP,conf/icfp,ICFP,inproceedings,,Programming languages,0,conference,A,core12,Core
+OOPSLA,conf/oopsla,OOPSLA,inproceedings,,Programming languages,0,conference,A,coreall,Core
+ICSE,conf/icse,ICSE,inproceedings,,Software engineering,0,conference,A*,core14,Core
+FSE,conf/sigsoft,ESEC/SIGSOFT FSE|SIGSOFT FSE|FSE,inproceedings,,Software engineering,0,conference,A*,coreall,Core
+ASE,conf/kbse,ASE,inproceedings,,Software engineering,0,conference,A*,core3,Core
+ISSTA,conf/issta,ISSTA,inproceedings,,Software engineering,0,conference,A,core17,Core
+CHI,conf/chi,CHI,inproceedings,,HCI,0,conference,A*,core12,Core
+UIST,conf/uist,UIST,inproceedings,,HCI,0,conference,A*,core2,Core
+CSCW,conf/cscw,CSCW,inproceedings,,HCI,0,conference,A,coreall,Core
+SIGGRAPH,conf/siggraph,SIGGRAPH|SIGGRAPH (Conference Paper Track),inproceedings,,Graphics,0,conference,A*,coreall,Core
+Eurographics,conf/eurographics,Eurographics,inproceedings,,Graphics,0,conference,,,Core
+CCS,conf/ccs,CCS,inproceedings,,Security,0,conference,A*,coreall,Core
+SP,conf/sp,IEEE Symposium on Security and Privacy|SP,inproceedings,,Security,0,conference,A*,core8,Core
+USENIX-Security,conf/uss,USENIX Security Symposium,inproceedings,,Security,0,conference,A*,core20,Core
+NDSS,conf/ndss,NDSS,inproceedings,,Security,0,conference,A*,core20,Core
+SC,conf/sc,SC,inproceedings,,HPC,0,conference,A,core10,Core
+IPDPS,conf/ipps,IPDPS,inproceedings,,HPC,0,conference,A,core7,Core
+HPDC,conf/hpdc,HPDC,inproceedings,,HPC,0,conference,A,coreall,Core
+ISMB,conf/ismb,ISMB,inproceedings,,Bioinformatics,0,conference,A,core9,Core
+RECOMB,conf/recomb,RECOMB,inproceedings,,Bioinformatics,0,conference,B,core11,Core
+WABI,conf/wabi,WABI,inproceedings,,Bioinformatics,0,conference,C,core20,Specialist
+ISCA,conf/isca,ISCA,inproceedings,,Architecture,0,conference,A*,coreall,Core
+MICRO,conf/micro,MICRO,inproceedings,,Architecture,0,conference,A*,core16,Core
+HPCA,conf/hpca,HPCA,inproceedings,,Architecture,0,conference,A*,core16,Core
+SIGCOMM,conf/sigcomm,SIGCOMM,inproceedings,,Networking,0,conference,A*,coreall,Core
+NSDI,conf/nsdi,NSDI,inproceedings,,Networking,0,conference,,,Core
+INFOCOM,conf/infocom,INFOCOM,inproceedings,,Networking,0,conference,A*,core6,Core
+CoNEXT,conf/conext,CoNEXT,inproceedings,,Networking,0,conference,A,coreall,Core
+EMSOFT,conf/emsoft,EMSOFT,inproceedings,,Embedded,0,conference,,,Core
+RTSS,conf/rtss,RTSS,inproceedings,,Embedded,0,conference,A,core19,Core
+DAC,conf/dac,DAC,inproceedings,,Embedded,0,conference,A*,core4,Core
+DATE,conf/date,DATE,inproceedings,,Embedded,0,conference,A,core4,Core
+IEEE-QCE,conf/qce,QCE,inproceedings,,Quantum,0,conference,,,Specialist
+JACM,journals/jacm,,article,,Theory journals,1,journal,,,Variant only
+SICOMP,journals/sicomp,,article,,Theory journals,1,journal,,,Variant only
+LMCS,journals/lmcs,,article,,Theory journals,1,journal,,,Variant only
+TOCL,journals/tocl,,article,,Theory journals,1,journal,,,Variant only
+TALG,journals/talg,,article,,Theory journals,1,journal,,,Variant only
+Information and Computation,journals/iandc,,article,,Theory journals,1,journal,,,Variant only
+Theoretical Computer Science,journals/tcs,,article,,Theory journals,1,journal,,,Variant only
+POPL,journals/pacmpl,,article,POPL,Logic,1,conference,,,Proceedings track
+ICFP,journals/pacmpl,,article,ICFP,Programming languages,0,conference,,,Proceedings track
+OOPSLA,journals/pacmpl,,article,OOPSLA|OOPSLA1|OOPSLA2,Programming languages,0,conference,,,Proceedings track
+VLDB,journals/pvldb,,article,,Databases,0,conference,,,Proceedings track
+CSCW,journals/pacmhci,,article,CSCW|CSCW1|CSCW2,HCI,0,conference,,,Proceedings track
+PODS,journals/pacmmod,,article,2,Database theory,1,conference,,,Proceedings track
