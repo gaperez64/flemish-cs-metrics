@@ -30,8 +30,18 @@ summary{cursor:pointer;font-weight:600}
 details{border-top:1px solid var(--line);padding:15px 0}
 #notice{border-left:4px solid #b45b18;padding:8px 14px;background:#fff2df;font-size:14px}
 #count{font-variant-numeric:tabular-nums}
+#rankings{overflow-anchor:none}
+#head th{white-space:normal;line-height:1.35;vertical-align:bottom;overflow-wrap:normal}
+#head th:first-child{width:7em}
+#head th[title]{cursor:help}
+#outputGuide{border:0;padding:0;margin:0 0 12px;color:var(--accent);font-size:14px}
+#outputGuide dl{max-width:76em;display:grid;grid-template-columns:14em 1fr;gap:12px 24px;color:var(--ink);padding:16px;background:#e6eeea;border-radius:6px}
+#outputGuide dt{font-weight:600}
+#outputGuide dd{margin:0}
 @media(max-width:600px){main{margin-top:1.3rem}td,th{padding:9px}nav{gap:0}button{padding:10px 6px;font-size:14px}}
 @media(max-width:600px){
+  #outputGuide dl{display:block}
+  #outputGuide dd+dt{margin-top:12px}
   #metrics{display:grid;grid-template-columns:repeat(3,1fr);align-items:stretch;margin:8px 0 12px}
   #metrics button{line-height:1.3;padding:10px 4px}
   #body td:nth-child(2){min-width:12em}
