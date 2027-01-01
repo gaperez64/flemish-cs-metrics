@@ -1,0 +1,50 @@
+area,fwo_topics,csrankings_topics,vods_topics,csrankings_groups
+AI,Artificial intelligence,Artificial intelligence,Artificial intelligence (010201),AI
+Algorithms,Theoretical computer science,Algorithms and complexity,Analysis of algorithms and complexity (01020801),Theory
+Architecture,"Architecture, embedded and real-time systems",Computer architecture,Computer system architecture (01020202),Systems
+Automata,Theoretical computer science,Logic and verification,Computational logic and formal languages (01020804),Theory
+Bioinformatics,Bioinformatics,Computational biology and bioinformatics,Bio-informatics (01020701),Interdisciplinary
+CS education tools,,Computer science education,Educational technology (05030503),Interdisciplinary
+Computer science,,,,
+Cryptography,"Security, privacy and cryptography",Cryptography,"Cryptography, privacy and security (01020204)",Theory
+Data mining,Machine learning and data mining,Machine learning,Data mining (01020102),AI
+Database theory,"Databases, the web and information systems|Theoretical computer science",Databases,Database theory (01020503),Systems
+Databases,"Databases, the web and information systems",Databases,Database systems and architectures (01020502),Systems
+Design automation,"Architecture, embedded and real-time systems",Design automation,Electronic design (02080103),Systems
+Distributed systems,"Parallel, distributed and scientific computing",,Distributed systems (01020302),
+Embedded systems,"Architecture, embedded and real-time systems",Embedded and real-time systems,Embedded and real-time systems (01020205),Systems
+Formal methods,"Software, languages and systems|Theoretical computer science",Logic and verification,Computational logic and formal languages (01020804),Theory
+Fuzzy computation,Artificial intelligence,Artificial intelligence,"Neural, evolutionary and fuzzy computation (01020106)",AI
+Graph theory,Theoretical computer science,Algorithms and complexity,Applied discrete mathematics (01020802),Theory
+Graphics,Graphics and visualisation,Computer graphics,Computer graphics (01020901),Interdisciplinary
+HCI,Human-centred computing,Human-computer interaction,Human-computer interaction (01020904),Interdisciplinary
+Health informatics,"Databases, the web and information systems",,Health informatics (01020401),
+High-performance computing,"Parallel, distributed and scientific computing",High-performance computing,High performance computing (01020702),Systems
+Image and video processing,"Speech, language, image and signal processing",,Image processing (01020905),
+Information retrieval,"Databases, the web and information systems",Web and information retrieval,Information retrieval and web search (01020403),AI
+Knowledge representation,Artificial intelligence,Artificial intelligence,Knowledge representation and reasoning (01020103),AI
+Logic,Theoretical computer science,Logic and verification,Computational logic and formal languages (01020804),Theory
+Machine learning,Machine learning and data mining,Machine learning,Machine learning and decision making (01020104),AI
+Mobile computing,"Parallel, distributed and scientific computing",Mobile computing,Mobile technologies (01020304),Systems
+Modelling and simulation,"Parallel, distributed and scientific computing",,Modelling and simulation (01020704),
+Natural language processing,"Speech, language, image and signal processing",Natural language processing,Natural language processing (01020105),AI
+Networking,Computer networks,Computer networks,Networking and communications (01020305),Systems
+Numerical computing,"Parallel, distributed and scientific computing",,Numerical computation (01020705),
+Operating systems,"Software, languages and systems",Operating systems,Operating systems (01020206),Systems
+Performance modelling,"Parallel, distributed and scientific computing",Measurement and performance analysis,Performance modelling (01020207),Systems
+Privacy,"Security, privacy and cryptography",Computer security,"Cryptography, privacy and security (01020204)",Systems
+Process mining,"Databases, the web and information systems|Machine learning and data mining",Machine learning,"Workflow, process and database management (01020507)",AI
+Programming languages,"Software, languages and systems",Programming languages,Programming languages (010206),Systems
+Robotics,Artificial intelligence,Robotics,Adaptive agents and intelligent robotics (01020101),Interdisciplinary
+Scientific computing,"Parallel, distributed and scientific computing",,Scientific computing (010207),
+Security,"Security, privacy and cryptography",Computer security,Computer system security (01020203),Systems
+Software engineering,"Software, languages and systems",Software engineering,Software engineering (01020606),Systems
+Speech processing,"Speech, language, image and signal processing",,Audio and speech computing (02080402),
+Systems,"Software, languages and systems",,System software and middleware (01020208),
+Telecommunications,,,Communications technology (020202),
+Theoretical cryptography,"Security, privacy and cryptography|Theoretical computer science",Cryptography,"Cryptography, privacy and security (01020204)",Theory
+Type theory,"Software, languages and systems|Theoretical computer science",Logic and verification|Programming languages,Programming languages (010206)|Computational logic and formal languages (01020804),Systems|Theory
+Virtual reality,Graphics and visualisation|Human-centred computing,Human-computer interaction|Visualization,Virtual reality and related simulation (01020906),Interdisciplinary
+Vision,"Speech, language, image and signal processing",Computer vision,Computer vision (01020902),AI
+Visualisation,Graphics and visualisation,Visualization,Visual data analysis (01020505),Interdisciplinary
+Web,"Databases, the web and information systems",Web and information retrieval,Web information systems (01020506),AI

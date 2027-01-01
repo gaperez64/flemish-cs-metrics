@@ -80,17 +80,25 @@ details{border-top:1px solid var(--line);padding:15px 0}
   #rankings th{overflow-wrap:anywhere}
   #rankings td:nth-child(2){min-width:7em}
 }
-@media(min-width:1040px){
-  main>.filters{grid-template-columns:.75fr .86fr 1.1fr 1fr 1fr 1.2fr 1.08fr}
-  main>.filters:has(#coreFilter[hidden]){grid-template-columns:repeat(6,1fr)}
+main>.filters label{min-width:0}
+main>.filters select{text-overflow:ellipsis}
+@media(min-width:721px){
+  main>.scores{grid-template-columns:repeat(3,minmax(0,1fr))}
+  main>.scores:has(#coreFilter:not([hidden])),main>.scores:has(#pubFilter:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
+  main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:repeat(5,minmax(0,1fr))}
 }
-@media(min-width:601px) and (max-width:1039px){
-  main>.filters{grid-template-columns:repeat(4,minmax(0,1fr))}
-  main>.filters:has(#coreFilter[hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}
-  main>.filters:has(#coreFilter:not([hidden])) label:has(#query){grid-column:span 2}
+main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr}
+#theoryNote{font-size:14px;border-left:3px solid var(--accent);padding:7px 12px;background:#e6eeea}
+#includeJournals{padding:0 2px;color:var(--accent);border:0;text-decoration:underline;font-weight:600}
+@media(max-width:900px){
+  main>.people{grid-template-columns:repeat(2,minmax(0,1fr))}
+  main>.people label:has(#topic){grid-column:span 2}
+  main>.people label:has(#query){grid-column:span 2}
 }
-@media(max-width:600px){
-  main>.filters:has(#coreFilter:not([hidden])) label:has(#limit){grid-column:span 2}
+@media(max-width:720px){
+  main>.scores{grid-template-columns:repeat(2,minmax(0,1fr))}
+  main>.scores:has(#coreFilter[hidden]):has(#pubFilter[hidden]) label:has(#limit),
+  main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])) label:has(#limit){grid-column:span 2}
 }
 @media(max-width:720px){
   #log table,#papers{display:block}
@@ -113,18 +121,9 @@ details{border-top:1px solid var(--line);padding:15px 0}
 }
 #journalList{line-height:1.75}
 #papers td.journal::before{content:none}
-@media(min-width:1040px){
-  main>.filters:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:.73fr .88fr 1.05fr .92fr 1fr 1fr 1.1fr 1.08fr}
-  main>.filters:has(#pubFilter:not([hidden])):has(#coreFilter[hidden]){grid-template-columns:.75fr .86fr 1.1fr 1fr 1fr 1.2fr 1.08fr}
-}
 @media(min-width:721px){
   .profile .filters:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){max-width:950px;grid-template-columns:2fr 1fr 1.2fr 1fr}
 }
-@media(min-width:601px) and (max-width:1039px){
-  main>.filters:has(#pubFilter:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
-  main>.filters:has(#pubFilter:not([hidden])) label:has(#query){grid-column:auto}
-}
 @media(max-width:600px){
-  main>.filters:has(#pubFilter:not([hidden])) label:has(#limit){grid-column:auto}
   .profile .filters:has(#pubFilter:not([hidden])) #coreFilter{grid-column:span 2}
 }
