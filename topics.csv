@@ -1,5 +1,6 @@
 area,fwo_topics,csrankings_topics,vods_topics,csrankings_groups
 AI,Artificial intelligence,Artificial intelligence,Artificial intelligence (010201),AI
+Algorithmic randomness,Theoretical computer science,,Theoretical computer science (010208),
 Algorithms,Theoretical computer science,Algorithms and complexity,Analysis of algorithms and complexity (01020801),Theory
 Architecture,"Architecture, embedded and real-time systems",Computer architecture,Computer system architecture (01020202),Systems
 Automata,Theoretical computer science,Logic and verification,Computational logic and formal languages (01020804),Theory
@@ -33,6 +34,7 @@ Numerical computing,"Parallel, distributed and scientific computing",,Numerical 
 Operating systems,"Software, languages and systems",Operating systems,Operating systems (01020206),Systems
 Performance modelling,"Parallel, distributed and scientific computing",Measurement and performance analysis,Performance modelling (01020207),Systems
 Privacy,"Security, privacy and cryptography",Computer security,"Cryptography, privacy and security (01020204)",Systems
+Probabilistic reasoning,Artificial intelligence,Artificial intelligence,Knowledge representation and reasoning (01020103),AI
 Process mining,"Databases, the web and information systems|Machine learning and data mining",Machine learning,"Workflow, process and database management (01020507)",AI
 Programming languages,"Software, languages and systems",Programming languages,Programming languages (010206),Systems
 Robotics,Artificial intelligence,Robotics,Adaptive agents and intelligent robotics (01020101),Interdisciplinary
