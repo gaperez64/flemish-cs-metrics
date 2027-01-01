@@ -101,3 +101,13 @@ details{border-top:1px solid var(--line);padding:15px 0}
   #papers td:nth-child(4)::before{content:"CORE "}
   #papers td:last-child::before{content:"Credit "}
 }
+#recordCount{margin-bottom:6px}
+#omissions details{padding:4px 0;border:none;font-size:14px}
+#omissions summary{color:var(--accent)}
+#omissions ul{max-height:40vh;overflow:auto;padding:6px 12px 6px 30px;background:white;border-radius:6px;margin:6px 0}
+#omissions li{margin:8px 0;overflow-wrap:anywhere}
+@media(max-width:720px){
+  #rankings th:last-child{width:20%}
+  #rankings th:nth-child(3){width:25%}
+  select{padding-inline:7px}
+}

@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2022","title":"Effects of Haptic Feedback on User Perception and Performance in Interactive Projected Augmented Reality.","key":"conf/mm/DammeLHBTV22","venue":"IXR@MM","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"The Design of an Ontology-Driven mHealth Behaviour Change Ecosystem to Increase Physical Activity in Adults.","key":"conf/ph/CarlierBPCBT21","venue":"PervasiveHealth","category":"outside","reason":""},{"year":"2020","title":"How do Users interact with Mobile Health Apps?: A Markov Chain Analysis.","key":"conf/ph/HeyseVOBT20","venue":"PervasiveHealth","category":"outside","reason":""},{"year":"2019","title":"Time-to-Birth Prediction Models and the Influence of Expert Opinions.","key":"conf/aime/VandewieleDJOBT19","venue":"AIME","category":"outside","reason":""},{"year":"2019","title":"A Critical Look at Studies Applying Over-Sampling on the TPEHGDB Dataset.","key":"conf/aime/VandewieleDJOBT19a","venue":"AIME","category":"outside","reason":""},{"year":"2019","title":"Exploring New York in 8K: an adaptive tile-based virtual reality video streaming experience.","key":"conf/mmsys/VegaHHBWTP19","venue":"MMSys","category":"outside","reason":""},{"year":"2019","title":"Using a Serious Game to Reduce Stress and Anxiety in Children with Autism Spectrum Disorder.","key":"conf/ph/CarlierPOBT19","venue":"PervasiveHealth","category":"outside","reason":""},{"year":"2019","title":"A personalized Virtual Reality Experience for Relaxation Therapy.","key":"conf/qomex/HeyseJVBT19","venue":"QoMEX","category":"pending","reason":"Short or irregular page range"},{"year":"2019","title":"Contextual Bandit Learning-Based Viewport Prediction for 360 Video.","key":"conf/vr/HeyseVBT19","venue":"VR","category":"pending","reason":"Short or irregular page range"},{"year":"2018","title":"Personalisation of Exercises in VRET.","key":"conf/aaai/HeyseOBT18","venue":"AAAI Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2018","title":"Self-Learning Algorithms for the Personalised Interaction with People with Dementia.","key":"conf/aaai/SteenwinckelBNO18","venue":"AAAI Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2018","title":"Effects of Adaptive Streaming Optimizations on the Perception of 360° Virtual Reality Video.","key":"conf/teletraffic/HeyseVWBT18","venue":"ITC (1)","category":"outside","reason":""},{"year":"2017","title":"Personalized Robotic Intervention Strategy by Using Semantics for People with Dementia in Nursing Homes.","key":"conf/esws/OngenaeBMPNST17","venue":"AnSWeR@ESWC","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Internet of Robotic Things: Context-Aware and Personalized Interventions of Assistive Social Robots (Short Paper).","key":"conf/cloudnet/SimoensMOBPNTEK16","venue":"CloudNet","category":"outside","reason":""},{"year":"2016","title":"Personalized Robot Interactions to Intercept Behavioral Disturbances of People with Dementia.","key":"conf/semweb/OngenaeBNPMEJJS16","venue":"ISWC (Posters & Demos)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"Discovery of the potential role of sensors in a Personal Emergency Response System: What can we learn from a single workshop?","key":"conf/ph/BackereV0EOTJC15","venue":"PervasiveHealth","category":"outside","reason":""},{"year":"2015","title":"Digital Dr. House: A Semantic Alerting Platform for the ICU.","key":"conf/swat4ls/OngenaeGBBDDT15","venue":"SWAT4LS","category":"pending","reason":"Short or irregular page range"},{"year":"2014","title":"Design of a security mechanism for RESTful Web Service communication through mobile clients.","key":"conf/noms/BackereHHHZVDT14","venue":"NOMS","category":"outside","reason":""},{"year":"2014","title":"OCareClouds: improving home care by interconnecting elderly, care networks and their living environments.","key":"conf/ph/AbeeleHBOBVCCGDMT14","venue":"PervasiveHealth","category":"pending","reason":"Short or irregular page range"},{"year":"2014","title":"Interdisciplinary design of a pervasive fall handling system: a case study.","key":"conf/ph/BerghLAEJB14","venue":"PervasiveHealth","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

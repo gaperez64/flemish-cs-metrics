@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"0","full":0,"output_rank":60},"b-up":{"output":"0","full":0,"output_rank":60},"ranked":{"output":"0","full":0,"output_rank":60},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"0","full":0,"output_rank":60},"b-up":{"output":"0","full":0,"output_rank":60},"ranked":{"output":"0","full":0,"output_rank":60},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2025","title":"PrintTalk: A Language for Constraint-Based 3D Modelling.","key":"conf/cp/JacobsMN25","venue":"CP","category":"outside","reason":""},{"year":"2024","title":"A Virtual Machine for Higher-Order Reactors.","key":"conf/programming/OeyenNM24","venue":"Programming","category":"pending","reason":"Pagination absent or unclear"},{"year":"2023","title":"MODINF: Exploiting Reified Computational Dependencies for Information Flow Analysis.","key":"conf/enase/PlasNMR23","venue":"ENASE","category":"outside","reason":""},{"year":"2023","title":"VariMod: A Structured Approach to Variability in 3D Modelling.","key":"conf/splc/JacobsNM23","venue":"SPLC (A)","category":"outside","reason":""},{"year":"2023","title":"Brigadier: A Datalog-based IAST framework for Node.js Applications.","key":"conf/wcre/PupoNB23","venue":"SANER","category":"outside","reason":""},{"year":"2022","title":"COAST: A Conflict-free Replicated Abstract Syntax Tree.","key":"conf/icsoft/MunstersPN22","venue":"ICSOFT","category":"outside","reason":""},{"year":"2022","title":"FLOREnce: A Hybrid Logic-Functional Reactive Programming Language.","key":"conf/oopsla/VerreRNM22","venue":"REBLS@SPLASH","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"PrintTalk: a constraint-based imperative DSL for 3D printing.","key":"conf/oopsla/JacobsNTM21","venue":"DSM@SPLASH","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"Effect-Driven Flow Analysis.","key":"conf/vmcai/NicolaySMR19","venue":"VMCAI","category":"outside","reason":""},{"year":"2019","title":"GUARDIAML: Machine Learning-Assisted Dynamic Information Flow Control.","key":"conf/wcre/PupoNENRB19","venue":"SANER","category":"outside","reason":""},{"year":"2018","title":"Building IoT Systems Using Distributed First-Class Reactive Programming.","key":"conf/cloudcom/TroyerNM18","venue":"CloudCom","category":"outside","reason":""},{"year":"2018","title":"GUARDIA: specification and enforcement of javascript security policies without VM modifications.","key":"conf/pppj/PupoNB18","venue":"ManLang","category":"outside","reason":""},{"year":"2018","title":"Practical Information Flow Control for Web Applications.","key":"conf/rv/PupoCNRB18","venue":"RV","category":"outside","reason":""},{"year":"2017","title":"Mailbox Abstractions for Static Analysis of Actor Programs.","key":"conf/ecoop/StievenartNMR17","venue":"ECOOP","category":"outside","reason":""},{"year":"2017","title":"Static Taint Analysis of Event-driven Scheme Programs.","key":"conf/els/BleserSNR17","venue":"ELS","category":"outside","reason":""},{"year":"2017","title":"First-class reactive programs for CPS.","key":"conf/oopsla/TroyerNM17","venue":"REBLS@SPLASH","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"Abstractions for Distributed Event-Driven Applications: Position Paper.","key":"conf/programming/TroyerNMS17","venue":"Programming","category":"pending","reason":"Short or irregular page range"},{"year":"2016","title":"Static Detection of User-specified Security Vulnerabilities in Client-side JavaScript.","key":"conf/ccs/NicolaySR16","venue":"PLAS@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"A performant scheme interpreter in asm.js.","key":"conf/sac/EsNSDR16","venue":"SAC","category":"outside","reason":""},{"year":"2016","title":"Building a modular static analysis framework in Scala (tool paper).","key":"conf/scala/StievenartNMR16","venue":"SCALA@SPLASH","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"Poster: Static Analysis of Concurrent Higher-Order Programs.","key":"conf/icse/StievenartNMR15","venue":"ICSE (2)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"A formal foundation for trace-based JIT compilers.","key":"conf/oopsla/VandercammenNMK15","venue":"WODA@SPLASH","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"Detecting concurrency bugs in higher-order programs through abstract interpretation.","key":"conf/ppdp/StievenartNMR15","venue":"PPDP","category":"outside","reason":""},{"year":"2015","title":"Detecting function purity in JavaScript.","key":"conf/scam/NicolayNRM15","venue":"SCAM","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

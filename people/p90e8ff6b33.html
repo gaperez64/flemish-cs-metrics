@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"1/4","full":1,"output_rank":71},"a-up":{"output":"1/4","full":1,"output_rank":79},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"1/4","full":1,"output_rank":54},"astar":{"output":"1/4","full":1,"output_rank":47},"a-up":{"output":"1/4","full":1,"output_rank":52},"b-up":{"output":"1/4","full":1,"output_rank":53},"ranked":{"output":"1/4","full":1,"output_rank":53},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"1/4","full":1,"output_rank":72},"a-up":{"output":"1/4","full":1,"output_rank":80},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"1/4","full":1,"output_rank":50},"astar":{"output":"1/4","full":1,"output_rank":45},"a-up":{"output":"1/4","full":1,"output_rank":49},"b-up":{"output":"1/4","full":1,"output_rank":49},"ranked":{"output":"1/4","full":1,"output_rank":49},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2023","venue":"USENIX-Security","title":"A Bug's Life: Analyzing the Lifecycle and Mitigation Process of Content Security Policy Bugs.","key":"conf/uss/FrankenGDJ23","icore2026":"A*","theory_venue":false,"weight":"1/4"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"1/4","full":1,"output_rank":71},"a-up":{"output":"1/4","full":1,"output_rank":79},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"1/4","full":1,"output_rank":54},"astar":{"output":"1/4","full":1,"output_rank":47},"a-up":{"output":"1/4","full":1,"output_rank":52},"b-up":{"output":"1/4","full":1,"output_rank":53},"ranked":{"output":"1/4","full":1,"output_rank":53},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"1/4","full":1,"output_rank":72},"a-up":{"output":"1/4","full":1,"output_rank":80},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"1/4","full":1,"output_rank":50},"astar":{"output":"1/4","full":1,"output_rank":45},"a-up":{"output":"1/4","full":1,"output_rank":49},"b-up":{"output":"1/4","full":1,"output_rank":49},"ranked":{"output":"1/4","full":1,"output_rank":49},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2023","title":"A Bug's Life: Analyzing the Lifecycle and Mitigation Process of Content Security Policy Bugs.","key":"conf/uss/FrankenGDJ23","venue":"USENIX-Security","icore2026":"A*","theory_venue":false,"weight":"1/4"}],"other":[{"year":"2025","title":"On the Potential of LLMs for Offensive Security: Benchmarks vs. Operational Reality.","key":"conf/acsac/MissottenRMD25","venue":"ACSAC Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2025","title":"From Cluttered to Clustered: Addressing Privacy Threat Explosion through Automated Clustering.","key":"conf/eurosp/BellemansRLSBDJ25","venue":"EuroS&P (Workshops)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2025","title":"One Does Not Simply Score a Website: Evaluating Website Security Scoring Algorithms.","key":"conf/eurosp/VansteenhuysePFD25","venue":"EuroS&P (Workshops)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2025","title":"Partnërka in Crime: Characterizing Deceptive Affiliate Marketing Offers.","key":"conf/pam/PochatBDJML25","venue":"PAM","category":"outside","reason":""},{"year":"2025","title":"Shiny Shells, Rusty Cores: A Crowdsourced Security Evaluation of Integrated Web Browsers.","key":"conf/soups/FrankenCGD25","venue":"SOUPS","category":"outside","reason":""},{"year":"2024","title":"Bad Design Smells in Benchmark NIDS Datasets.","key":"conf/eurosp/FloodEAD24","venue":"EuroS&P","category":"outside","reason":""},{"year":"2024","title":"Evaluating the Impact of Design Decisions on Passive DNS-Based Domain Rankings.","key":"conf/tma/PochatFGTDDJK24","venue":"TMA","category":"outside","reason":""},{"year":"2022","title":"Captcha me if you can: Imitation Games with Reinforcement Learning.","key":"conf/eurosp/TsingenopoulosP22","venue":"EuroS&P","category":"outside","reason":""},{"year":"2022","title":"Position Paper: On Advancing Adversarial Malware Generation Using Dynamic Features.","key":"conf/worma/ShafieiRTDJ22","venue":"WoRMA@AsiaCCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2022","title":"Adaptive Malware Control: Decision-Based Attacks in the Problem Space of Dynamic Analysis.","key":"conf/worma/TsingenopoulosS22","venue":"WoRMA@AsiaCCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2022","title":"Tracking the Evolution of Cookie-based Tracking on Facebook.","key":"conf/wpes/DimovaFPJD22","venue":"WPES@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"Premadoma: an operational solution for DNS registries to prevent malicious domain registrations.","key":"conf/acsac/SpoorenVJJD19","venue":"ACSAC","category":"outside","reason":""},{"year":"2019","title":"Detection of algorithmically generated domain names used by botnets: a dual arms race.","key":"conf/sac/SpoorenPDJJ19","venue":"SAC","category":"outside","reason":""},{"year":"2019","title":"Assessing the Effectiveness of Domain Blacklisting Against Malicious DNS Registrations.","key":"conf/sp/VissersJJD19","venue":"IEEE Symposium on Security and Privacy Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"The relationship between the cost of cybercrime and web security posture: a case study on Belgian companies.","key":"conf/ecsa/ChenVVPHDJ17","venue":"ECSA (Companion)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"Exploring the Ecosystem of Malicious Domain Registrations in the .eu TLD.","key":"conf/raid/VissersSAJJWPJD17","venue":"RAID","category":"outside","reason":""},{"year":"2016","title":"Ensuring endpoint authenticity in WebRTC peer-to-peer communication.","key":"conf/sac/GroefSJPD16","venue":"SAC","category":"outside","reason":""},{"year":"2016","title":"Advanced or Not? A Comparative Study of the Use of Anti-debugging and Anti-VM Techniques in Generic and Targeted Malware.","key":"conf/sec/ChenHDJ16","venue":"SEC","category":"outside","reason":""},{"year":"2016","title":"Longitudinal Study of the Use of Client-side Security Mechanisms on the European Web.","key":"conf/www/ChenDHJ16","venue":"WWW (Companion Volume)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"SecSess: keeping your session tucked away in your browser.","key":"conf/sac/RyckDPJ15","venue":"SAC","category":"outside","reason":""},{"year":"2014","title":"Monkey-in-the-browser: malware and vulnerabilities in augmented browsing script markets.","key":"conf/ccs/AckerNDPJ14","venue":"AsiaCCS","category":"outside","reason":""},{"year":"2014","title":"A Study on Advanced Persistent Threats.","key":"conf/cms/ChenDH14","venue":"Communications and Multimedia Security","category":"outside","reason":""},{"year":"2014","title":"Soundsquatting: Uncovering the Use of Homophones in Domain Squatting.","key":"conf/isw/NikiforakisBDPJ14","venue":"ISC","category":"outside","reason":""},{"year":"2014","title":"Security Analysis of the Chinese Web: How well is it protected?","key":"conf/safeconfig/ChenNDH14","venue":"SafeConfig","category":"outside","reason":""},{"year":"2014","title":"Large-Scale Security Analysis of the Web: Challenges and Findings.","key":"conf/trust/GoethemCNDJ14","venue":"TRUST","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

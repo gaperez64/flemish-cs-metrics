@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2025","title":"Ethical Applications of the Invisible Identity in Wireless Device with Radio Frequency Fingerprint.","key":"conf/goodit/NhemWPB25","venue":"GoodIT","category":"outside","reason":""},{"year":"2025","title":"FlexiPrint: Adaptive Radio Fingerprinting for Length Variability.","key":"conf/jcs/NhemWPB25","venue":"JC&S","category":"outside","reason":""},{"year":"2025","title":"Explainable RFF: Radio Frequency Fingerprint via Spectrogram Analysis.","key":"conf/pimrc/NhemWPB25","venue":"PIMRC","category":"outside","reason":""},{"year":"2025","title":"Label-Efficient Learning for Radio Frequency Fingerprint Identification.","key":"conf/wcnc/NhemDWPOB25","venue":"WCNC","category":"outside","reason":""},{"year":"2024","title":"Harnessing Energy from Transient Temperature Differences Using Phase Change Materials.","key":"conf/6gnet/PoelPBS24","venue":"6GNet","category":"outside","reason":""},{"year":"2024","title":"End-to-End Learning for Length-Invariant Radio Identification.","key":"conf/IEEEants/NhemWPB24","venue":"ANTS","category":"outside","reason":""},{"year":"2024","title":"CSI4Free: GAN-Augmented mmWave CSI for Improved Pose Classification.","key":"conf/jcs/BhatBF24","venue":"JC&S","category":"outside","reason":""},{"year":"2024","title":"Joint Communication and Sensing for 6G - A Cross-Layer Perspective.","key":"conf/jcs/WymeerschSNHBMMSWBPBBYM24","venue":"JC&S","category":"outside","reason":""},{"year":"2024","title":"A Technical Overview of Current \"New Space\" LEO-PNT Initiatives and Their Application Potential.","key":"conf/pimrc/UytselJWB24","venue":"PIMRC","category":"outside","reason":""},{"year":"2023","title":"ColEmo: A Flexible Open Source Software Interface for Collecting Emotion Data.","key":"conf/acii/RahmaniBW23","venue":"ACIIW","category":"outside","reason":""},{"year":"2023","title":"Toward Energy Efficient Multiuser IRS-Assisted URLLC Systems: A Novel Rank Relaxation Method.","key":"conf/globecom/JalaliLTBF23","venue":"GLOBECOM (Workshops)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Crowd Size Estimation with Passive Electromagnetic Sensing.","key":"conf/icc/JoosensKWB23","venue":"ICC Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Multi-modal pose estimation in XR applications leveraging integrated sensing and communication.","key":"conf/immercom/BhatSSVBF23","venue":"ImmerCom","category":"outside","reason":""},{"year":"2023","title":"Impact of CIR processing for UWB radar distance estimation with the DW1000 transceiver.","key":"conf/ipin/HerbruggenLBFP23","venue":"IPIN","category":"outside","reason":""},{"year":"2023","title":"Low-Power and Cost-Effective Context Information Estimation for Wearables.","key":"conf/percom/RahmaniWB23","venue":"PerCom Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Joint Offloading Policy and Resource Allocation in IRS-aided MEC for IoT Users with Short Packet Transmission.","key":"conf/vtc/JalaliKBF23","venue":"VTC Fall","category":"outside","reason":""},{"year":"2023","title":"Gesture Recognition with mmWave Wi-Fi Access Points: Lessons Learned.","key":"conf/wowmom/BhatBF23","venue":"WoWMoM","category":"outside","reason":""},{"year":"2022","title":"Rail Vehicle Detection Enabling Adaptive Device Free Crowd Size Estimation in Subway Stations.","key":"conf/3pgcic/JanssensBHD22","venue":"3PGCIC","category":"outside","reason":""},{"year":"2022","title":"LoRaWAN Fingerprinting with K-Means: the Relevance of Clusters Visual Inspection.","key":"conf/icl-gnss/Torres-Sospedra22","venue":"ICL-GNSS (Work in Progress)","category":"pending","reason":"Pagination absent or unclear"},{"year":"2021","title":"Sub-GHz Cooperative Container Stack Estimation.","key":"conf/comsnets/KayaWB21","venue":"COMSNETS","category":"pending","reason":"Short or irregular page range"},{"year":"2021","title":"Optimal Receivers Location for Passive Indoor Positioning Based on BLE.","key":"conf/ipin/BrouwerTOB21","venue":"IPIN-WiP","category":"pending","reason":"Pagination absent or unclear"},{"year":"2021","title":"Activity Monitoring at an Intersection Using a Sub-GHz Wireless Sensor Network.","key":"conf/vtc/JalaliKWB21","venue":"VTC Fall","category":"outside","reason":""},{"year":"2020","title":"Energy Efficient Wireless Communication for IoT Enabled Greenhouses.","key":"conf/comsnets/SinghBW20","venue":"COMSNETS","category":"pending","reason":"Short or irregular page range"},{"year":"2020","title":"A Primer on Real-world RSS-based Outdoor NB-IoT Localization.","key":"conf/icl-gnss/JanssenWB20","venue":"ICL-GNSS","category":"outside","reason":""},{"year":"2020","title":"Leveraging MEC in a 5G System for Enhanced Back Situation Awareness.","key":"conf/lcn/HaliliYSYLSHBW20","venue":"LCN","category":"outside","reason":""},{"year":"2020","title":"Combining TDoA and AoA with a particle filter in an outdoor LoRaWAN network.","key":"conf/plans/AernoutsBPPJBW20","venue":"PLANS","category":"outside","reason":""},{"year":"2020","title":"Compass Aided TDoA Tracking in LoRaWAN networks.","key":"conf/plans/PodevijnTABMWJP20","venue":"PLANS","category":"outside","reason":""},{"year":"2019","title":"Simulating a Combination of TDoA and AoA Localization for LoRaWAN.","key":"conf/3pgcic/AernoutsBBW19","venue":"3PGCIC","category":"outside","reason":""},{"year":"2019","title":"Localization Accuracy Performance Comparison Between LTE-V and IEEE 802.11p.","key":"conf/3pgcic/HaliliWB19","venue":"3PGCIC","category":"outside","reason":""},{"year":"2019","title":"Comparing Machine Learning Algorithms for RSS-Based Localization in LPWAN.","key":"conf/3pgcic/JanssenBW19","venue":"3PGCIC","category":"outside","reason":""},{"year":"2019","title":"Time Synchronization with Channel Hopping Scheme for LoRa Networks.","key":"conf/3pgcic/SinghBW19","venue":"3PGCIC","category":"outside","reason":""},{"year":"2019","title":"Experimental TDoA localisation in real public LoRa networks.","key":"conf/ipin/PodevijnPABMWJ19","venue":"IPIN (Short Papers/Work-in-Progress Papers)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2018","title":"Contact Detection for Social Networking of Small Animals.","key":"conf/3pgcic/BerkvensOMKW18","venue":"3PGCIC","category":"outside","reason":""},{"year":"2018","title":"Comparing 433 and 868 MHz Active RFID for Indoor Localization Using Multi-Wall Model.","key":"conf/icl-gnss/BerkvensSBAW18","venue":"ICL-GNSS","category":"outside","reason":""},{"year":"2018","title":"Outdoor Fingerprinting Localization Using Sigfox.","key":"conf/ipin/JanssenABW18","venue":"IPIN","category":"outside","reason":""},{"year":"2018","title":"Large Scale Crowd Density Estimation Using a sub-GHz Wireless Sensor Network.","key":"conf/pimrc/DenisBBW18","venue":"PIMRC","category":"outside","reason":""},{"year":"2018","title":"A Comparison of Signal Strength Localization Methods with Sigfox.","key":"conf/wpnc/AernoutsBBW18","venue":"WPNC","category":"outside","reason":""},{"year":"2017","title":"Wireless Surface Electromyography.","key":"conf/3pgcic/BaeyensBDBGW17","venue":"3PGCIC","category":"outside","reason":""},{"year":"2017","title":"Signal strength indoor localization using a single DASH7 message.","key":"conf/ipin/BerkvensBW17","venue":"IPIN","category":"outside","reason":""},{"year":"2017","title":"Multi-frequency sub-1 GHz radio tomographic imaging in a complex indoor environment.","key":"conf/ipin/DenisBEW17","venue":"IPIN","category":"outside","reason":""},{"year":"2016","title":"Position error and entropy of probabilistic Wi-Fi fingerprinting in the UJIIndoorLoc dataset.","key":"conf/ipin/BerkvensWP16","venue":"IPIN","category":"outside","reason":""},{"year":"2016","title":"Combining multiple sub-1 GHz frequencies in Radio Tomographic Imaging.","key":"conf/ipin/DenisBEBW16","venue":"IPIN","category":"outside","reason":""},{"year":"2015","title":"Large Scale Distributed Localization Based on RSS and Mass-Spring Model.","key":"conf/3pgcic/PraatsBEW15","venue":"3PGCIC","category":"outside","reason":""},{"year":"2015","title":"DASH7 alliance protocol 1.0: Low-power, mid-range sensor and actuator communication.","key":"conf/cscn/WeynEBWT15","venue":"CSCN","category":"outside","reason":""},{"year":"2015","title":"Localization performance quantification by conditional entropy.","key":"conf/ipin/BerkvensWP15","venue":"IPIN","category":"outside","reason":""},{"year":"2014","title":"Biologically inspired SLAM using Wi-Fi.","key":"conf/iros/BerkvensJMPW14","venue":"IROS","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

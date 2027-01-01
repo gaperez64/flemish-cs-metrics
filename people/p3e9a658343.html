@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"1/5","full":1,"output_rank":89},"astar":{"output":"1/5","full":1,"output_rank":77},"a-up":{"output":"1/5","full":1,"output_rank":87},"b-up":{"output":"1/5","full":1,"output_rank":88},"ranked":{"output":"1/5","full":1,"output_rank":88},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/5","full":1,"output_rank":89},"astar":{"output":"1/5","full":1,"output_rank":76},"a-up":{"output":"1/5","full":1,"output_rank":87},"b-up":{"output":"1/5","full":1,"output_rank":87},"ranked":{"output":"1/5","full":1,"output_rank":88},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2018","venue":"EMNLP","title":"Explaining Character-Aware Neural Networks for Word-Level Prediction: Do They Discover Linguistic Rules?","key":"conf/emnlp/GodinDDND18","icore2026":"A*","theory_venue":false,"weight":"1/5"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"1/5","full":1,"output_rank":89},"astar":{"output":"1/5","full":1,"output_rank":77},"a-up":{"output":"1/5","full":1,"output_rank":87},"b-up":{"output":"1/5","full":1,"output_rank":88},"ranked":{"output":"1/5","full":1,"output_rank":88},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/5","full":1,"output_rank":89},"astar":{"output":"1/5","full":1,"output_rank":76},"a-up":{"output":"1/5","full":1,"output_rank":87},"b-up":{"output":"1/5","full":1,"output_rank":87},"ranked":{"output":"1/5","full":1,"output_rank":88},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2018","title":"Explaining Character-Aware Neural Networks for Word-Level Prediction: Do They Discover Linguistic Rules?","key":"conf/emnlp/GodinDDND18","venue":"EMNLP","icore2026":"A*","theory_venue":false,"weight":"1/5"}],"other":[{"year":"2025","title":"BEST-STD: Bidirectional Mamba-Enhanced Speech Tokenization for Spoken Term Detection.","key":"conf/icassp/SinghD025","venue":"ICASSP","category":"outside","reason":""},{"year":"2025","title":"Weakly Supervised Phonological Features for Pathological Speech Analysis.","key":"conf/icassp/ThienpondtVHD25","venue":"ICASSP","category":"outside","reason":""},{"year":"2025","title":"Language-Agnostic Speech Tokenizer for Spoken Term Detection with Efficient Retrieval.","key":"conf/interspeech/SinghD025","venue":"INTERSPEECH","category":"pending","reason":"Pagination absent or unclear"},{"year":"2024","title":"Speaker Embeddings With Weakly Supervised Voice Activity Detection For Efficient Speaker Diarization.","key":"conf/odyssey/ThienpondtD24","venue":"Odyssey","category":"outside","reason":""},{"year":"2023","title":"ECAPA2: A Hybrid Neural Network Architecture and Training Strategy for Robust Speaker Embeddings.","key":"conf/asru/ThienpondtD23","venue":"ASRU","category":"outside","reason":""},{"year":"2023","title":"Parameter-Efficient Tuning with Adaptive Bottlenecks for Automatic Speech Recognition.","key":"conf/asru/VanderreydtPKMDM23","venue":"ASRU","category":"outside","reason":""},{"year":"2023","title":"Automatic Glossary of Clinical Terminology: a Large-Scale Dictionary of Biomedical Definitions Generated from Ontological Knowledge.","key":"conf/bionlp/RemyDD23","venue":"BioNLP@ACL","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Simultaneously Learning Robust Audio Embeddings and Balanced Hash Codes for Query-by-Example.","key":"conf/icassp/SinghDA23","venue":"ICASSP","category":"outside","reason":""},{"year":"2023","title":"Margin-Mixup: A Method for Robust Speaker Verification In Multi-Speaker Audio.","key":"conf/icassp/ThienpondtMD23","venue":"ICASSP","category":"outside","reason":""},{"year":"2023","title":"Behavioral Analysis of Pathological Speaker Embeddings of Patients During Oncological Treatment of Oral Cancer.","key":"conf/interspeech/ThienpondtSD23","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2022","title":"BioLORD: Learning Ontological Representations from Definitions for Biomedical Concepts and their Textual Descriptions.","key":"conf/emnlp/RemyDD22","venue":"EMNLP (Findings)","category":"outside","reason":""},{"year":"2022","title":"SoftVAD in iVector-Based Acoustic Scene Classification for Robustness to Foreground Speech.","key":"conf/eusipco/SongDDM22","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2022","title":"Tackling the Score Shift in Cross-Lingual Speaker Verification by Exploiting Language Information.","key":"conf/icassp/ThienpondtDD22","venue":"ICASSP","category":"outside","reason":""},{"year":"2022","title":"Transfer Learning for Robust Low-Resource Children's Speech ASR with Transformers and Source-Filter Warping.","key":"conf/interspeech/ThienpondtD22","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2022","title":"Transfer Learning from Multi-Lingual Speech Translation Benefits Low-Resource Speech Recognition.","key":"conf/interspeech/VanderreydtRD22","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2022","title":"Attention-based audio embeddings for query-by-example.","key":"conf/ismir/SinghD022","venue":"ISMIR","category":"outside","reason":""},{"year":"2021","title":"Robust Acoustic Scene Classification in the Presence of Active Foreground Speech.","key":"conf/eusipco/SongDMDM21","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2021","title":"The Idlab Voxsrc-20 Submission: Large Margin Fine-Tuning and Quality-Aware Score Calibration in DNN Based Speaker Verification.","key":"conf/icassp/ThienpondtDD21","venue":"ICASSP","category":"outside","reason":""},{"year":"2021","title":"Integrating Frequency Translational Invariance in TDNNs and Frequency Positional Information in 2D ResNets to Enhance Speaker Verification.","key":"conf/interspeech/ThienpondtDD21","venue":"Interspeech","category":"outside","reason":""},{"year":"2020","title":"ECAPA-TDNN: Emphasized Channel Attention, Propagation and Aggregation in TDNN Based Speaker Verification.","key":"conf/interspeech/DesplanquesTD20","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2020","title":"Cross-Lingual Speaker Verification with Domain-Balanced Hard Prototype Mining and Language-Dependent Score Normalization.","key":"conf/interspeech/ThienpondtDD20","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2018","title":"Cross-lingual Speech Emotion Recognition through Factor Analysis.","key":"conf/interspeech/DesplanquesD18","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2018","title":"Vowel Space as a Tool to Evaluate Articulation Problems.","key":"conf/interspeech/SonMD18","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2016","title":"Language model adaptation for ASR of spoken translations using phrase-based translation models and named entity models.","key":"conf/icassp/PelemansVDVhW16","venue":"ICASSP","category":"outside","reason":""},{"year":"2016","title":"STON: Efficient Subtitling in Dutch Using State-of-the-Art Tools.","key":"conf/interspeech/VerwimpDDPLW16","venue":"INTERSPEECH","category":"pending","reason":"Short or irregular page range"},{"year":"2016","title":"SCALE: A Scalable Language Engineering Toolkit.","key":"conf/lrec/PelemansVDhW16","venue":"LREC","category":"pending","reason":"Pagination absent or unclear"},{"year":"2016","title":"Soft VAD in Factor Analysis Based Speaker Segmentation of Broadcast News.","key":"conf/odyssey/DesplanquesDM16","venue":"Odyssey","category":"outside","reason":""},{"year":"2016","title":"Designing Syllable Models for an HMM Based Speech Recognition System.","key":"conf/specom/ProencaDC16","venue":"SPECOM","category":"outside","reason":""},{"year":"2015","title":"Improving n-gram probability estimates by compound-head clustering.","key":"conf/icassp/PelemansDhW15","venue":"ICASSP","category":"outside","reason":""},{"year":"2015","title":"Factor analysis for speaker segmentation and improved speaker diarization.","key":"conf/interspeech/DesplanquesDM15","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2015","title":"Efficient language model adaptation for automatic speech recognition of spoken translations.","key":"conf/interspeech/PelemansVDhW15","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2014","title":"Coping with language data sparsity: Semantic head mapping of compound words.","key":"conf/icassp/PelemansDhW14","venue":"ICASSP","category":"outside","reason":""},{"year":"2014","title":"Robust language recognition via adaptive language factor extraction.","key":"conf/interspeech/DesplanquesDM14","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2014","title":"Speech Recognition Web Services for Dutch.","key":"conf/lrec/PelemansDhW14","venue":"LREC","category":"outside","reason":""},{"year":"2014","title":"Combining Joint Factor Analysis and iVectors for Robust Language Recognition.","key":"conf/odyssey/DesplanquesDM14","venue":"Odyssey","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

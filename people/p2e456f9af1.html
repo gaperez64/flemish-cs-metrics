@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2023","title":"Functional Outcome Prediction in Acute Ischemic Stroke.","key":"conf/brainles-ws/HeylenBLDSHZMLLM23","venue":"BrainLes/SWITCH@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"From Brain Tissue Infarction at 24 Hours to Patient Functional Outcome at 90 Days Using Deep Learning.","key":"conf/brainles-ws/UlensBHLDLVM23","venue":"BrainLes/SWITCH@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Deep Learning Approaches for Automated Classification of Muscular Dystrophies from MRI.","key":"conf/micad2/HuysmansWICM23","venue":"MICAD","category":"outside","reason":""},{"year":"2023","title":"Cascade UNets for Kidney and Kidney Tumor Segmentation.","key":"conf/miccai/KoukoutegosMB23","venue":"KiTS@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2022","title":"A Kernel Based Multilinear SVD Approach for Multiple Sclerosis Profiles Classification.","key":"conf/esann/BarileADMSH22","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2022","title":"The Dice Loss in the Context of Missing or Empty Labels: Introducing $\\varPhi $ and ε.","key":"conf/miccai/TilborghsBRVM22","venue":"MICCAI (5)","category":"outside","reason":""},{"year":"2021","title":"Learning from Mistakes: An Error-Driven Mechanism to Improve Segmentation Performance Based on Expert Feedback.","key":"conf/clip-ws/WillemsBVSCNM21","venue":"CLIP/DCL/LL-COVID19/PPML@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"On the Relationship Between Calibrated Predictors and Unbiased Volume Estimation.","key":"conf/miccai/PopordanoskaBVM21","venue":"MICCAI (1)","category":"outside","reason":""},{"year":"2021","title":"Improving T1w MRI-based brain tumor segmentation using cross-modal distillation.","key":"conf/miip/RahimpourBVMGK21","venue":"Image Processing","category":"pending","reason":"Pagination absent or unclear"},{"year":"2020","title":"Low-Rank Convolutional Networks for Brain Tumor Segmentation.","key":"conf/brainles-ws/AshtariMH20","venue":"BrainLes@MICCAI (1)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2020","title":"Shape Constrained CNN for Cardiac MR Segmentation with Simultaneous Prediction of Shape and Pose Parameters.","key":"conf/miccai/TilborghsDCBM20","venue":"M&Ms and EMIDEC/STACOM@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"Optimizing the Dice Score and Jaccard Index for Medical Image Segmentation: Theory and Practice.","key":"conf/miccai/BertelsEBVMBB19","venue":"MICCAI (2)","category":"outside","reason":""},{"year":"2019","title":"3D Left Ventricular Segmentation from 2D Cardiac MR Images Using Spatial Context.","key":"conf/miccai/TilborghsDCBM19","venue":"STACOM@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"Left Ventricular Parameter Regression from Deep Feature Maps of a Jointly Trained Segmentation CNN.","key":"conf/miccai/TilborghsM19","venue":"STACOM@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"Feasibility of CT-Only 3D Dose Prediction for VMAT Prostate Plans Using Deep Learning.","key":"conf/miccai/WillemsCSHM19","venue":"AIRT@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2018","title":"Segmentation of Head and Neck Organs-At-Risk in Longitudinal CT Scans Combining Deformable Registrations and Convolutional Neural Networks.","key":"conf/miccai/VandewinckeleRC18","venue":"DLMIA/ML-CDS@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2018","title":"Clinical Implementation of DeepVoxNet for Auto-Delineation of Organs at Risk in Head and Neck Cancer Patients in Radiotherapy.","key":"conf/miccai/WillemsCSVRDNHM18","venue":"OR 2.0/CARE/CLIP/ISIC@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"Comparison of manual and semi-manual delineations for classifying glioblastoma multiforme patients based on histogram and texture MRI features.","key":"conf/esann/Ion-MargineanuC17","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2017","title":"Robust Model-Based Registration of Cardiac MR Images for T1 and ECV Mapping.","key":"conf/fimh/TilborghsDCCBMS17","venue":"FIMH","category":"outside","reason":""},{"year":"2016","title":"Initializing nonnegative matrix factorization using the successive projection algorithm for multi-parametric medical image segmentation.","key":"conf/esann/SauwenABSVMHAH16","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2016","title":"White Matter Fiber-Bundle Analysis Using Non-negative Tensor Factorization.","key":"conf/iciar/StamileCMSH16","venue":"ICIAR","category":"outside","reason":""},{"year":"2016","title":"An untrained and unsupervised method for MRI brain tumor segmentation.","key":"conf/isbi/HaeckMS16","venue":"ISBI","category":"outside","reason":""},{"year":"2016","title":"Patch based super-resolution of MR spectroscopic images.","key":"conf/isbi/JainSNWHMS16","venue":"ISBI","category":"outside","reason":""},{"year":"2016","title":"Inferring brain deformation during open neurosurgery using CBCT angiography.","key":"conf/isbi/VerheyenRRPBMS16","venue":"ISBI","category":"outside","reason":""},{"year":"2016","title":"Validation of an Improved Patient-Specific Mold Design for Registration of In-vivo MRI and Histology of the Prostate.","key":"conf/miccai/ElenIKHJTEDLOBM16","venue":"CLIP@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Unsupervised Framework for Consistent Longitudinal MS Lesion Segmentation.","key":"conf/miccai/JainRSHMS16","venue":"MCV/BAMBI@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"A Semi-Automated Segmentation Framework for MRI Based Brain Tumor Segmentation Using Regularized Nonnegative Matrix Factorization.","key":"conf/sitis/SauwenSAAMHH16","venue":"SITIS","category":"outside","reason":""},{"year":"2015","title":"Convex Non-negative Spherical Factorization of Multi-Shell Diffusion-Weighted Images.","key":"conf/miccai/ChristiaensMSS15","venue":"MICCAI (1)","category":"outside","reason":""},{"year":"2015","title":"ISLES Challenge 2015: Automated Model-Based Segmentation of Ischemic Stroke in MR Images.","key":"conf/miccai/HaeckMS15","venue":"Brainles@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"A Voxel-Wise, Cascaded Classification Approach to Ischemic Stroke Lesion Segmentation.","key":"conf/miccai/RobbenCRGJMS15","venue":"Brainles@MICCAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"Perfusion Paths: Inference of Voxelwise Blood Flow Trajectories in CT Perfusion.","key":"conf/miccai/RobbenSTWMS15","venue":"MICCAI (2)","category":"outside","reason":""},{"year":"2014","title":"Simultaneous Segmentation and Anatomical Labeling of the Cerebral Vasculature.","key":"conf/miccai/RobbenTSTWFMS14","venue":"MICCAI (1)","category":"outside","reason":""},{"year":"2014","title":"Registration-based filtering: An acceptable tool for noise reduction in left ventricular dynamic rotational angiography images?","key":"conf/miigp/WielandtsBENMH14","venue":"Image-Guided Procedures","category":"pending","reason":"Pagination absent or unclear"}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

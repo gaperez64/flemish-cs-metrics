@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"0","full":0,"output_rank":60},"b-up":{"output":"0","full":0,"output_rank":60},"ranked":{"output":"0","full":0,"output_rank":60},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"0","full":0,"output_rank":60},"b-up":{"output":"0","full":0,"output_rank":60},"ranked":{"output":"0","full":0,"output_rank":60},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2025","title":"Estimating the entropy of covering-based rough set approximation operators.","key":"conf/fedcsis/MaeyerOCL25","venue":"FedCSIS","category":"outside","reason":""},{"year":"2024","title":"Fuzzy Rough Choquet Distances.","key":"conf/mdai/TheerensC24","venue":"MDAI","category":"outside","reason":""},{"year":"2024","title":"Optimising the Attribute Order in Fuzzy Rough Rule Induction.","key":"conf/rskt/BollaertCPGS24","venue":"IJCRS (1)","category":"outside","reason":""},{"year":"2024","title":"Mapper-Based Rough Sets.","key":"conf/rskt/RestrepoC24","venue":"IJCRS (1)","category":"outside","reason":""},{"year":"2023","title":"No Imputation Without Representation.","key":"conf/bnaic/LenzPC23","venue":"BNAIC/BENELEARN","category":"outside","reason":""},{"year":"2023","title":"Combination of Fuzzy Sets and Rough Sets for Machine Learning Purposes (Tutorial Lecture - Extended Abstract).","key":"conf/fedcsis/CornelisB23","venue":"FedCSIS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Classifying Token Frequencies Using Angular Minkowski p-Distance.","key":"conf/rskt/LenzC23","venue":"IJCRS","category":"outside","reason":""},{"year":"2022","title":"Hybridization of Fuzzy Sets and Rough Sets: Achievements and Opportunities.","key":"conf/fedcsis/Cornelis22","venue":"FedCSIS","category":"outside","reason":""},{"year":"2022","title":"Fuzzy Quantifier-Based Fuzzy Rough Sets.","key":"conf/fedcsis/TheerensC22","venue":"FedCSIS","category":"outside","reason":""},{"year":"2022","title":"Fuzzy-rough-learn 0.2: a Python library for fuzzy rough set algorithms and one-class classification.","key":"conf/fuzzIEEE/LenzCP22","venue":"FUZZ-IEEE","category":"outside","reason":""},{"year":"2022","title":"LT3 at SemEval-2022 Task 6: Fuzzy-Rough Nearest Neighbor Classification for Sarcasm Detection.","key":"conf/semeval/KaminskaCH22","venue":"SemEval@NAACL","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"Fuzzy-Rough Nearest Neighbour Approaches for Emotion Detection in Tweets.","key":"conf/rskt/KaminskaCH21","venue":"IJCRS","category":"outside","reason":""},{"year":"2021","title":"Adapting Fuzzy Rough Sets for Classification with Missing Values.","key":"conf/rskt/LenzPC21","venue":"IJCRS","category":"outside","reason":""},{"year":"2021","title":"Attribute Reduction Using Functional Dependency Relations in Rough Set Theory.","key":"conf/rskt/RestrepoC21","venue":"IJCRS","category":"outside","reason":""},{"year":"2021","title":"Nearest neighbour approaches for Emotion Detection in Tweets.","key":"conf/wassa/KaminskaCH21","venue":"WASSA@EACL","category":"excluded","reason":"Non-archival title or side track"},{"year":"2020","title":"fuzzy-rough-learn 0.1: A Python Library for Machine Learning with Fuzzy Rough Sets.","key":"conf/rskt/LenzPC20","venue":"IJCRS","category":"outside","reason":""},{"year":"2020","title":"Rough Sets Meet Statistics - A New View on Rough Set Reasoning About Numerical Data.","key":"conf/rskt/PalangeticCGS20","venue":"IJCRS","category":"outside","reason":""},{"year":"2020","title":"Attribute Reduction from Closure Operators and Matroids in Rough Set Theory.","key":"conf/rskt/RestrepoC20","venue":"IJCRS","category":"outside","reason":""},{"year":"2019","title":"Extension of the Fuzzy Dominance-Based Rough Set Approach Using Ordered Weighted Average Operators.","key":"conf/eusflat/PalangeticCGS19","venue":"EUSFLAT Conf.","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"A Scalable Approach to Fuzzy Rough Nearest Neighbour Classification with Ordered Weighted Averaging Operators.","key":"conf/rskt/LenzPC19","venue":"IJCRS","category":"outside","reason":""},{"year":"2019","title":"Rough Matroids Based on Dual Approximation Operators.","key":"conf/rskt/RestrepoC19","venue":"IJCRS","category":"outside","reason":""},{"year":"2016","title":"Fuzzy rough sets for self-labelling: An exploratory analysis.","key":"conf/fuzzIEEE/VluymansMCS16","venue":"FUZZ-IEEE","category":"outside","reason":""},{"year":"2016","title":"A Semantical Approach to Rough Sets and Dominance-Based Rough Sets.","key":"conf/ipmu/DeerCY16","venue":"IPMU (2)","category":"outside","reason":""},{"year":"2015","title":"Evolutionary undersampling for imbalanced big data classification.","key":"conf/cec/TrigueroGVCBHS15","venue":"CEC","category":"outside","reason":""},{"year":"2015","title":"Fuzzy Covering based Rough Sets Revisited.","key":"conf/eusflat/DeerCS15","venue":"IFSA-EUSFLAT","category":"pending","reason":"Pagination absent or unclear"},{"year":"2015","title":"Fuzzy Rough Set Prototype Selection for Regression.","key":"conf/fuzzIEEE/VluymansSCTC15","venue":"FUZZ-IEEE","category":"outside","reason":""},{"year":"2015","title":"Distributed fuzzy rough prototype selection for Big Data regression.","key":"conf/nafips/VluymansASCTTC15","venue":"NAFIPS/WConSC","category":"outside","reason":""},{"year":"2015","title":"Semi-Supervised Fuzzy-Rough Feature Selection.","key":"conf/rsfdgrc/JensenVPCS15","venue":"RSFDGrC","category":"outside","reason":""},{"year":"2015","title":"New Neighborhood Based Rough Sets.","key":"conf/rskt/DeerC15","venue":"RSKT","category":"outside","reason":""},{"year":"2014","title":"Computing fuzzy rough approximations in large scale information systems.","key":"conf/bigdataconf/AsfoorSVVCTTC14","venue":"IEEE BigData","category":"outside","reason":""},{"year":"2014","title":"Feature grouping-based fuzzy-rough feature selection.","key":"conf/fuzzIEEE/JensenMC14","venue":"FUZZ-IEEE","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

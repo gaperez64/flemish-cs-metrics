@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"17/18","full":4,"output_rank":56},"astar":{"output":"1/2","full":1,"output_rank":57},"a-up":{"output":"17/18","full":4,"output_rank":56},"b-up":{"output":"17/18","full":4,"output_rank":56},"ranked":{"output":"17/18","full":4,"output_rank":56},"a":{"output":"4/9","full":3,"output_rank":36},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"4/9","full":3,"output_rank":68},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"4/9","full":3,"output_rank":67},"b-up":{"output":"4/9","full":3,"output_rank":67},"ranked":{"output":"4/9","full":3,"output_rank":67},"a":{"output":"4/9","full":3,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2024","venue":"USENIX-Security","title":"Inference of Error Specifications and Bug Detection Using Structural Similarities.","key":"conf/uss/Dossche024","icore2026":"A*","theory_venue":false,"weight":"1/2"},{"year":"2022","venue":"EuroSys","title":"Sharing is caring: secure and efficient shared memory support for MVEEs.","key":"conf/eurosys/VinckA0VSV22","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2017","venue":"EuroSys","title":"Taming Parallelism in a Multi-Variant Execution Environment.","key":"conf/eurosys/VolckaertCSBLF17","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2016","venue":"DATE","title":"SOFIA: Software and control flow integrity architecture.","key":"conf/date/ClercqKC0MBPSV16","icore2026":"A","theory_venue":false,"weight":"1/9"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"17/18","full":4,"output_rank":56},"astar":{"output":"1/2","full":1,"output_rank":57},"a-up":{"output":"17/18","full":4,"output_rank":56},"b-up":{"output":"17/18","full":4,"output_rank":56},"ranked":{"output":"17/18","full":4,"output_rank":56},"a":{"output":"4/9","full":3,"output_rank":36},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"4/9","full":3,"output_rank":68},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"4/9","full":3,"output_rank":67},"b-up":{"output":"4/9","full":3,"output_rank":67},"ranked":{"output":"4/9","full":3,"output_rank":67},"a":{"output":"4/9","full":3,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2024","title":"Inference of Error Specifications and Bug Detection Using Structural Similarities.","key":"conf/uss/Dossche024","venue":"USENIX-Security","icore2026":"A*","theory_venue":false,"weight":"1/2"},{"year":"2022","title":"Sharing is caring: secure and efficient shared memory support for MVEEs.","key":"conf/eurosys/VinckA0VSV22","venue":"EuroSys","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2017","title":"Taming Parallelism in a Multi-Variant Execution Environment.","key":"conf/eurosys/VolckaertCSBLF17","venue":"EuroSys","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2016","title":"SOFIA: Software and control flow integrity architecture.","key":"conf/date/ClercqKC0MBPSV16","venue":"DATE","icore2026":"A","theory_venue":false,"weight":"1/9"}],"other":[{"year":"2025","title":"Clair Obscur: The Light and Shadow of System Call Interposition - From Pitfalls to Solutions with K23.","key":"conf/middleware/MorenoMDKS0V25","venue":"Middleware","category":"outside","reason":""},{"year":"2024","title":"Tools and Models for Software Reverse Engineering Research.","key":"conf/checkmate/FaingnaertZIE0C24","venue":"Checkmate@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2022","title":"ApkDiff: Matching Android App Versions Based on Class Structure.","key":"conf/ccs/GheinAS022","venue":"Checkmate@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2020","title":"Resilient Self-Debugging Software Protection.","key":"conf/eurosp/AbrathCNS20","venue":"EuroS&P Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"How professional hackers understand protected code while performing attack tasks.","key":"conf/iwpc/CeccatoTBCSFT17","venue":"ICPC","category":"outside","reason":""},{"year":"2016","title":"Tightly-coupled self-debugging software protection.","key":"conf/acsac/AbrathCVWS16","venue":"SSPREW@ACSAC","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Reactive Attestation: Automatic Detection and Reaction to Software Tampering Attacks.","key":"conf/ccs/ViticchieBACAC16","venue":"SPRO@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Secure and Efficient Application Monitoring and Replication.","key":"conf/usenix/VolckaertCVHLSF16","venue":"USENIX ATC","category":"outside","reason":""},{"year":"2015","title":"Software Protection with Code Mobility.","key":"conf/ccs/CabuttoFACS15","venue":"MTD@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"Obfuscating Windows DLLs.","key":"conf/icse/AbrathCVS15","venue":"SPRO@ICSE","category":"excluded","reason":"Non-archival title or side track"},{"year":"2015","title":"Automatically combining static malware detection techniques.","key":"conf/malware/LilleCRS15","venue":"MALWARE","category":"outside","reason":""},{"year":"2014","title":"POSTER: A Measurement Framework to Quantify Software Protections.","key":"conf/ccs/TonellaCSC14","venue":"CCS","category":"excluded","reason":"Non-archival title or side track"}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

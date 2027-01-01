@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/5","full":1,"output_rank":89},"astar":{"output":"1/5","full":1,"output_rank":76},"a-up":{"output":"1/5","full":1,"output_rank":87},"b-up":{"output":"1/5","full":1,"output_rank":87},"ranked":{"output":"1/5","full":1,"output_rank":88},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"1/5","full":1,"output_rank":55},"astar":{"output":"1/5","full":1,"output_rank":49},"a-up":{"output":"1/5","full":1,"output_rank":54},"b-up":{"output":"1/5","full":1,"output_rank":54},"ranked":{"output":"1/5","full":1,"output_rank":54},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2015","venue":"IJCAI","title":"Inducing Probabilistic Relational Rules from Probabilistic Examples.","key":"conf/ijcai/RaedtDTBV15","icore2026":"A*","theory_venue":false,"weight":"1/5"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/5","full":1,"output_rank":89},"astar":{"output":"1/5","full":1,"output_rank":76},"a-up":{"output":"1/5","full":1,"output_rank":87},"b-up":{"output":"1/5","full":1,"output_rank":87},"ranked":{"output":"1/5","full":1,"output_rank":88},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"1/5","full":1,"output_rank":55},"astar":{"output":"1/5","full":1,"output_rank":49},"a-up":{"output":"1/5","full":1,"output_rank":54},"b-up":{"output":"1/5","full":1,"output_rank":54},"ranked":{"output":"1/5","full":1,"output_rank":54},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2015","title":"Inducing Probabilistic Relational Rules from Probabilistic Examples.","key":"conf/ijcai/RaedtDTBV15","venue":"IJCAI","icore2026":"A*","theory_venue":false,"weight":"1/5"}],"other":[{"year":"2025","title":"Anomaly Detection Under Contaminated Data: A Weighted Iterative Refinement Framework for Health Monitoring.","key":"conf/dsaa/DonneDUV25","venue":"DSAA","category":"outside","reason":""},{"year":"2025","title":"MTL-SIMNAS: Task Similarity-Driven Neural Architecture Search for Enhanced Multi-task Learning.","key":"conf/icann/DanneelsV25","venue":"ICANN (1)","category":"outside","reason":""},{"year":"2025","title":"AMLOP: A Framework for the Operational Safety Assurance of Machine Learning Leveraging Model Monitoring.","key":"conf/ieeecai/WangBVPBV25","venue":"CAI","category":"outside","reason":""},{"year":"2025","title":"Disentangled Latent Space-based Drift Detection for Efficient Model Monitoring in Edge MLOps.","key":"conf/mlops/LuysV25","venue":"MLOps@ECAI","category":"excluded","reason":"Non-archival title or side track"},{"year":"2024","title":"Unsupervised context-sensitive anomaly detection on streaming data relying on multi-view profiling.","key":"conf/eais/FingerhutVT24","venue":"EAIS","category":"outside","reason":""},{"year":"2024","title":"PhD School: A Privacy-Preserving and Resilient Framework for Distributed Modular Neural Networks on the Tiny Edge.","key":"conf/ewsn/RuyterHVV24","venue":"EWSN","category":"pending","reason":"Short or irregular page range"},{"year":"2024","title":"Towards Contextual, Cost-Efficient Predictive Maintenance in Heavy-Duty Trucks.","key":"conf/ida/CarpentierTV24","venue":"IDA (2)","category":"outside","reason":""},{"year":"2024","title":"Navigating the Waters of Object Detection: Evaluating the Robustness of Real-time Object Detection Models for Autonomous Surface Vehicles.","key":"conf/ieeecai/WangWZBPV24","venue":"CAI","category":"outside","reason":""},{"year":"2024","title":"Pattern-based Time Series Semantic Segmentation with Gradual State Transitions.","key":"conf/sdm/CarpentierFMV24","venue":"SDM","category":"outside","reason":""},{"year":"2023","title":"Multi-view contextual performance profiling in rotating machinery.","key":"conf/icphm/FingerhutKVRT23","venue":"ICPHM","category":"outside","reason":""},{"year":"2023","title":"Infrared hyperspectral analysis for non-invasive, inline fat content determination in bakery products.","key":"conf/indin/TemmermanRHV23","venue":"INDIN","category":"outside","reason":""},{"year":"2022","title":"Framework to Evaluate Deep Learning Algorithms for Edge Inference and Training.","key":"conf/pkdd/SorescuKBHV22","venue":"PKDD/ECML Workshops (1)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2020","title":"An unsupervised methodology for online drift detection in multivariate industrial datasets.","key":"conf/icdm/KleinV20","venue":"ICDM (Workshops)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"A Machine Learning-Based Approach for Predicting Tool Wear in Industrial Milling Processes.","key":"conf/bnaic/HerrewegheVMJ19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"A Machine Learning-Based Approach for Predicting Tool Wear in Industrial Milling Processes.","key":"conf/pkdd/HerrewegheVMJ19","venue":"PKDD/ECML Workshops (2)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Energy consumption profiling using Gaussian processes.","key":"conf/is/LeysenVDM16","venue":"IEEE Conf. on Intelligent Systems","category":"outside","reason":""},{"year":"2014","title":"kLogNLP: Graph Kernel-based Relational Learning of Natural Language.","key":"conf/acl/VerbekeFGCR14","venue":"ACL (System Demonstrations)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2014","title":"Relational Regularization and Feature Ranking.","key":"conf/sdm/CostaVR14","venue":"SDM","category":"outside","reason":""},{"year":"2014","title":"KUL-Eval: A Combinatory Categorial Grammar Approach for Improving Semantic Parsing of Robot Commands using Spatial Context.","key":"conf/semeval/MattelaerVN14","venue":"SemEval@COLING","category":"excluded","reason":"Non-archival title or side track"},{"year":"2014","title":"Lazy and Eager Relational Learning Using Graph-Kernels.","key":"conf/slsp/VerbekeADR14","venue":"SLSP","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

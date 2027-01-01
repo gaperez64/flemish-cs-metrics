@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2025","title":"Process Automation and Skills in the Context of Knowledge Work (Short Paper).","key":"conf/bpm/JarijchJM25","venue":"","category":"outside","reason":""},{"year":"2025","title":"Which Tables are Mine(able)?","key":"conf/bpmds/PradhanJM25","venue":"BPMDS/EMMSAD@CAiSE","category":"excluded","reason":"Non-archival title or side track"},{"year":"2024","title":"Towards Full Population Testing in Auditing: How Many Process Deviations Should Be Labeled?","key":"conf/icpm/LaghmouchDJ24","venue":"ICPM","category":"outside","reason":""},{"year":"2024","title":"Structuring Empirical Research on Process Mining at the Individual Level Using the Theory of Effective Use.","key":"conf/icpm/MendlingJS24","venue":"ICPM Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2024","title":"Towards an Ethogram of Exploratory Process Mining Behavior.","key":"conf/icpm/SuetendaelDJM24","venue":"ICPM Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Extracting Event Data from Document-Driven Enterprise Systems.","key":"conf/caise/CalvaneseJKM23","venue":"CAiSE","category":"outside","reason":""},{"year":"2023","title":"Declare MoGeS: Model Generator and Specializer.","key":"conf/icpm/LaghmouchDGJM23","venue":"ICPM Doctoral Consortium / Demo","category":"excluded","reason":"Non-archival title or side track"},{"year":"2022","title":"Mining Valuable Collaborations from Event Data Using the Recency-Frequency-Monetary Principle.","key":"conf/caise/JookenJD22","venue":"CAiSE","category":"outside","reason":""},{"year":"2020","title":"Extensions to the bupaR Ecosystem: An Overview.","key":"conf/icpm/JanssenswillenM20","venue":"ICPM Doctoral Consortium / Tools","category":"excluded","reason":"Non-archival title or side track"},{"year":"2020","title":"Classifying process deviations with weak supervision.","key":"conf/icpm/LaghmouchJD20","venue":"ICPM","category":"outside","reason":""},{"year":"2019","title":"Extracting a Collaboration Model from VCS Logs Based on Process Mining Techniques.","key":"conf/bpm/JookenCJ19","venue":"Business Process Management Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2018","title":"An Improved Way for Measuring Simplicity During Process Discovery.","key":"conf/caise/LiebenJDJ18","venue":"EOMAS@CAiSE","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"From Relational Database to Event Log: Decisions with Quality Impact.","key":"conf/bpm/JansS17","venue":"Business Process Management Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2017","title":"Leveraging Process Mining Techniques for Up-to-date Resource Profiles.","key":"conf/emisa/CreemersJ17","venue":"RADAR+EMISA@CAiSE","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Social Mining as a Knowledge Management Solution.","key":"conf/caise/CreemersJ16","venue":"CAiSE Forum","category":"outside","reason":""},{"year":"2016","title":"Categorizing Identified Deviations for Auditing.","key":"conf/simpda/HosseinpourJ16","venue":"SIMPDA","category":"outside","reason":""},{"year":"2016","title":"Capturing Resource Behaviour From Event Logs.","key":"conf/simpda/SwennenMJJDCV16","venue":"SIMPDA","category":"outside","reason":""},{"year":"2015","title":"Enabling Event-data Analysis in R - Demonstration.","key":"conf/simpda/JanssenswillenS15","venue":"SIMPDA","category":"outside","reason":""},{"year":"2015","title":"Batch Processing: Definition and Event Log Identification.","key":"conf/simpda/MartinSDJCV15","venue":"SIMPDA","category":"outside","reason":""},{"year":"2015","title":"Capturing Process Behavior with Log-Based Process Metrics.","key":"conf/simpda/SwennenJJDV15","venue":"SIMPDA","category":"outside","reason":""},{"year":"2014","title":"Towards a General Framework for Business Tests.","key":"conf/iceis/SwennenDVJ14","venue":"ICEIS (3)","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

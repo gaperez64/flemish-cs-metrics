@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"145/84","full":7,"output_rank":39},"astar":{"output":"145/84","full":7,"output_rank":32},"a-up":{"output":"145/84","full":7,"output_rank":38},"b-up":{"output":"145/84","full":7,"output_rank":39},"ranked":{"output":"145/84","full":7,"output_rank":39},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"145/84","full":7,"output_rank":26},"astar":{"output":"145/84","full":7,"output_rank":22},"a-up":{"output":"145/84","full":7,"output_rank":26},"b-up":{"output":"145/84","full":7,"output_rank":26},"ranked":{"output":"145/84","full":7,"output_rank":26},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"4/3","full":5,"output_rank":43},"astar":{"output":"4/3","full":5,"output_rank":34},"a-up":{"output":"4/3","full":5,"output_rank":43},"b-up":{"output":"4/3","full":5,"output_rank":43},"ranked":{"output":"4/3","full":5,"output_rank":43},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"4/3","full":5,"output_rank":28},"astar":{"output":"4/3","full":5,"output_rank":23},"a-up":{"output":"4/3","full":5,"output_rank":28},"b-up":{"output":"4/3","full":5,"output_rank":28},"ranked":{"output":"4/3","full":5,"output_rank":28},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2024","venue":"CHI","title":"SalChartQA: Question-driven Saliency on Information Visualisations.","key":"conf/chi/WangWAEHBB24","icore2026":"A*","theory_venue":false,"weight":"1/7"},{"year":"2024","venue":"CHI","title":"Mouse2Vec: Learning Reusable Semantic Representations of Mouse Behaviour.","key":"conf/chi/ZhangHBB24","icore2026":"A*","theory_venue":false,"weight":"1/4"},{"year":"2023","venue":"UIST","title":"SUPREYES: SUPer Resolutin for EYES Using Implicit Neural Representation Learning.","key":"conf/uist/JiaoHBB23","icore2026":"A*","theory_venue":false,"weight":"1/4"},{"year":"2023","venue":"UIST","title":"Usable and Fast Interactive Mental Face Reconstruction.","key":"conf/uist/StrohmBB23","icore2026":"A*","theory_venue":false,"weight":"1/3"},{"year":"2022","venue":"CHI","title":"Designing for Noticeability: Understanding the Impact of Visual Importance on Desktop Notifications.","key":"conf/chi/0001SBB22","icore2026":"A*","theory_venue":false,"weight":"1/4"},{"year":"2021","venue":"ICCV","title":"Neural Photofit: Gaze-based Mental Image Reconstruction.","key":"conf/iccv/StrohmSM0BB21","icore2026":"A*","theory_venue":false,"weight":"1/6"},{"year":"2020","venue":"CHI","title":"Quantification of Users' Visual Attention During Everyday Mobile Device Interactions.","key":"conf/chi/BaceSB20","icore2026":"A*","theory_venue":false,"weight":"1/3"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"145/84","full":7,"output_rank":39},"astar":{"output":"145/84","full":7,"output_rank":32},"a-up":{"output":"145/84","full":7,"output_rank":38},"b-up":{"output":"145/84","full":7,"output_rank":39},"ranked":{"output":"145/84","full":7,"output_rank":39},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"145/84","full":7,"output_rank":26},"astar":{"output":"145/84","full":7,"output_rank":22},"a-up":{"output":"145/84","full":7,"output_rank":26},"b-up":{"output":"145/84","full":7,"output_rank":26},"ranked":{"output":"145/84","full":7,"output_rank":26},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"4/3","full":5,"output_rank":43},"astar":{"output":"4/3","full":5,"output_rank":34},"a-up":{"output":"4/3","full":5,"output_rank":43},"b-up":{"output":"4/3","full":5,"output_rank":43},"ranked":{"output":"4/3","full":5,"output_rank":43},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"4/3","full":5,"output_rank":28},"astar":{"output":"4/3","full":5,"output_rank":23},"a-up":{"output":"4/3","full":5,"output_rank":28},"b-up":{"output":"4/3","full":5,"output_rank":28},"ranked":{"output":"4/3","full":5,"output_rank":28},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2024","title":"SalChartQA: Question-driven Saliency on Information Visualisations.","key":"conf/chi/WangWAEHBB24","venue":"CHI","icore2026":"A*","theory_venue":false,"weight":"1/7"},{"year":"2024","title":"Mouse2Vec: Learning Reusable Semantic Representations of Mouse Behaviour.","key":"conf/chi/ZhangHBB24","venue":"CHI","icore2026":"A*","theory_venue":false,"weight":"1/4"},{"year":"2023","title":"SUPREYES: SUPer Resolutin for EYES Using Implicit Neural Representation Learning.","key":"conf/uist/JiaoHBB23","venue":"UIST","icore2026":"A*","theory_venue":false,"weight":"1/4"},{"year":"2023","title":"Usable and Fast Interactive Mental Face Reconstruction.","key":"conf/uist/StrohmBB23","venue":"UIST","icore2026":"A*","theory_venue":false,"weight":"1/3"},{"year":"2022","title":"Designing for Noticeability: Understanding the Impact of Visual Importance on Desktop Notifications.","key":"conf/chi/0001SBB22","venue":"CHI","icore2026":"A*","theory_venue":false,"weight":"1/4"},{"year":"2021","title":"Neural Photofit: Gaze-based Mental Image Reconstruction.","key":"conf/iccv/StrohmSM0BB21","venue":"ICCV","icore2026":"A*","theory_venue":false,"weight":"1/6"},{"year":"2020","title":"Quantification of Users' Visual Attention During Everyday Mobile Device Interactions.","key":"conf/chi/BaceSB20","venue":"CHI","icore2026":"A*","theory_venue":false,"weight":"1/3"}],"other":[{"year":"2024","title":"Saliency3D: A 3D Saliency Dataset Collected on Screen.","key":"conf/etra/WangDB0B24","venue":"ETRA","category":"outside","reason":""},{"year":"2023","title":"Multimodal Integration of Human-Like Attention in Visual Question Answering.","key":"conf/cvpr/SoodKMTBB23","venue":"CVPR Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Exploring Natural Language Processing Methods for Interactive Behaviour Modelling.","key":"conf/interact/ZhangBHSBB23","venue":"INTERACT (3)","category":"outside","reason":""},{"year":"2022","title":"Neuro-Symbolic Visual Dialog.","key":"conf/coling/AbdessaiedBB22","venue":"COLING","category":"outside","reason":""},{"year":"2022","title":"Impact of Gaze Uncertainty on AOIs in Information Visualisations.","key":"conf/etra/WangKBWB22","venue":"ETRA","category":"outside","reason":""},{"year":"2022","title":"Facial Composite Generation with Iterative Human Feedback.","key":"conf/gazeml/StrohmSTBB22","venue":"Gaze Meets ML","category":"outside","reason":""},{"year":"2020","title":"Combining Gaze Estimation and Optical Flowfor Pursuits Interaction.","key":"conf/etra/BaceBWB20","venue":"ETRA","category":"outside","reason":""},{"year":"2018","title":"Wearable eye tracker calibration at your fingertips.","key":"conf/etra/BaceSS18","venue":"ETRA","category":"outside","reason":""},{"year":"2017","title":"HandshakAR: wearable augmented reality system for effortless information sharing.","key":"conf/aughuman/BaceSSC17","venue":"AH","category":"pending","reason":"Pagination absent or unclear"},{"year":"2017","title":"Augmenting human interaction capabilities with proximity, natural gestures, and eye gaze.","key":"conf/mhci/Bace17","venue":"MobileHCI","category":"pending","reason":"Short or irregular page range"},{"year":"2016","title":"ubiGaze: ubiquitous augmented reality messaging using gaze gestures.","key":"conf/siggraph/BaceLGG16","venue":"SIGGRAPH ASIA Mobile Graphics and Interactive Applications","category":"outside","reason":""},{"year":"2015","title":"Lightweight Indoor Localization System.","key":"conf/mwcn/BaceP15","venue":"WMNC","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

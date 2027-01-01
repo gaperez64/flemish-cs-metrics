@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"9/20","full":2,"output_rank":69},"astar":{"output":"1/4","full":1,"output_rank":71},"a-up":{"output":"1/4","full":1,"output_rank":79},"b-up":{"output":"9/20","full":2,"output_rank":68},"ranked":{"output":"9/20","full":2,"output_rank":68},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"1/5","full":1,"output_rank":6},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"9/20","full":2,"output_rank":16},"astar":{"output":"1/4","full":1,"output_rank":15},"a-up":{"output":"1/4","full":1,"output_rank":16},"b-up":{"output":"9/20","full":2,"output_rank":16},"ranked":{"output":"9/20","full":2,"output_rank":16},"a":{"output":"0","full":0,"output_rank":12},"b":{"output":"1/5","full":1,"output_rank":5},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}},"department-cs":{"all":{"output":"9/20","full":2,"output_rank":47},"astar":{"output":"1/4","full":1,"output_rank":47},"a-up":{"output":"1/4","full":1,"output_rank":52},"b-up":{"output":"9/20","full":2,"output_rank":46},"ranked":{"output":"9/20","full":2,"output_rank":46},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"1/5","full":1,"output_rank":4},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}},"department-theory":{"all":{"output":"9/20","full":2,"output_rank":12},"astar":{"output":"1/4","full":1,"output_rank":11},"a-up":{"output":"1/4","full":1,"output_rank":12},"b-up":{"output":"9/20","full":2,"output_rank":12},"ranked":{"output":"9/20","full":2,"output_rank":12},"a":{"output":"0","full":0,"output_rank":8},"b":{"output":"1/5","full":1,"output_rank":4},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}},"2014-2023":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"1/4","full":1,"output_rank":72},"a-up":{"output":"1/4","full":1,"output_rank":80},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"1/4","full":1,"output_rank":16},"astar":{"output":"1/4","full":1,"output_rank":15},"a-up":{"output":"1/4","full":1,"output_rank":16},"b-up":{"output":"1/4","full":1,"output_rank":16},"ranked":{"output":"1/4","full":1,"output_rank":16},"a":{"output":"0","full":0,"output_rank":12},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}},"department-cs":{"all":{"output":"1/4","full":1,"output_rank":50},"astar":{"output":"1/4","full":1,"output_rank":45},"a-up":{"output":"1/4","full":1,"output_rank":49},"b-up":{"output":"1/4","full":1,"output_rank":49},"ranked":{"output":"1/4","full":1,"output_rank":49},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}},"department-theory":{"all":{"output":"1/4","full":1,"output_rank":12},"astar":{"output":"1/4","full":1,"output_rank":11},"a-up":{"output":"1/4","full":1,"output_rank":12},"b-up":{"output":"1/4","full":1,"output_rank":12},"ranked":{"output":"1/4","full":1,"output_rank":12},"a":{"output":"0","full":0,"output_rank":8},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2024","venue":"MFCS","title":"Minimal Obstructions to C₅-Coloring in Hereditary Graph Classes.","key":"conf/mfcs/GoedgebeurJORS24","icore2026":"B","theory_venue":true,"weight":"1/5"},{"year":"2016","venue":"SODA","title":"Obstructions for three-coloring graphs with one forbidden induced subgraph.","key":"conf/soda/ChudnovskyGSZ16","icore2026":"A*","theory_venue":true,"weight":"1/4"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"9/20","full":2,"output_rank":69},"astar":{"output":"1/4","full":1,"output_rank":71},"a-up":{"output":"1/4","full":1,"output_rank":79},"b-up":{"output":"9/20","full":2,"output_rank":68},"ranked":{"output":"9/20","full":2,"output_rank":68},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"1/5","full":1,"output_rank":6},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"9/20","full":2,"output_rank":16},"astar":{"output":"1/4","full":1,"output_rank":15},"a-up":{"output":"1/4","full":1,"output_rank":16},"b-up":{"output":"9/20","full":2,"output_rank":16},"ranked":{"output":"9/20","full":2,"output_rank":16},"a":{"output":"0","full":0,"output_rank":12},"b":{"output":"1/5","full":1,"output_rank":5},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}},"department-cs":{"all":{"output":"9/20","full":2,"output_rank":47},"astar":{"output":"1/4","full":1,"output_rank":47},"a-up":{"output":"1/4","full":1,"output_rank":52},"b-up":{"output":"9/20","full":2,"output_rank":46},"ranked":{"output":"9/20","full":2,"output_rank":46},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"1/5","full":1,"output_rank":4},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}},"department-theory":{"all":{"output":"9/20","full":2,"output_rank":12},"astar":{"output":"1/4","full":1,"output_rank":11},"a-up":{"output":"1/4","full":1,"output_rank":12},"b-up":{"output":"9/20","full":2,"output_rank":12},"ranked":{"output":"9/20","full":2,"output_rank":12},"a":{"output":"0","full":0,"output_rank":8},"b":{"output":"1/5","full":1,"output_rank":4},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}},"2014-2023":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"1/4","full":1,"output_rank":72},"a-up":{"output":"1/4","full":1,"output_rank":80},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"1/4","full":1,"output_rank":16},"astar":{"output":"1/4","full":1,"output_rank":15},"a-up":{"output":"1/4","full":1,"output_rank":16},"b-up":{"output":"1/4","full":1,"output_rank":16},"ranked":{"output":"1/4","full":1,"output_rank":16},"a":{"output":"0","full":0,"output_rank":12},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}},"department-cs":{"all":{"output":"1/4","full":1,"output_rank":50},"astar":{"output":"1/4","full":1,"output_rank":45},"a-up":{"output":"1/4","full":1,"output_rank":49},"b-up":{"output":"1/4","full":1,"output_rank":49},"ranked":{"output":"1/4","full":1,"output_rank":49},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}},"department-theory":{"all":{"output":"1/4","full":1,"output_rank":12},"astar":{"output":"1/4","full":1,"output_rank":11},"a-up":{"output":"1/4","full":1,"output_rank":12},"b-up":{"output":"1/4","full":1,"output_rank":12},"ranked":{"output":"1/4","full":1,"output_rank":12},"a":{"output":"0","full":0,"output_rank":8},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2024","title":"Minimal Obstructions to C₅-Coloring in Hereditary Graph Classes.","key":"conf/mfcs/GoedgebeurJORS24","venue":"MFCS","icore2026":"B","theory_venue":true,"weight":"1/5"},{"year":"2016","title":"Obstructions for three-coloring graphs with one forbidden induced subgraph.","key":"conf/soda/ChudnovskyGSZ16","venue":"SODA","icore2026":"A*","theory_venue":true,"weight":"1/4"}],"other":[{"year":"2025","title":"Vertex-Critical (P5,W4)-Free Graphs.","key":"conf/cocoon/XiaJGBCH25","venue":"COCOON (2)","category":"outside","reason":""},{"year":"2025","title":"Generation of Cycle Permutation Graphs and Permutation Snarks.","key":"conf/sofsem/GoedgebeurR25","venue":"SOFSEM (1)","category":"outside","reason":""},{"year":"2024","title":"Some Results on Critical (P5,H)-Free Graphs.","key":"conf/cocoon/XiaJGH24","venue":"COCOON (1)","category":"excluded","reason":"Duplicate of journals/tcs/XiaJGH25"},{"year":"2023","title":"Critical (P5,dart)-Free Graphs.","key":"conf/cocoa/XiaJGH23","venue":"COCOA (2)","category":"outside","reason":""},{"year":"2023","title":"On the Frank Number and Nowhere-Zero Flows on Graphs.","key":"conf/wg/GoedgebeurMR23","venue":"WG","category":"outside","reason":""},{"year":"2022","title":"An introduction to Computational Graph Theory and Generation Algorithms (invited paper).","key":"conf/itat/Goedgebeur22","venue":"ITAT","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"Colouring Graphs with No Induced Six-Vertex Path or Diamond.","key":"conf/cocoon/GoedgebeurHJM21","venue":"COCOON","category":"excluded","reason":"Duplicate of journals/tcs/GoedgebeurHJM23"},{"year":"2020","title":"k-Critical Graphs in P5-Free Graphs.","key":"conf/cocoon/CameronGHS20","venue":"COCOON","category":"excluded","reason":"Duplicate of journals/tcs/CameronGHS21"},{"year":"2016","title":"Exhaustive Generation of k-Critical ℋ-Free Graphs.","key":"conf/wg/GoedgebeurS16","venue":"WG","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

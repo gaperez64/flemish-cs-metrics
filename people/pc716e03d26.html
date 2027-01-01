@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"1/4","full":1,"output_rank":79},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"1/4","full":1,"output_rank":45},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"1/4","full":1,"output_rank":80},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"1/4","full":1,"output_rank":42},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2021","venue":"PKDD","title":"Disagreement Options: Task Adaptation Through Temporally Extended Actions.","key":"conf/pkdd/Hutsebaut-Buysse21","icore2026":"A","theory_venue":false,"weight":"1/4"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"1/4","full":1,"output_rank":79},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"1/4","full":1,"output_rank":45},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"1/4","full":1,"output_rank":82},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"1/4","full":1,"output_rank":80},"b-up":{"output":"1/4","full":1,"output_rank":80},"ranked":{"output":"1/4","full":1,"output_rank":81},"a":{"output":"1/4","full":1,"output_rank":42},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2021","title":"Disagreement Options: Task Adaptation Through Temporally Extended Actions.","key":"conf/pkdd/Hutsebaut-Buysse21","venue":"PKDD","icore2026":"A","theory_venue":false,"weight":"1/4"}],"other":[{"year":"2025","title":"Reducing the stability gap for continual learning at the edge with class balancing.","key":"conf/esann/WeiHSM25","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2025","title":"Advancing MOSFET Fault Type Detection Through Data-Driven Unsupervised Learning.","key":"conf/iecon/AlfahamKEMVMM25","venue":"IECON","category":"outside","reason":""},{"year":"2025","title":"Action-Conditioned Hamiltonian Generative Networks (AC-HGN) for Supervised and Reinforcement Learning.","key":"conf/l4dc/TrochMM25","venue":"L4DC","category":"outside","reason":""},{"year":"2024","title":"Dataset condensation with latent quantile matching.","key":"conf/cvpr/WeiSM22","venue":"CVPR Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2024","title":"Online Adaptation of Compressed Models by Pre-Training and Task-Relevant Pruning.","key":"conf/esann/AveHWM24","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2024","title":"Policy Compression for Low-Power Intelligent Scaling in Software-Based Network Architectures.","key":"conf/noms/AveSCSM24","venue":"NOMS","category":"outside","reason":""},{"year":"2024","title":"Physical Ergonomics Anticipation with Human Motion Prediction.","key":"conf/visigrapp/BillastBBSM24","venue":"VISIGRAPP (4): VISAPP","category":"outside","reason":""},{"year":"2024","title":"Unsupervised Domain Adaptation for Human Pose Action Recognition.","key":"conf/visigrapp/BillastSM24","venue":"VISIGRAPP (2): VISAPP","category":"outside","reason":""},{"year":"2024","title":"Benchmarking Sensitivity of Continual Graph Learning for Skeleton-Based Action Recognition.","key":"conf/visigrapp/WeiSM24","venue":"VISIGRAPP (2): VISAPP","category":"outside","reason":""},{"year":"2023","title":"Multi-Agent Counterfactual Communication Using Difference Rewards Policy Gradients.","key":"conf/bnaic/VannesteVSMHM23","venue":"BNAIC/BENELEARN","category":"outside","reason":""},{"year":"2023","title":"Towards graph-based forecasting with attention for real-world restaurant sales.","key":"conf/icdm/MouraKDMS23","venue":"ICDM (Workshops)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Directed Real-World Learned Exploration.","key":"conf/iros/Hutsebaut-Buysse23","venue":"IROS","category":"outside","reason":""},{"year":"2023","title":"Human Motion Prediction on the IKEA-ASM Dataset.","key":"conf/visapp/BillastMSOL23","venue":"VISIGRAPP (5: VISAPP)","category":"outside","reason":""},{"year":"2022","title":"On-device Deep Learning Location Category Inference Model.","key":"conf/bnaic/MusaevMTUSH22","venue":"BNAIC/BENELEARN","category":"outside","reason":""},{"year":"2022","title":"Object Detection To Enable Autonomous Vessels On European Inland Waterways.","key":"conf/iecon/BillastJVVVAMSO22","venue":"IECON","category":"outside","reason":""},{"year":"2022","title":"Safety Aware Autonomous Path Planning Using Model Predictive Reinforcement Learning for Inland Waterways.","key":"conf/iecon/VannesteVVJBAMS22","venue":"IECON","category":"outside","reason":""},{"year":"2022","title":"Deep Set Conditioned Latent Representations for Action Recognition.","key":"conf/visapp/SinghSMHOL22","venue":"VISIGRAPP (5: VISAPP)","category":"outside","reason":""},{"year":"2021","title":"Learning to Communicate with Reinforcement Learning for an Adaptive Traffic Control System.","key":"conf/3pgcic/VannesteBBVMMLH21","venue":"3PGCIC","category":"outside","reason":""},{"year":"2021","title":"Mixed Cooperative-Competitive Communication Using Multi-agent Reinforcement Learning.","key":"conf/3pgcic/VannesteWVMMLH21","venue":"3PGCIC","category":"outside","reason":""},{"year":"2021","title":"Object Detection with Semi-supervised Adversarial Domain Adaptation for Real-Time Edge Devices.","key":"conf/bnaic/BillastSMHOL21","venue":"BNAIC/BENELEARN","category":"outside","reason":""},{"year":"2021","title":"Task Independent Capsule-Based Agents for Deep Q-Learning.","key":"conf/bnaic/SinghSMHOL21","venue":"BNAIC/BENELEARN","category":"outside","reason":""},{"year":"2021","title":"Low Cost Player Tracking in Field Hockey.","key":"conf/pkdd/MouraKDMLSHL21","venue":"MLSA@PKDD/ECML","category":"excluded","reason":"Non-archival title or side track"},{"year":"2020","title":"Language Grounded Task-Adaptation in Reinforcement Learning.","key":"conf/esann/Hutsebaut-Buysse20","venue":"ESANN","category":"outside","reason":""},{"year":"2019","title":"HTMRL: Biologically Plausible Reinforcement Learning with Hierarchical Temporal Memory.","key":"conf/bnaic/StruyeML19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

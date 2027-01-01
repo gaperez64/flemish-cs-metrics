@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"16/15","full":4,"output_rank":54},"astar":{"output":"9/10","full":3,"output_rank":48},"a-up":{"output":"16/15","full":4,"output_rank":54},"b-up":{"output":"16/15","full":4,"output_rank":54},"ranked":{"output":"16/15","full":4,"output_rank":54},"a":{"output":"1/6","full":1,"output_rank":52},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"16/15","full":4,"output_rank":12},"astar":{"output":"9/10","full":3,"output_rank":9},"a-up":{"output":"16/15","full":4,"output_rank":12},"b-up":{"output":"16/15","full":4,"output_rank":12},"ranked":{"output":"16/15","full":4,"output_rank":12},"a":{"output":"1/6","full":1,"output_rank":11},"b":{"output":"0","full":0,"output_rank":8},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}},"2014-2023":{"cs":{"all":{"output":"167/120","full":6,"output_rank":40},"astar":{"output":"41/40","full":4,"output_rank":42},"a-up":{"output":"167/120","full":6,"output_rank":40},"b-up":{"output":"167/120","full":6,"output_rank":40},"ranked":{"output":"167/120","full":6,"output_rank":40},"a":{"output":"11/30","full":2,"output_rank":36},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"167/120","full":6,"output_rank":11},"astar":{"output":"41/40","full":4,"output_rank":10},"a-up":{"output":"167/120","full":6,"output_rank":10},"b-up":{"output":"167/120","full":6,"output_rank":11},"ranked":{"output":"167/120","full":6,"output_rank":11},"a":{"output":"11/30","full":2,"output_rank":11},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2022","venue":"CRYPTO","title":"Differential Cryptanalysis in the Fixed-Key Model.","key":"conf/crypto/BeyneR22","icore2026":"A*","theory_venue":true,"weight":"1/2"},{"year":"2020","venue":"ASIACRYPT","title":"A Bit-Vector Differential Model for the Modular Addition by a Constant.","key":"conf/asiacrypt/AzimiRSMAR20","icore2026":"A","theory_venue":true,"weight":"1/6"},{"year":"2016","venue":"CRYPTO","title":"New Insights on AES-Like SPN Ciphers.","key":"conf/crypto/SunL0QR16","icore2026":"A*","theory_venue":true,"weight":"1/5"},{"year":"2016","venue":"EUROCRYPT","title":"Provable Security Evaluation of Structures Against Impossible Differential and Zero Correlation Linear Cryptanalysis.","key":"conf/eurocrypt/SunLGRL16","icore2026":"A*","theory_venue":true,"weight":"1/5"},{"year":"2015","venue":"CRYPTO","title":"Links Among Impossible Differential, Integral and Zero Correlation Linear Cryptanalysis.","key":"conf/crypto/SunLRLCWAL15","icore2026":"A*","theory_venue":true,"weight":"1/8"},{"year":"2014","venue":"ASIACRYPT","title":"Higher-Order Threshold Implementations.","key":"conf/asiacrypt/BilginGNNR14","icore2026":"A","theory_venue":true,"weight":"1/5"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"16/15","full":4,"output_rank":54},"astar":{"output":"9/10","full":3,"output_rank":48},"a-up":{"output":"16/15","full":4,"output_rank":54},"b-up":{"output":"16/15","full":4,"output_rank":54},"ranked":{"output":"16/15","full":4,"output_rank":54},"a":{"output":"1/6","full":1,"output_rank":52},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"16/15","full":4,"output_rank":12},"astar":{"output":"9/10","full":3,"output_rank":9},"a-up":{"output":"16/15","full":4,"output_rank":12},"b-up":{"output":"16/15","full":4,"output_rank":12},"ranked":{"output":"16/15","full":4,"output_rank":12},"a":{"output":"1/6","full":1,"output_rank":11},"b":{"output":"0","full":0,"output_rank":8},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}},"2014-2023":{"cs":{"all":{"output":"167/120","full":6,"output_rank":40},"astar":{"output":"41/40","full":4,"output_rank":42},"a-up":{"output":"167/120","full":6,"output_rank":40},"b-up":{"output":"167/120","full":6,"output_rank":40},"ranked":{"output":"167/120","full":6,"output_rank":40},"a":{"output":"11/30","full":2,"output_rank":36},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"theory":{"all":{"output":"167/120","full":6,"output_rank":11},"astar":{"output":"41/40","full":4,"output_rank":10},"a-up":{"output":"167/120","full":6,"output_rank":10},"b-up":{"output":"167/120","full":6,"output_rank":11},"ranked":{"output":"167/120","full":6,"output_rank":11},"a":{"output":"11/30","full":2,"output_rank":11},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":2}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2022","title":"Differential Cryptanalysis in the Fixed-Key Model.","key":"conf/crypto/BeyneR22","venue":"CRYPTO","icore2026":"A*","theory_venue":true,"weight":"1/2"},{"year":"2020","title":"A Bit-Vector Differential Model for the Modular Addition by a Constant.","key":"conf/asiacrypt/AzimiRSMAR20","venue":"ASIACRYPT","icore2026":"A","theory_venue":true,"weight":"1/6"},{"year":"2016","title":"New Insights on AES-Like SPN Ciphers.","key":"conf/crypto/SunL0QR16","venue":"CRYPTO","icore2026":"A*","theory_venue":true,"weight":"1/5"},{"year":"2016","title":"Provable Security Evaluation of Structures Against Impossible Differential and Zero Correlation Linear Cryptanalysis.","key":"conf/eurocrypt/SunLGRL16","venue":"EUROCRYPT","icore2026":"A*","theory_venue":true,"weight":"1/5"},{"year":"2015","title":"Links Among Impossible Differential, Integral and Zero Correlation Linear Cryptanalysis.","key":"conf/crypto/SunLRLCWAL15","venue":"CRYPTO","icore2026":"A*","theory_venue":true,"weight":"1/8"},{"year":"2014","title":"Higher-Order Threshold Implementations.","key":"conf/asiacrypt/BilginGNNR14","venue":"ASIACRYPT","icore2026":"A","theory_venue":true,"weight":"1/5"}],"other":[{"year":"2022","title":"Guarding the First Order: The Rise of AES Maskings.","key":"conf/cardis/AskelandDNRZ22","venue":"CARDIS","category":"outside","reason":""},{"year":"2022","title":"RAMus- A New Lightweight Block Cipher for RAM Encryption.","key":"conf/scn/PosteucaR22","venue":"SCN","category":"outside","reason":""},{"year":"2020","title":"Rotational Cryptanalysis on MAC Algorithm Chaskey.","key":"conf/acns/KralevaAR20","venue":"ACNS (1)","category":"outside","reason":""},{"year":"2020","title":"Cryptanalysis of the Permutation Based Algorithm SpoC.","key":"conf/indocrypt/KralevaPR20","venue":"INDOCRYPT","category":"outside","reason":""},{"year":"2019","title":"TIS'19: Theory of Implementation Security Workshop 2019.","key":"conf/ccs/BilginNR19","venue":"CCS","category":"pending","reason":"Short or irregular page range"},{"year":"2019","title":"Threshold Implementations in the Robust Probing Model.","key":"conf/ccs/DhoogheNR19","venue":"TIS@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2019","title":"Design Trade-offs in Threshold Implementations.","key":"conf/icecsys/BozilovNR19","venue":"ICECS","category":"outside","reason":""},{"year":"2018","title":"Guards in Action: First-Order SCA Secure Implementations of Ketje Without Additional Randomness.","key":"conf/dsd/ArribasNR18","venue":"DSD","category":"outside","reason":""},{"year":"2018","title":"VerMI: Verification Tool for Masked Implementations.","key":"conf/icecsys/ArribasNR18","venue":"ICECS","category":"outside","reason":""},{"year":"2017","title":"Does Coupling Affect the Security of Masked Implementations?","key":"conf/cosade/CnuddeBGNNR17","venue":"COSADE","category":"outside","reason":""},{"year":"2016","title":"Automatic Search of Linear Trails in ARX with Applications to SPECK and Chaskey.","key":"conf/acns/LiuWR16","venue":"ACNS","category":"outside","reason":""},{"year":"2016","title":"Theory of Implementation Security Workshop (TIs 2016).","key":"conf/ccs/BilginNR16","venue":"CCS","category":"pending","reason":"Short or irregular page range"},{"year":"2016","title":"Masking AES With d+1 Shares in Hardware.","key":"conf/ccs/CnuddeRBNNR16","venue":"TIS@CCS","category":"excluded","reason":"Non-archival title or side track"},{"year":"2016","title":"Masking AES with d+1 Shares in Hardware.","key":"conf/ches/CnuddeRBNNR16","venue":"CHES","category":"outside","reason":""},{"year":"2016","title":"Improved Fault Analysis on SIMON Block Cipher Family.","key":"conf/fdtc/ChenFRLFL16","venue":"FDTC","category":"outside","reason":""},{"year":"2016","title":"On Linear Hulls and Trails.","key":"conf/indocrypt/AshurR16","venue":"INDOCRYPT","category":"outside","reason":""},{"year":"2015","title":"A New Classification of 4-bit Optimal S-boxes and Its Application to PRESENT, RECTANGLE and SPONGENT.","key":"conf/fse/ZhangBRL15","venue":"FSE","category":"outside","reason":""},{"year":"2014","title":"A More Efficient AES Threshold Implementation.","key":"conf/africacrypt/BilginGNNR14","venue":"AFRICACRYPT","category":"outside","reason":""},{"year":"2014","title":"Collision Attack on 5 Rounds of Grøstl.","key":"conf/fse/MendelRS14","venue":"FSE","category":"outside","reason":""},{"year":"2014","title":"Cryptanalysis of Reduced-Round SIMON32 and SIMON48.","key":"conf/indocrypt/WangLVSRT14","venue":"INDOCRYPT","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

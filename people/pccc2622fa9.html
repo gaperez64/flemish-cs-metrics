@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"47/60","full":3,"output_rank":58},"astar":{"output":"9/20","full":2,"output_rank":62},"a-up":{"output":"47/60","full":3,"output_rank":58},"b-up":{"output":"47/60","full":3,"output_rank":58},"ranked":{"output":"47/60","full":3,"output_rank":58},"a":{"output":"1/3","full":1,"output_rank":38},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"47/60","full":3,"output_rank":38},"astar":{"output":"9/20","full":2,"output_rank":41},"a-up":{"output":"47/60","full":3,"output_rank":38},"b-up":{"output":"47/60","full":3,"output_rank":38},"ranked":{"output":"47/60","full":3,"output_rank":38},"a":{"output":"1/3","full":1,"output_rank":26},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"47/60","full":3,"output_rank":54},"astar":{"output":"9/20","full":2,"output_rank":60},"a-up":{"output":"47/60","full":3,"output_rank":54},"b-up":{"output":"47/60","full":3,"output_rank":54},"ranked":{"output":"47/60","full":3,"output_rank":54},"a":{"output":"1/3","full":1,"output_rank":37},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"47/60","full":3,"output_rank":35},"astar":{"output":"9/20","full":2,"output_rank":39},"a-up":{"output":"47/60","full":3,"output_rank":35},"b-up":{"output":"47/60","full":3,"output_rank":35},"ranked":{"output":"47/60","full":3,"output_rank":35},"a":{"output":"1/3","full":1,"output_rank":24},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2022","venue":"ICLR","title":"Topologically Regularized Data Embeddings.","key":"conf/iclr/VandaeleKLBS22","icore2026":"A*","theory_venue":false,"weight":"1/5"},{"year":"2018","venue":"PKDD","title":"Local Topological Data Analysis to Uncover the Global Structure of Data Approaching Graph-Structured Topologies.","key":"conf/pkdd/VandaeleBS18","icore2026":"A","theory_venue":false,"weight":"1/3"},{"year":"2017","venue":"NeurIPS","title":"Lower bounds on the robustness to adversarial perturbations.","key":"conf/nips/PeckRGS17","icore2026":"A*","theory_venue":false,"weight":"1/4"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"47/60","full":3,"output_rank":58},"astar":{"output":"9/20","full":2,"output_rank":62},"a-up":{"output":"47/60","full":3,"output_rank":58},"b-up":{"output":"47/60","full":3,"output_rank":58},"ranked":{"output":"47/60","full":3,"output_rank":58},"a":{"output":"1/3","full":1,"output_rank":38},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"47/60","full":3,"output_rank":38},"astar":{"output":"9/20","full":2,"output_rank":41},"a-up":{"output":"47/60","full":3,"output_rank":38},"b-up":{"output":"47/60","full":3,"output_rank":38},"ranked":{"output":"47/60","full":3,"output_rank":38},"a":{"output":"1/3","full":1,"output_rank":26},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"47/60","full":3,"output_rank":54},"astar":{"output":"9/20","full":2,"output_rank":60},"a-up":{"output":"47/60","full":3,"output_rank":54},"b-up":{"output":"47/60","full":3,"output_rank":54},"ranked":{"output":"47/60","full":3,"output_rank":54},"a":{"output":"1/3","full":1,"output_rank":37},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"47/60","full":3,"output_rank":35},"astar":{"output":"9/20","full":2,"output_rank":39},"a-up":{"output":"47/60","full":3,"output_rank":35},"b-up":{"output":"47/60","full":3,"output_rank":35},"ranked":{"output":"47/60","full":3,"output_rank":35},"a":{"output":"1/3","full":1,"output_rank":24},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2022","title":"Topologically Regularized Data Embeddings.","key":"conf/iclr/VandaeleKLBS22","venue":"ICLR","icore2026":"A*","theory_venue":false,"weight":"1/5"},{"year":"2018","title":"Local Topological Data Analysis to Uncover the Global Structure of Data Approaching Graph-Structured Topologies.","key":"conf/pkdd/VandaeleBS18","venue":"PKDD","icore2026":"A","theory_venue":false,"weight":"1/3"},{"year":"2017","title":"Lower bounds on the robustness to adversarial perturbations.","key":"conf/nips/PeckRGS17","venue":"NeurIPS","icore2026":"A*","theory_venue":false,"weight":"1/4"}],"other":[{"year":"2024","title":"Pattern or Artifact? Interactively Exploring Embedding Quality with TRACE.","key":"conf/pkdd/HeiterMSGBSL24","venue":"ECML/PKDD (8)","category":"pending","reason":"Check short track"},{"year":"2023","title":"Efficient Approximation of Asymmetric Shapley Values Using Functional Decomposition.","key":"conf/cdmake/GevaertSHS23","venue":"CD-MAKE","category":"outside","reason":""},{"year":"2022","title":"The Curse Revisited: When are Distances Informative for the Ground Truth in Noisy High-Dimensional Data?","key":"conf/aistats/VandaeleKBS22","venue":"AISTATS","category":"outside","reason":""},{"year":"2022","title":"Distilling Deep RL Models Into Interpretable Neuro-Fuzzy Systems.","key":"conf/fuzzIEEE/GevaertPS22","venue":"FUZZ-IEEE","category":"outside","reason":""},{"year":"2022","title":"BioSegment: Active Learning segmentation for 3D electron microscopy imaging.","key":"conf/pkdd/RombautRS22","venue":"IAL@PKDD/ECML","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"A study on the calibration of fingerprint classifiers.","key":"conf/bigdataconf/PeraltaTLS21","venue":"IEEE BigData","category":"outside","reason":""},{"year":"2020","title":"Graph Approximations to Geodesics on Metric Graphs.","key":"conf/icpr/VandaeleSB20","venue":"ICPR","category":"outside","reason":""},{"year":"2019","title":"Distributed, Numerically Stable Distance and Covariance Computation with MPI for Extremely Large Datasets.","key":"conf/bigdata/PeraltaS19","venue":"BigData Congress","category":"outside","reason":""},{"year":"2019","title":"Distillation of Deep Reinforcement Learning Models Using Fuzzy Inference Systems.","key":"conf/bnaic/GevaertPS19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Classification of Human White Blood Cells Using Machine Learning for Stain-Free Imaging Flow Cytometry.","key":"conf/bnaic/LippeveldKLFMSF19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Calibrated Multi-Probabilistic Prediction as a Defense against Adversarial Attacks.","key":"conf/bnaic/PeckGS19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Calibrated Multi-probabilistic Prediction as a Defense Against Adversarial Attacks.","key":"conf/bnaic/PeckGS19a","venue":"BNAIC/BENELEARN (Selected Papers)","category":"outside","reason":""},{"year":"2019","title":"Cost-Efficient Segmentation of Electron Microscopy Images Using Active Learning.","key":"conf/bnaic/RoelsS19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Detecting adversarial examples with inductive Venn-ABERS predictors.","key":"conf/esann/PeckGS19","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Domain Adaptive Segmentation In Volume Electron Microscopy Imaging.","key":"conf/isbi/RoelsHSPK19","venue":"ISBI","category":"outside","reason":""},{"year":"2017","title":"Interpretable convolutional neural networks for effective translation initiation site prediction.","key":"conf/bibm/ZuallaertKSN17","venue":"BIBM","category":"outside","reason":""},{"year":"2017","title":"Convolutional neural network pruning to accelerate membrane segmentation in electron microscopy.","key":"conf/isbi/RoelsVASP17","venue":"ISBI","category":"outside","reason":""},{"year":"2016","title":"Decreasing Time Consumption of Microscopy Image Segmentation Through Parallel Processing on the GPU.","key":"conf/acivs/RoelsVSGP16","venue":"ACIVS","category":"outside","reason":""},{"year":"2016","title":"Bayesian deconvolution of scanning electron microscopy images using point-spread function estimation and non-local regularization.","key":"conf/embc/RoelsAVLSP16","venue":"EMBC","category":"outside","reason":""},{"year":"2016","title":"Fuzzy rough sets for self-labelling: An exploratory analysis.","key":"conf/fuzzIEEE/VluymansMCS16","venue":"FUZZ-IEEE","category":"outside","reason":""},{"year":"2016","title":"Machine Learning Challenges for Single Cell Data.","key":"conf/pkdd/GassenDS16","venue":"ECML/PKDD (3)","category":"pending","reason":"Check short track"},{"year":"2015","title":"Evolutionary undersampling for imbalanced big data classification.","key":"conf/cec/TrigueroGVCBHS15","venue":"CEC","category":"outside","reason":""},{"year":"2015","title":"Unsupervised Trajectory Inference Using Graph Mining.","key":"conf/cibb/BaetsGDS15","venue":"CIBB","category":"outside","reason":""},{"year":"2015","title":"Fuzzy Rough Set Prototype Selection for Regression.","key":"conf/fuzzIEEE/VluymansSCTC15","venue":"FUZZ-IEEE","category":"outside","reason":""},{"year":"2015","title":"Distributed fuzzy rough prototype selection for Big Data regression.","key":"conf/nafips/VluymansASCTTC15","venue":"NAFIPS/WConSC","category":"outside","reason":""},{"year":"2015","title":"Semi-Supervised Fuzzy-Rough Feature Selection.","key":"conf/rsfdgrc/JensenVPCS15","venue":"RSFDGrC","category":"outside","reason":""},{"year":"2014","title":"Complex Aggregates over Clusters of Elements.","key":"conf/ilp/VensGDS14","venue":"ILP","category":"outside","reason":""},{"year":"2014","title":"Noise Analysis and Removal in 3D Electron Microscopy.","key":"conf/isvc/RoelsAVLSLP14","venue":"ISVC (1)","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

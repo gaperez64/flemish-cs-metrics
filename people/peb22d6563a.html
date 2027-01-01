@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2025","title":"Array Agnostic Multi-Channel Speech Presence Probability Estimation.","key":"conf/eusipco/TaoYKJCM25","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2025","title":"Study of Lightweight Transformer Architectures for Single-Channel Speech Enhancement.","key":"conf/eusipco/ZhaoM25","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2025","title":"Novel Training Paradigm and Ablation Study on Integrating Background Noise with Variable Accuracy for Noise-Aware Speech Enhancement.","key":"conf/imspa/SongZM25","venue":"ISPA","category":"outside","reason":""},{"year":"2024","title":"Enhancing Neural Speech Embeddings for Generative Speech Models.","key":"conf/apsipa/KimSMK24","venue":"APSIPA","category":"outside","reason":""},{"year":"2024","title":"On the Disentanglement and Robustness of Self-Supervised Speech Representations.","key":"conf/elinfocom/SongKMK24","venue":"ICEIC","category":"outside","reason":""},{"year":"2024","title":"Bitrate-Informed Coded Speech Enhancement Model.","key":"conf/elinfocom/ZhaoM24","venue":"ICEIC","category":"outside","reason":""},{"year":"2024","title":"Spectrum-Aware Neural Vocoder Based on Self-Supervised Learning for Speech Enhancement.","key":"conf/eusipco/SongKKM24","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2024","title":"Insights into Magnitude and Phase Estimation by Masking and Mapping in DNN-Based Multichannel Speaker Separation.","key":"conf/icassp/BohlenderSTM24","venue":"ICASSP Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2024","title":"Phase Reconstruction in Single Channel Speech Enhancement Based on Phase Gradients and Estimated Clean-Speech Amplitudes.","key":"conf/icassp/SongM24","venue":"ICASSP","category":"outside","reason":""},{"year":"2024","title":"Enhanced Deep Speech Separation in Clustered Ad Hoc Distributed Microphone Environments.","key":"conf/interspeech/KimKMK24","venue":"INTERSPEECH","category":"pending","reason":"Pagination absent or unclear"},{"year":"2024","title":"Weakly DOA Guided Speaker Separation with Random Look Directions and Iteratively Refined Target and Interference Priors.","key":"conf/iwaenc/BohlenderSTM24","venue":"IWAENC","category":"outside","reason":""},{"year":"2024","title":"Investigation On System Bandwidth For DNN-Based Binaural Sound Localisation For Hearing AIDS.","key":"conf/iwaenc/DammeKSMM24","venue":"IWAENC","category":"outside","reason":""},{"year":"2024","title":"Efficient, Cluster-Informed, Deep Speech Separation with Cross-Cluster Information in AD-HOC Wireless Acoustic Sensor Networks.","key":"conf/iwaenc/KindtKKM24","venue":"IWAENC","category":"outside","reason":""},{"year":"2024","title":"Salient sound extraction using deep neural networks predicting complex masks.","key":"conf/spa/GrzywalskiBSM24","venue":"SPA","category":"outside","reason":""},{"year":"2023","title":"Enhancing Multichannel Laser-Doppler Vibrometry Signals with Application to (Carotid-Femoral) Pulse Transit Time Estimation.","key":"conf/embc/BeeckmanLABBSM23","venue":"EMBC","category":"outside","reason":""},{"year":"2023","title":"Detecting Translocation of DNA Nanostructures Through Nanopores: First Steps Towards Structural Barcode Readout.","key":"conf/eusipco/UpreteeSMGMBFM23","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2023","title":"Improved Deep Speaker Localization and Tracking: Revised Training Paradigm and Controlled Latency.","key":"conf/icassp/BohlenderRM23","venue":"ICASSP","category":"outside","reason":""},{"year":"2023","title":"Exploiting Speaker Embeddings for Improved Microphone Clustering and Speech Separation in ad-hoc Microphone Arrays.","key":"conf/icassp/KindtTM23","venue":"ICASSP","category":"outside","reason":""},{"year":"2023","title":"Aiding Speech Harmonic Recovery in DNN-Based Single Channel Noise Reduction Using Cepstral Excitation Manipulation (CEM) Components.","key":"conf/icassp/SongM23","venue":"ICASSP","category":"outside","reason":""},{"year":"2023","title":"Margin-Mixup: A Method for Robust Speaker Verification In Multi-Speaker Audio.","key":"conf/icassp/ThienpondtMD23","venue":"ICASSP","category":"outside","reason":""},{"year":"2022","title":"Improved Separation of Closely-spaced Speakers by Exploiting Auxiliary Direction of Arrival Information within a U-Net Architecture.","key":"conf/avss/KindtBM22","venue":"AVSS","category":"outside","reason":""},{"year":"2022","title":"SoftVAD in iVector-Based Acoustic Scene Classification for Robustness to Foreground Speech.","key":"conf/eusipco/SongDDM22","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2022","title":"Drone Ego-Noise Cancellation for Improved Speech Capture using Deep Convolutional Autoencoder Assisted Multistage Beamforming.","key":"conf/fusion/SongKM22","venue":"FUSION","category":"outside","reason":""},{"year":"2022","title":"Audio-Visual Active Speaker Identification: A comparison of dense image-based features and sparse facial landmark-based features.","key":"conf/sdf/GeeromsAKKVM22","venue":"SDF","category":"outside","reason":""},{"year":"2021","title":"2D Acoustic Source Localisation Using Decentralised Deep Neural Networks on Distributed Microphone Arrays.","key":"conf/ITGspeech/KindtBM21","venue":"ITG Conference on Speech Communication","category":"outside","reason":""},{"year":"2021","title":"Neural Networks Using Full-Band and Subband Spatial Features for Mask Based Source Separation.","key":"conf/eusipco/BohlenderSTM21","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2021","title":"Robust Acoustic Scene Classification in the Presence of Active Foreground Speech.","key":"conf/eusipco/SongDMDM21","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2020","title":"Robust Period Estimation of Automated Cutting Systems by Improved Autocorrelation & Linear Regression Techniques.","key":"conf/eusipco/McAtearGM20","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2020","title":"Least-Squares DOA Estimation with an Informed Phase Unwrapping and Full Bandwidth Robustness.","key":"conf/icassp/BohlenderSTM20","venue":"ICASSP","category":"outside","reason":""},{"year":"2020","title":"Spectral refinement with adaptive window-size selection for voicing detection and fundamental frequency estimation.","key":"conf/isspit/MadhuK20","venue":"ISSPIT","category":"outside","reason":""},{"year":"2019","title":"A New Weighted NMF Algorithm For Missing Data Interpolation And Its Application To Speech Enhancement.","key":"conf/eusipco/ThakallapalliGM19","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2019","title":"Generalized Refinement of Short-Term Fourier Spectra in Time- and Frequency- Domain and its Combination with Polyphase Filterbanks.","key":"conf/isspit/KriniM19","venue":"ISSPIT","category":"outside","reason":""},{"year":"2018","title":"Source separation by fuzzy-membership value aware beamforming and masking in ad hoc arrays.","key":"conf/ITGspeech/GergenMM18","venue":"ITG Symposium on Speech Communication","category":"outside","reason":""},{"year":"2018","title":"Steered Mixture-of-Experts Approximation of Spherical Image Data.","key":"conf/eusipco/VerhackMWLS18","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2018","title":"A Priori SNR Computation for Speech Enhancement Based on Cepstral Envelope Estimation.","key":"conf/iwaenc/ElshamyMTF18","venue":"IWAENC","category":"outside","reason":""},{"year":"2018","title":"Source Separation by Feature-Based Clustering of Microphones in Ad Hoc Arrays.","key":"conf/iwaenc/GergenMM18","venue":"IWAENC","category":"outside","reason":""},{"year":"2017","title":"New insights into the role of the head radius in model-based binaural speaker localization.","key":"conf/eusipco/ZohourianMM17","venue":"EUSIPCO","category":"outside","reason":""},{"year":"2017","title":"Two-stage speech enhancement with manipulation of the cepstral excitation.","key":"conf/hscma/ElshamyMTF17","venue":"HSCMA","category":"outside","reason":""},{"year":"2015","title":"An iterative speech model-based a priori SNR estimator.","key":"conf/interspeech/ElshamyMTF15","venue":"INTERSPEECH","category":"outside","reason":""},{"year":"2014","title":"A hierarchical approach for the online, on-board detection and localisation of brake squeal using microphone arrays.","key":"conf/hscma/MadhuMRGF14","venue":"HSCMA","category":"outside","reason":""},{"year":"2014","title":"Speaker recognition performance under ideal-knowledge noise suppression: an investigation.","key":"conf/interspeech/MadhuJ14","venue":"SLAM@INTERSPEECH","category":"excluded","reason":"Non-archival title or side track"}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

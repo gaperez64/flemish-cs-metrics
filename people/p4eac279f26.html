@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"0","full":0,"output_rank":60},"b-up":{"output":"0","full":0,"output_rank":60},"ranked":{"output":"0","full":0,"output_rank":60},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"0","full":0,"output_rank":95},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"0","full":0,"output_rank":93},"b-up":{"output":"0","full":0,"output_rank":94},"ranked":{"output":"0","full":0,"output_rank":94},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":60},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"0","full":0,"output_rank":59},"b-up":{"output":"0","full":0,"output_rank":59},"ranked":{"output":"0","full":0,"output_rank":59},"a":{"output":"0","full":0,"output_rank":34},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"0","full":0,"output_rank":100},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"0","full":0,"output_rank":98},"b-up":{"output":"0","full":0,"output_rank":98},"ranked":{"output":"0","full":0,"output_rank":99},"a":{"output":"0","full":0,"output_rank":56},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"0","full":0,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"0","full":0,"output_rank":60},"b-up":{"output":"0","full":0,"output_rank":60},"ranked":{"output":"0","full":0,"output_rank":60},"a":{"output":"0","full":0,"output_rank":33},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[],"other":[{"year":"2025","title":"Using RISC-V Extensions to Support Software-Implemented Hardware Fault Tolerance.","key":"conf/dft/BlaereVB25","venue":"DFT","category":"outside","reason":""},{"year":"2025","title":"A Five-Dimensional Digital Twin Architecture for Real-Time and Non-Real-Time Safety Assurance of Autonomous Systems.","key":"conf/edcc/BuysseVBP25","venue":"EDCC-C","category":"outside","reason":""},{"year":"2025","title":"AMLOP: A Framework for the Operational Safety Assurance of Machine Learning Leveraging Model Monitoring.","key":"conf/ieeecai/WangBVPBV25","venue":"CAI","category":"outside","reason":""},{"year":"2024","title":"Enabling Remote Software and Firmware Updates for Bogie Control and Safety Systems.","key":"conf/edcc/VankeirsbilckLB24","venue":"EDCC","category":"outside","reason":""},{"year":"2024","title":"An Ontological Approach to Address Socio-Technical Gaps in Co-Engineering of Safety and Security.","key":"conf/icsrs/RamachandraVSYB24","venue":"ICSRS","category":"outside","reason":""},{"year":"2024","title":"Navigating the Waters of Object Detection: Evaluating the Robustness of Real-time Object Detection Models for Autonomous Surface Vehicles.","key":"conf/ieeecai/WangWZBPV24","venue":"CAI","category":"outside","reason":""},{"year":"2024","title":"Demo: Spiderweb - Reliability of AI on the Edge, Effects of Hardware Disturbances on Machine Learning Software.","key":"conf/ieeesec/VankeirsbilckB24","venue":"SEC","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"(POSTER) Unsupervised and Condition Invariant Anomaly Detection for The Constrained Edge.","key":"conf/dcoss/KancharlaVVBH23","venue":"DCOSS-IoT","category":"excluded","reason":"Non-archival title or side track"},{"year":"2023","title":"Modeling the Trade-off between Throughput and Reliability in a Bluetooth Low Energy Connection.","key":"conf/ewsn/PangCHB23","venue":"EWSN","category":"outside","reason":""},{"year":"2023","title":"Lightweight and Self Adaptive Model for Domain Invariant Bearing Fault Diagnosis.","key":"conf/iotbd/KancharlaVVBH23","venue":"IoTBDS","category":"outside","reason":""},{"year":"2023","title":"Simulation for Trade-off between Interference and Performance in a Bluetooth Low Energy Network.","key":"conf/trustcom/PangCTVHB23","venue":"TrustCom","category":"outside","reason":""},{"year":"2023","title":"Experimental Validation of Common Assumptions in Bluetooth Low Energy Interference Studies.","key":"conf/trustcom/PangVHB23","venue":"TrustCom","category":"outside","reason":""},{"year":"2022","title":"Case Study Analysis of STPA as Basis for Dynamic Safety Assurance of Autonomous Systems.","key":"conf/edcc/BuysseVVBP22","venue":"EDCC Workshops","category":"excluded","reason":"Non-archival title or side track"},{"year":"2022","title":"Challenges in the Co-assurance of Functional Safety and Cybersecurity in Industry 4.0.","key":"conf/icsrs/RamachandraVB22","venue":"ICSRS","category":"outside","reason":""},{"year":"2022","title":"Framework to Evaluate Deep Learning Algorithms for Edge Inference and Training.","key":"conf/pkdd/SorescuKBHV22","venue":"PKDD/ECML Workshops (1)","category":"excluded","reason":"Non-archival title or side track"},{"year":"2021","title":"Impact of Selective Implementation on Soft Error Detection Through Low-level Re-execution.","key":"conf/dasc/NiksereshtBVPB21","venue":"DASC/PiCom/CBDCom/CyberSciTech","category":"outside","reason":""},{"year":"2021","title":"Soft Error Detection through Low-level Re-execution.","key":"conf/icsrs/BlaereVB21","venue":"ICSRS","category":"outside","reason":""},{"year":"2020","title":"Using Hardware-In-Loop-Based Fault Injection to Determine the Effects of Control Flow Errors in Industrial Control Programs.","key":"conf/safecomp/VankeirsbilckHB20","venue":"SAFECOMP","category":"outside","reason":""},{"year":"2019","title":"A New Approach to Selectively Implement Control Flow Error Detection Techniques.","key":"conf/3pgcic/VankeirsbilckWH19","venue":"3PGCIC","category":"outside","reason":""},{"year":"2019","title":"Selective Duplication and Selective Comparison for Data Flow Error Detection.","key":"conf/icsrs/ThatiVBP19","venue":"ICSRS","category":"outside","reason":""},{"year":"2019","title":"Automatic Implementation of Control Flow Error Detection Techniques.","key":"conf/iscsic/VankeirsbilckHB19","venue":"ISCSIC","category":"outside","reason":""},{"year":"2019","title":"Control Flow Errors in an Industry 4.0 Setup: a Preliminary Study.","key":"conf/smc/VankeirsbilckWH19","venue":"SMC","category":"outside","reason":""},{"year":"2018","title":"CDFEDT: Comparison of Data Flow Error Detection Techniques in Embedded Systems: an Empirical Study.","key":"conf/IEEEares/ThatiVPPB18","venue":"ARES","category":"outside","reason":""},{"year":"2018","title":"An Improved Data Error Detection Technique for Dependable Embedded Software.","key":"conf/prdc/ThatiVPPB18","venue":"PRDC","category":"outside","reason":""},{"year":"2018","title":"Random Additive Control Flow Error Detection.","key":"conf/safecomp/VankeirsbilckPH18","venue":"SAFECOMP","category":"outside","reason":""},{"year":"2015","title":"Soft Error Protection in Safety Critical Embedded Applications: An Overview.","key":"conf/3pgcic/VankeirsbilckHB15","venue":"3PGCIC","category":"outside","reason":""},{"year":"2015","title":"Deterministically testing actor-based concurrent software.","key":"conf/sigsoft/CordemansSB15","venue":"A-TEST@SIGSOFT FSE","category":"excluded","reason":"Non-archival title or side track"},{"year":"2014","title":"Writing Parallel Embedded Software Effectively.","key":"conf/pdp/VinckeWLSB14","venue":"PDP","category":"outside","reason":""}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core

@@ -9,13 +9,18 @@
 <label>CORE 2026<select id="core"></select></label>
 </div>
 <p id="summary" aria-live="polite"></p>
+<div id="accounting">
+<p id="recordCount"></p>
+<div id="omissions"></div>
+<p class="meta">DBLP records include short papers, workshops, other side tracks and conference proceedings indexed as journal articles. The <a href="../venues.csv">venue shortlist</a> covers fields unevenly. CORE filters apply only within that list.</p>
+</div>
 <details id="log"><summary>Matching papers and credit</summary>
 <p class="meta">Each author receives an equal share. The grade belongs to the conference. Select a paper title to open its DBLP record.</p>
 <div class="scroll"><table><thead><tr><th>Year</th><th>Paper</th><th>Venue</th><th>CORE</th><th>Credit</th></tr></thead><tbody id="papers"></tbody></table></div>
 </details>
 </section>
 <script>
-const data={"filters":{"all":["All conferences",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"13/21","full":4,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"13/21","full":4,"output_rank":61},"b-up":{"output":"13/21","full":4,"output_rank":61},"ranked":{"output":"13/21","full":4,"output_rank":61},"a":{"output":"13/21","full":4,"output_rank":26},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"13/21","full":4,"output_rank":41},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"13/21","full":4,"output_rank":41},"b-up":{"output":"13/21","full":4,"output_rank":41},"ranked":{"output":"13/21","full":4,"output_rank":41},"a":{"output":"13/21","full":4,"output_rank":19},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"13/21","full":4,"output_rank":59},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"13/21","full":4,"output_rank":59},"b-up":{"output":"13/21","full":4,"output_rank":59},"ranked":{"output":"13/21","full":4,"output_rank":59},"a":{"output":"13/21","full":4,"output_rank":22},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"13/21","full":4,"output_rank":39},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"13/21","full":4,"output_rank":39},"b-up":{"output":"13/21","full":4,"output_rank":39},"ranked":{"output":"13/21","full":4,"output_rank":39},"a":{"output":"13/21","full":4,"output_rank":16},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2021","venue":"AAMAS","title":"Scalable Optimization for Wind Farm Control using Coordination Graphs.","key":"conf/atal/VerstraetenDBRL21","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2020","venue":"PKDD","title":"Deep Reinforcement Learning for Large-Scale Epidemic Control.","key":"conf/pkdd/LibinMVPHLN20","icore2026":"A","theory_venue":false,"weight":"1/7"},{"year":"2020","venue":"PKDD","title":"Interactive Multi-objective Reinforcement Learning in Multi-armed Bandits with Gaussian Process Utility Models.","key":"conf/pkdd/RoijersZLRBN20","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2018","venue":"PKDD","title":"Bayesian Best-Arm Identification for Selecting Influenza Mitigation Strategies.","key":"conf/pkdd/LibinVRGTLN18","icore2026":"A","theory_venue":false,"weight":"1/7"}]}, $=id=>document.getElementById(id);
+const data={"filters":{"all":["All listed venues",["A*","A","B","C",""]],"astar":["A* only",["A*"]],"a-up":["A* and A",["A*","A"]],"b-up":["B or higher",["A*","A","B"]],"ranked":["All graded",["A*","A","B","C"]],"a":["A only",["A"]],"b":["B only",["B"]],"c":["C only",["C"]],"unknown":["Grade missing",[""]]},"views":{"2016-2025":{"cs":{"all":{"output":"13/21","full":4,"output_rank":61},"astar":{"output":"0","full":0,"output_rank":83},"a-up":{"output":"13/21","full":4,"output_rank":61},"b-up":{"output":"13/21","full":4,"output_rank":61},"ranked":{"output":"13/21","full":4,"output_rank":61},"a":{"output":"13/21","full":4,"output_rank":26},"b":{"output":"0","full":0,"output_rank":9},"c":{"output":"0","full":0,"output_rank":3},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"13/21","full":4,"output_rank":41},"astar":{"output":"0","full":0,"output_rank":54},"a-up":{"output":"13/21","full":4,"output_rank":41},"b-up":{"output":"13/21","full":4,"output_rank":41},"ranked":{"output":"13/21","full":4,"output_rank":41},"a":{"output":"13/21","full":4,"output_rank":19},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}},"2014-2023":{"cs":{"all":{"output":"13/21","full":4,"output_rank":59},"astar":{"output":"0","full":0,"output_rank":86},"a-up":{"output":"13/21","full":4,"output_rank":59},"b-up":{"output":"13/21","full":4,"output_rank":59},"ranked":{"output":"13/21","full":4,"output_rank":59},"a":{"output":"13/21","full":4,"output_rank":22},"b":{"output":"0","full":0,"output_rank":7},"c":{"output":"0","full":0,"output_rank":4},"unknown":{"output":"0","full":0,"output_rank":3}},"department-cs":{"all":{"output":"13/21","full":4,"output_rank":39},"astar":{"output":"0","full":0,"output_rank":53},"a-up":{"output":"13/21","full":4,"output_rank":39},"b-up":{"output":"13/21","full":4,"output_rank":39},"ranked":{"output":"13/21","full":4,"output_rank":39},"a":{"output":"13/21","full":4,"output_rank":16},"b":{"output":"0","full":0,"output_rank":6},"c":{"output":"0","full":0,"output_rank":2},"unknown":{"output":"0","full":0,"output_rank":3}}}},"cohorts":{"cs":"CS research · All CS","theory":"CS research · Theory","department-cs":"CS departments · All CS","department-theory":"CS departments · Theory"},"papers":[{"year":"2021","title":"Scalable Optimization for Wind Farm Control using Coordination Graphs.","key":"conf/atal/VerstraetenDBRL21","venue":"AAMAS","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2020","title":"Deep Reinforcement Learning for Large-Scale Epidemic Control.","key":"conf/pkdd/LibinMVPHLN20","venue":"PKDD","icore2026":"A","theory_venue":false,"weight":"1/7"},{"year":"2020","title":"Interactive Multi-objective Reinforcement Learning in Multi-armed Bandits with Gaussian Process Utility Models.","key":"conf/pkdd/RoijersZLRBN20","venue":"PKDD","icore2026":"A","theory_venue":false,"weight":"1/6"},{"year":"2018","title":"Bayesian Best-Arm Identification for Selecting Influenza Mitigation Strategies.","key":"conf/pkdd/LibinVRGTLN18","venue":"PKDD","icore2026":"A","theory_venue":false,"weight":"1/7"}],"other":[{"year":"2024","title":"A Reinforcement Learning Framework for Studying Group and Individual Fairness.","key":"conf/atal/CimpeanJLN24","venue":"AAMAS","category":"pending","reason":"Short or irregular page range"},{"year":"2024","title":"A Systematic Analysis of Deep Learning Algorithms in High-Dimensional Data Regimes of Limited Size.","key":"conf/ictai/JaxyNL24","venue":"ICTAI","category":"outside","reason":""},{"year":"2023","title":"Scalar Reward is Not Enough.","key":"conf/atal/0001SKRRRHHMLDF23","venue":"AAMAS","category":"pending","reason":"Short or irregular page range"},{"year":"2023","title":"Tree species mapping in the Brussels Capital Region using deep learning and data fusion.","key":"conf/jurse/NeynsELC23","venue":"JURSE","category":"outside","reason":""},{"year":"2020","title":"Thompson Sampling for Factored Multi-Agent Bandits.","key":"conf/atal/VerstraetenBLRN20","venue":"AAMAS","category":"pending","reason":"Short or irregular page range"},{"year":"2020","title":"Fleet Control Using Coregionalized Gaussian Process Policy Iteration.","key":"conf/ecai/VerstraetenLN20","venue":"ECAI","category":"outside","reason":""},{"year":"2019","title":"Towards a Phylogenetic Measure to Quantify HIV Incidence.","key":"conf/bnaic/LibinVAGLN19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Towards a Phylogenetic Measure to Quantify HIV Incidence.","key":"conf/bnaic/LibinVAGLN19a","venue":"BNAIC/BENELEARN (Selected Papers)","category":"outside","reason":""},{"year":"2019","title":"Thompson Sampling for m-top Exploration.","key":"conf/bnaic/LibinVRWTN19","venue":"BNAIC/BENELEARN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"Deep hybrid approach for 3D plane segmentation.","key":"conf/esann/MarulandaLVN19","venue":"ESANN","category":"pending","reason":"Pagination absent or unclear"},{"year":"2019","title":"A Multi-objective Reinforcement Learning Algorithm for JSSP.","key":"conf/icann/Mendez-Hernandez19","venue":"ICANN (1)","category":"outside","reason":""},{"year":"2019","title":"Bayesian Anytime m-top Exploration.","key":"conf/ictai/LibinVRWTN19","venue":"ICTAI","category":"outside","reason":""},{"year":"2018","title":"IPC-Net: 3D Point-Cloud Segmentation Using Deep Inter-Point Convolutional Layers.","key":"conf/ictai/MarulandaLVN18","venue":"ICTAI","category":"outside","reason":""},{"year":"2017","title":"Efficient Evaluation of Influenza Mitigation Strategies Using Preventive Bandits.","key":"conf/atal/LibinVTRVN17","venue":"AAMAS Workshops (Visionary Papers)","category":"excluded","reason":"Non-archival title or side track"}]}, $=id=>document.getElementById(id);
 const [tab,params]=location.hash.slice(1).split('?'),args=new URLSearchParams(params);
 const metric=['output','impact','recognition'].includes(tab)?tab:'output';
 // Put the evidence for the ranking the reader came from first.
@@ -32,6 +37,33 @@ const population=(args.get('scope')==='department'?'department-':'')+(args.get('
 choices('population',Object.fromEntries(Object.keys(data.views[periods[0]]).map(k=>[k,data.cohorts[k]])),population);
 choices('core',Object.fromEntries(Object.entries(data.filters).map(([k,[label]])=>[k,label])),args.get('core'));
 $('log').open=metric==='output';
+function paperLink(paper){
+ const link=document.createElement('a');
+ link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
+ return link;
+}
+function explain(full,groups){
+ $('omissions').replaceChildren();
+ $('accounting').hidden=full==null;
+ if(full==null)return;
+ const labels={outside:'outside the venue shortlist',pending:'awaiting review',excluded:'excluded by publication rules',field:'outside the theory field',grade:'outside the selected CORE grades'};
+ let total=full;
+ for(const [category,papers] of Object.entries(groups)){
+  if(!papers.length)continue;
+  total+=papers.length;
+  const section=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  summary.textContent=papers.length+' '+labels[category];
+  for(const paper of papers){
+   const li=document.createElement('li');
+   li.append(paper.year+' · '+paper.venue+' · ',paperLink(paper));
+   const reason=category==='grade'?'CORE '+(paper.icore2026||'grade missing'):paper.reason;
+   if(reason)li.append(' · '+reason);
+   list.append(li);
+  }
+  section.append(summary,list);$('omissions').append(section);
+ }
+ $('recordCount').textContent=full+' of '+total+' DBLP proceedings records counted in this window.';
+}
 function show(){
  const period=$('period').value,group=$('population').value,core=$('core').value;
  const {output,full,output_rank}=data.views[period][group][core];
@@ -41,16 +73,21 @@ function show(){
   'Overall rank '+output_rank+' · '+Number((n/d).toFixed(3))+' credit · '+full+(full===1?' paper':' papers');
  $('papers').replaceChildren();
  $('log').hidden=!full;
+ const omitted={outside:[],pending:[],excluded:[],field:[],grade:[]};
+ const inWindow=paper=>start<=paper.year&&paper.year<=end;
+ for(const paper of data.other)if(inWindow(paper))omitted[paper.category].push(paper);
  for(const paper of data.papers){
-  if(!full||paper.year<start||paper.year>end||(group.endsWith('theory')&&!paper.theory_venue)||!grades.includes(paper.icore2026))continue;
-  const row=$('papers').insertRow(),link=document.createElement('a');
+  if(full==null||!inWindow(paper))continue;
+  if(group.endsWith('theory')&&!paper.theory_venue){omitted.field.push(paper);continue}
+  if(!grades.includes(paper.icore2026)){omitted.grade.push(paper);continue}
+  const row=$('papers').insertRow();
   row.insertCell().textContent=paper.year;
-  link.href='https://dblp.org/rec/'+paper.key;link.textContent=paper.title;
-  row.insertCell().append(link);
+  row.insertCell().append(paperLink(paper));
   row.insertCell().textContent=paper.venue;
   row.insertCell().textContent=paper.icore2026||'Missing';
   row.insertCell().textContent=paper.weight;
  }
+ explain(full,omitted);
  for(const [key,value] of Object.entries({
   scope:group.startsWith('department-')?'department':'',cohort:group.endsWith('theory')?'theory':'',
   period:period===periods[0]?'':period,core:core==='all'?'':core
