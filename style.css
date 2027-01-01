@@ -33,15 +33,9 @@ details{border-top:1px solid var(--line);padding:15px 0}
 #rankings{overflow-anchor:none}
 #head th{white-space:normal;line-height:1.35;vertical-align:bottom;overflow-wrap:normal}
 #head th:first-child{width:7em}
-#head th[title]{cursor:help}
 #outputGuide{border:0;padding:0;margin:0 0 12px;color:var(--accent);font-size:14px}
-#outputGuide dl{max-width:76em;display:grid;grid-template-columns:14em 1fr;gap:12px 24px;color:var(--ink);padding:16px;background:#e6eeea;border-radius:6px}
-#outputGuide dt{font-weight:600}
-#outputGuide dd{margin:0}
 @media(max-width:600px){main{margin-top:1.3rem}td,th{padding:9px}nav{gap:0}button{padding:10px 6px;font-size:14px}}
 @media(max-width:600px){
-  #outputGuide dl{display:block}
-  #outputGuide dd+dt{margin-top:12px}
   #metrics{display:grid;grid-template-columns:repeat(3,1fr);align-items:stretch;margin:8px 0 12px}
   #metrics button{line-height:1.3;padding:10px 4px}
   #body td:nth-child(2){min-width:12em}
@@ -56,11 +50,54 @@ details{border-top:1px solid var(--line);padding:15px 0}
 #scope span{display:inline-block;font-variant-numeric:tabular-nums;margin-left:4px;font-size:13px;opacity:.92}
 #scopeNote{flex:1 1 300px;color:var(--muted);max-width:60ch;margin:0;font-size:14px}
 .reason{display:block;color:#894411}
-#body td:nth-child(2){width:28%}
 #heading{margin:18px 0 4px}
 @media(max-width:600px){
   #scope{width:100%}
   #scope button{flex:1;padding:8px 3px;font-size:14px}
   .population{gap:8px}
   #heading{font-size:22px}
+}
+#head th:nth-child(3),#head th:last-child{width:20%}
+#body td:nth-child(2){width:auto}
+#head th:nth-child(n+3),#body td:nth-child(n+3){text-align:right}
+#rankings td:first-child{color:var(--muted)}
+#outputGuide p{color:var(--ink)}
+.profile{padding:1px 20px 4px;background:#e6eeea;border-radius:8px;margin:20px 0}
+.profile h2{margin-top:16px}
+.profile .filters{max-width:760px;grid-template-columns:2fr 1fr 1fr}
+#summary{font-weight:600;font-variant-numeric:tabular-nums}
+#papers td:nth-child(2){width:65%}
+.baseline{font-size:14px;color:var(--muted)}
+@media(max-width:720px){
+  .profile .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .profile label:first-child{grid-column:span 2}
+  .profile{padding:1px 10px 4px}
+  #rankings td,#rankings th{padding:9px 5px;font-size:13px;min-width:0}
+  #rankings small{font-size:12px}
+  #rankings th:first-child{width:4.7em}
+  #rankings th:nth-child(3){width:26%}
+  #rankings th:last-child{width:17%}
+  #rankings th{overflow-wrap:anywhere}
+  #rankings td:nth-child(2){min-width:7em}
+}
+@media(min-width:1040px){
+  main>.filters{grid-template-columns:.75fr .86fr 1.1fr 1fr 1fr 1.2fr 1.08fr}
+  main>.filters:has(#coreFilter[hidden]){grid-template-columns:repeat(6,1fr)}
+}
+@media(min-width:601px) and (max-width:1039px){
+  main>.filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+  main>.filters:has(#coreFilter[hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}
+  main>.filters:has(#coreFilter:not([hidden])) label:has(#query){grid-column:span 2}
+}
+@media(max-width:600px){
+  main>.filters:has(#coreFilter:not([hidden])) label:has(#limit){grid-column:span 2}
+}
+@media(max-width:720px){
+  #log table,#papers{display:block}
+  #log thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #papers tr{display:flex;flex-wrap:wrap;gap:6px 12px;border-bottom:1px solid var(--line);padding:10px}
+  #papers td{border:0;min-width:0;padding:0;font-size:13px}
+  #papers td:nth-child(2){order:-1;width:100%;font-size:14px}
+  #papers td:nth-child(4)::before{content:"CORE "}
+  #papers td:last-child::before{content:"Credit "}
 }
