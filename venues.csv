@@ -1,102 +1,869 @@
-venue,stream,booktitles,type,issues,field,theory,kind,icore2026,source,selection
-STOC,conf/stoc,STOC,inproceedings,,Algorithms,1,conference,A*,core2,Core
-FOCS,conf/focs,FOCS,inproceedings,,Algorithms,1,conference,A*,core8,Core
-SODA,conf/soda,SODA,inproceedings,,Algorithms,1,conference,A*,core2,Core
-ICALP,conf/icalp,ICALP,inproceedings,,Algorithms,1,conference,A*,core9,Core
-STACS,conf/stacs,STACS,inproceedings,,Algorithms,1,conference,A,core17,Core
-ESA,conf/esa,ESA,inproceedings,,Algorithms,1,conference,A,core5,Core
-MFCS,conf/mfcs,MFCS,inproceedings,,Algorithms,1,conference,B,core16,Core
-CCC,conf/coco,CCC,inproceedings,,Algorithms,1,conference,A,core6,Core
-ITCS,conf/innovations,ITCS,inproceedings,,Algorithms,1,conference,A,core9,Core
-LICS,conf/lics,LICS,inproceedings,,Logic,1,conference,A*,core8,Core
-CSL,conf/csl,CSL,inproceedings,,Logic,1,conference,B,core2,Core
-FoSSaCS,conf/fossacs,FoSSaCS,inproceedings,,Logic,1,conference,B,core5,Core
-POPL,conf/popl,POPL,inproceedings,,Logic,1,conference,A*,core2,Core
-DLT,conf/dlt,DLT,inproceedings,,Logic,1,conference,C,core4,Specialist
-FSTTCS,conf/fsttcs,FSTTCS,inproceedings,,Logic,1,conference,,,Core
-CiE,conf/cie,CiE,inproceedings,,Logic,1,conference,C,core3,Specialist
-CAV,conf/cav,CAV,inproceedings,,Verification,1,conference,A*,core3,Core
-CONCUR,conf/concur,CONCUR,inproceedings,,Verification,1,conference,B,core11,Core
-TACAS,conf/tacas,TACAS,inproceedings,,Verification,1,conference,A,core20,Core
-ATVA,conf/atva,ATVA,inproceedings,,Verification,1,conference,B,core16,Specialist
-FM,conf/fm,FM,inproceedings,,Verification,1,conference,B,core16,Specialist
-FMCAD,conf/fmcad,FMCAD,inproceedings,,Verification,1,conference,B,core5,Specialist
-PODS,conf/pods,PODS,inproceedings,,Database theory,1,conference,A*,coreall,Core
-ICDT,conf/icdt,ICDT,inproceedings,,Database theory,1,conference,A,core11,Core
-CRYPTO,conf/crypto,CRYPTO,inproceedings,,Cryptography,1,conference,A*,core2,Core
-EUROCRYPT,conf/eurocrypt,EUROCRYPT,inproceedings,,Cryptography,1,conference,A*,core15,Core
-ASIACRYPT,conf/asiacrypt,ASIACRYPT,inproceedings,,Cryptography,1,conference,A,core15,Core
-TCC,conf/tcc,TCC|TCC (A1)|TCC (A2)|TCC (B1)|TCC (B2),inproceedings,,Cryptography,1,conference,B,core19,Core
-EC,conf/sigecom,EC,inproceedings,,Game theory,1,conference,A*,coreall,Core
-SAGT,conf/sagt,SAGT,inproceedings,,Game theory,1,conference,B,core16,Specialist
-AAAI,conf/aaai,AAAI,inproceedings,,AI,0,conference,A*,core18,Core
-IJCAI,conf/ijcai,IJCAI,inproceedings,,AI,0,conference,A*,core15,Core
-KR,conf/kr,KR,inproceedings,,AI,0,conference,A*,core15,Core
-AAMAS,conf/atal,AAMAS,inproceedings,,AI,0,conference,,,Core
-AAMAS,conf/ifaamas,AAMAS,inproceedings,,AI,0,conference,A,core15,Core
-ICML,conf/icml,ICML,inproceedings,,Machine learning,0,conference,A*,core13,Core
-NeurIPS,conf/nips,NeurIPS|NIPS,inproceedings,,Machine learning,0,conference,A*,core2,Core
-ICLR,conf/iclr,ICLR,inproceedings,,Machine learning,0,conference,A*,core13,Core
-KDD,conf/kdd,KDD,inproceedings,,Machine learning,0,conference,A*,coreall,Core
-PKDD,conf/pkdd,ECML/PKDD,inproceedings,,Machine learning,0,conference,A,core5,Core
-CVPR,conf/cvpr,CVPR,inproceedings,,Vision,0,conference,A*,core6,Core
-ICCV,conf/iccv,ICCV,inproceedings,,Vision,0,conference,A*,core6,Core
-ECCV,conf/eccv,ECCV,inproceedings,,Vision,0,conference,A*,core5,Core
-ACL,conf/acl,ACL|ACL/IJCNLP|ACL (Long Papers),inproceedings,,NLP,0,conference,A*,core3,Core
-EMNLP,conf/emnlp,EMNLP|EMNLP/IJCNLP,inproceedings,,NLP,0,conference,A*,core4,Core
-NAACL,conf/naacl,NAACL-HLT|NAACL,inproceedings,,NLP,0,conference,A,core18,Core
-SOSP,conf/sosp,SOSP,inproceedings,,Systems,0,conference,A*,coreall,Core
-OSDI,conf/osdi,OSDI,inproceedings,,Systems,0,conference,A*,core20,Core
-EuroSys,conf/eurosys,EuroSys,inproceedings,,Systems,0,conference,A,core5,Core
-ASPLOS,conf/asplos,ASPLOS,inproceedings,,Systems,0,conference,A*,core2,Core
-SIGMOD,conf/sigmod,SIGMOD Conference,inproceedings,,Databases,0,conference,A*,coreall,Core
-ICDE,conf/icde,ICDE,inproceedings,,Databases,0,conference,A*,core11,Core
-VLDB,conf/vldb,VLDB,inproceedings,,Databases,0,conference,A*,core15,Core
-WWW,conf/www,WWW,inproceedings,,Databases,0,conference,A*,core18,Core
-PLDI,conf/pldi,PLDI,inproceedings,,Programming languages,0,conference,A*,core2,Core
-ICFP,conf/icfp,ICFP,inproceedings,,Programming languages,0,conference,A,core12,Core
-OOPSLA,conf/oopsla,OOPSLA,inproceedings,,Programming languages,0,conference,A,coreall,Core
-ICSE,conf/icse,ICSE,inproceedings,,Software engineering,0,conference,A*,core14,Core
-FSE,conf/sigsoft,ESEC/SIGSOFT FSE|SIGSOFT FSE|FSE,inproceedings,,Software engineering,0,conference,A*,coreall,Core
-ASE,conf/kbse,ASE,inproceedings,,Software engineering,0,conference,A*,core3,Core
-ISSTA,conf/issta,ISSTA,inproceedings,,Software engineering,0,conference,A,core17,Core
-CHI,conf/chi,CHI,inproceedings,,HCI,0,conference,A*,core12,Core
-UIST,conf/uist,UIST,inproceedings,,HCI,0,conference,A*,core2,Core
-CSCW,conf/cscw,CSCW,inproceedings,,HCI,0,conference,A,coreall,Core
-SIGGRAPH,conf/siggraph,SIGGRAPH|SIGGRAPH (Conference Paper Track),inproceedings,,Graphics,0,conference,A*,coreall,Core
-Eurographics,conf/eurographics,Eurographics,inproceedings,,Graphics,0,conference,,,Core
-CCS,conf/ccs,CCS,inproceedings,,Security,0,conference,A*,coreall,Core
-SP,conf/sp,IEEE Symposium on Security and Privacy|SP,inproceedings,,Security,0,conference,A*,core8,Core
-USENIX-Security,conf/uss,USENIX Security Symposium,inproceedings,,Security,0,conference,A*,core20,Core
-NDSS,conf/ndss,NDSS,inproceedings,,Security,0,conference,A*,core20,Core
-SC,conf/sc,SC,inproceedings,,HPC,0,conference,A,core10,Core
-IPDPS,conf/ipps,IPDPS,inproceedings,,HPC,0,conference,A,core7,Core
-HPDC,conf/hpdc,HPDC,inproceedings,,HPC,0,conference,A,coreall,Core
-ISMB,conf/ismb,ISMB,inproceedings,,Bioinformatics,0,conference,A,core9,Core
-RECOMB,conf/recomb,RECOMB,inproceedings,,Bioinformatics,0,conference,B,core11,Core
-WABI,conf/wabi,WABI,inproceedings,,Bioinformatics,0,conference,C,core20,Specialist
-ISCA,conf/isca,ISCA,inproceedings,,Architecture,0,conference,A*,coreall,Core
-MICRO,conf/micro,MICRO,inproceedings,,Architecture,0,conference,A*,core16,Core
-HPCA,conf/hpca,HPCA,inproceedings,,Architecture,0,conference,A*,core16,Core
-SIGCOMM,conf/sigcomm,SIGCOMM,inproceedings,,Networking,0,conference,A*,coreall,Core
-NSDI,conf/nsdi,NSDI,inproceedings,,Networking,0,conference,,,Core
-INFOCOM,conf/infocom,INFOCOM,inproceedings,,Networking,0,conference,A*,core6,Core
-CoNEXT,conf/conext,CoNEXT,inproceedings,,Networking,0,conference,A,coreall,Core
-EMSOFT,conf/emsoft,EMSOFT,inproceedings,,Embedded,0,conference,,,Core
-RTSS,conf/rtss,RTSS,inproceedings,,Embedded,0,conference,A,core19,Core
-DAC,conf/dac,DAC,inproceedings,,Embedded,0,conference,A*,core4,Core
-DATE,conf/date,DATE,inproceedings,,Embedded,0,conference,A,core4,Core
-IEEE-QCE,conf/qce,QCE,inproceedings,,Quantum,0,conference,,,Specialist
-JACM,journals/jacm,,article,,Theory journals,1,journal,,,Variant only
-SICOMP,journals/sicomp,,article,,Theory journals,1,journal,,,Variant only
-LMCS,journals/lmcs,,article,,Theory journals,1,journal,,,Variant only
-TOCL,journals/tocl,,article,,Theory journals,1,journal,,,Variant only
-TALG,journals/talg,,article,,Theory journals,1,journal,,,Variant only
-Information and Computation,journals/iandc,,article,,Theory journals,1,journal,,,Variant only
-Theoretical Computer Science,journals/tcs,,article,,Theory journals,1,journal,,,Variant only
-POPL,journals/pacmpl,,article,POPL,Logic,1,conference,,,Proceedings track
-ICFP,journals/pacmpl,,article,ICFP,Programming languages,0,conference,,,Proceedings track
-OOPSLA,journals/pacmpl,,article,OOPSLA|OOPSLA1|OOPSLA2,Programming languages,0,conference,,,Proceedings track
-VLDB,journals/pvldb,,article,,Databases,0,conference,,,Proceedings track
-CSCW,journals/pacmhci,,article,CSCW|CSCW1|CSCW2,HCI,0,conference,,,Proceedings track
-PODS,journals/pacmmod,,article,2,Database theory,1,conference,,,Proceedings track
+venue,stream,booktitles,type,issues,field,theory,kind,icore2026,source,selection,core_id
+SERA,conf/sera,SERA,inproceedings,,FoR 4612,0,conference,C,coreall,CORE stream,9
+SIGCOMM,conf/sigcomm,SIGCOMM,inproceedings,,FoR 4606,0,conference,A*,coreall,CORE stream,11
+CCS,conf/ccs,CCS,inproceedings,,FoR 4604,0,conference,A*,coreall,CORE stream,12
+CSCW,conf/cscw,CSCW,inproceedings,,FoR 4608,0,conference,A,coreall,CORE stream,13
+EC,conf/sigecom,EC,inproceedings,,FoR 4602,1,conference,A*,coreall,CORE stream,14
+OOPSLA,conf/oopsla,OOPSLA,inproceedings,,FoR 4612,0,conference,A,coreall,CORE stream,18
+SIGSPATIAL,conf/gis,SIGSPATIAL|SIGSPATIAL/GIS,inproceedings,,FoR 4601,0,conference,A,coreall,CORE stream,22
+ACE,conf/ACMace,ACE,inproceedings,,FoR 4607,0,conference,C,coreall,Reviewed stream,23
+CoNEXT,conf/conext,CoNEXT,inproceedings,,FoR 4606,0,conference,A,coreall,CORE stream,24
+CIKM,conf/cikm,CIKM,inproceedings,,FoR 4605,0,conference,A,coreall,CORE stream,25
+KDD,conf/kdd,KDD,inproceedings,,FoR 4605,0,conference,A*,coreall,CORE stream,26
+MOBICOM,conf/mobicom,MOBICOM,inproceedings,,FoR 4606,0,conference,A*,coreall,CORE stream,27
+RecSys,conf/recsys,RecSys,inproceedings,,FoR 4605,0,conference,A,coreall,CORE stream,28
+SIGIR,conf/sigir,SIGIR,inproceedings,,FoR 4605,0,conference,A*,coreall,CORE stream,29
+ICS,conf/ics,ICS,inproceedings,,FoR CSE,0,conference,A,coreall,CORE stream,30
+WSDM,conf/wsdm,WSDM,inproceedings,,FoR 4605,0,conference,A,coreall,CORE stream,31
+ISCA,conf/isca,ISCA,inproceedings,,FoR CSE,0,conference,A*,coreall,CORE stream,32
+HPDC,conf/hpdc,HPDC,inproceedings,,FoR 4606,0,conference,A,coreall,CORE stream,33
+IWCMC,conf/iwcmc,IWCMC,inproceedings,,FoR 4606,0,conference,B,coreall,CORE stream,34
+ACMMM,conf/mm,ACMMM|ACM Multimedia,inproceedings,,FoR 4603,0,conference,A*,coreall,CORE stream,37
+SIGGRAPH,conf/siggraph,SIGGRAPH|SIGGRAPH (Conference Paper Track),inproceedings,,FoR 4607,0,conference,A*,coreall,CORE stream,38
+SIGMETRICS,conf/sigmetrics,SIGMETRICS,inproceedings,,FoR 4612,0,conference,A*,core18,CORE stream,39
+SCA,conf/sca,SCA,inproceedings,,FoR 4607,0,conference,B,coreall,CORE stream,42
+ICMR,conf/mir,ICMR,inproceedings,,FoR 4603,0,conference,B,core13,CORE stream,44
+Mobisys,conf/mobisys,Mobisys,inproceedings,,FoR 4606,0,conference,A,coreall,CORE stream,45
+PODS,conf/pods,PODS,inproceedings,,FoR 4605,1,conference,A*,coreall,CORE stream,46
+SOSP,conf/sosp,SOSP,inproceedings,,FoR 4606,0,conference,A*,coreall,CORE stream,48
+LCTES,conf/lctrts,LCTES,inproceedings,,FoR 4606,0,conference,B,coreall,CORE stream,49
+PEPM,conf/pepm,PEPM,inproceedings,,FoR 4612,0,conference,C,coreall,CORE stream,50
+FSE (software engineering),conf/sigsoft,FSE|ESEC/SIGSOFT FSE|SIGSOFT FSE,inproceedings,,FoR 4612,0,conference,A*,coreall,CORE stream,52
+SIGCSE,conf/sigcse,SIGCSE,inproceedings,,FoR 4608,0,conference,A,coreall,CORE stream,55
+SIGMOD,conf/sigmod,SIGMOD|SIGMOD Conference,inproceedings,,FoR 4605,0,conference,A*,coreall,CORE stream,56
+Group,conf/group,Group,inproceedings,,FoR 4608,0,conference,B,coreall,CORE stream,57
+MOBIHOC,conf/mobihoc,MOBIHOC,inproceedings,,FoR 4606,0,conference,B,core2,Reviewed stream,58
+SoCG,conf/compgeom,SoCG,inproceedings,,FoR 4613,1,conference,A*,core16,CORE stream,60
+AsiaCCS,conf/asiaccs,AsiaCCS,inproceedings,,FoR 4604,0,conference,A,core2,CORE stream,61
+PODC,conf/podc,PODC,inproceedings,,FoR 4606,1,conference,A*,core2,CORE stream,63
+SPM,conf/spm,SPM,inproceedings,,FoR 4607,0,conference,C,core2,Reviewed stream,64
+STOC,conf/stoc,STOC,inproceedings,,FoR 4613,1,conference,A*,core2,CORE stream,65
+UIST,conf/uist,UIST,inproceedings,,FoR 4608,0,conference,A*,core2,CORE stream,66
+VRST,conf/vrst,VRST,inproceedings,,FoR 4607,0,conference,B,core2,CORE stream,67
+MSWIM,conf/mswim,MSWIM,inproceedings,,FoR 4606,0,conference,A,core2,CORE stream,76
+SC,conf/sc,SC,inproceedings,,FoR CSE,0,conference,A,core10,CORE stream,77
+PADS,conf/pads,PADS,inproceedings,,FoR 4606,0,conference,B,coreall,CORE stream,78
+Middleware,conf/middleware,Middleware,inproceedings,,FoR 4606,0,conference,A,core2,CORE stream,79
+SODA,conf/soda,SODA,inproceedings,,FoR 4613,1,conference,A*,core2,CORE stream,80
+POPL,conf/popl,POPL,inproceedings,,FoR 4612,1,conference,A*,core2,CORE stream,82
+PLDI,conf/pldi,PLDI,inproceedings,,FoR 4612,0,conference,A*,core2,CORE stream,84
+I3DG,conf/si3d,I3DG,inproceedings,,FoR 4607,0,conference,B,core2,CORE stream,85
+AICCSA,conf/aiccsa,AICCSA,inproceedings,,FoR 46,0,conference,C,core2,CORE stream,86
+ACIVS,conf/acivs,ACIVS,inproceedings,,FoR 4603,0,conference,B,core2,CORE stream,89
+AVSS,conf/avss,AVSS,inproceedings,,FoR 4603,0,conference,B,core6,CORE stream,92
+AVI,conf/avi,AVI,inproceedings,,FoR 4608,0,conference,B,core2,CORE stream,93
+CRYPTO,conf/crypto,CRYPTO,inproceedings,,FoR 4604,1,conference,A*,core2,CORE stream,94
+AiML,conf/aiml,AiML,inproceedings,,FoR 4613,1,conference,B,core2,CORE stream,97
+NeurIPS,conf/nips,NeurIPS|NIPS,inproceedings,,FoR 4611,0,conference,A*,core2,CORE stream,98
+ALT,conf/alt,ALT,inproceedings,,FoR 4611,1,conference,B,core2,CORE stream,106
+WADS,conf/wads,WADS,inproceedings,,FoR 4613,1,conference,B,core2,CORE stream,108
+ACSAC,conf/acsac,ACSAC,inproceedings,,FoR 4604,0,conference,A,core2,CORE stream,117
+CogSci,conf/cogsci,CogSci,inproceedings,,FoR 4602,0,conference,B,core2,CORE stream,120
+COLT,conf/colt,COLT,inproceedings,,FoR 4611,1,conference,A*,core4,CORE stream,124
+ITiCSE,conf/iticse,ITiCSE,inproceedings,,FoR 4608,0,conference,B,core2,CORE stream,126
+PST,conf/pst,PST,inproceedings,,FoR 4604,0,conference,C,core2,CORE stream,127
+ISPR,,,inproceedings,,FoR 4607,0,conference,C,core2,Unresolved stream,132
+SAC (cryptography),conf/sacrypt,SAC|Selected Areas in Cryptography,inproceedings,,FoR 4604,1,conference,B,core19,CORE stream,138
+IV-App,conf/ivapp,IV-App|VISIGRAPP (3: IVAPP)|IVAPP,inproceedings,,FoR 4608,0,conference,C,core2,Reviewed stream,143
+NLDB,conf/nldb,NLDB,inproceedings,,FoR 4602,0,conference,C,core2,CORE stream,144
+ACC,,,inproceedings,,FoR 4601,0,conference,C,core2,Unresolved stream,145
+ASPLOS,conf/asplos,ASPLOS,inproceedings,,FoR 4612,0,conference,A*,core2,CORE stream,147
+AIME,conf/aime,AIME,inproceedings,,FoR 4601,0,conference,B,core10,CORE stream,151
+APCC,conf/apcc,APCC,inproceedings,,FoR 4606,0,conference,C,core2,CORE stream,159
+ASPDAC,conf/aspdac,ASPDAC,inproceedings,,FoR 4606,0,conference,B,core2,CORE stream,162
+APWEB,conf/apweb,APWEB|APWeb/WAIM,inproceedings,,FoR 4605,0,conference,C,core20,CORE stream,165
+ACCV,conf/accv,ACCV,inproceedings,,FoR 4603,0,conference,B,core3,CORE stream,167
+APLAS,conf/aplas,APLAS,inproceedings,,FoR 4612,0,conference,B,core3,CORE stream,171
+APBC,conf/apbc,APBC,inproceedings,,FoR 4601,0,conference,B,core2,CORE stream,175
+APNOMS,conf/apnoms,APNOMS,inproceedings,,FoR 4606,0,conference,C,core2,CORE stream,184
+APSCC,conf/apscc,APSCC,inproceedings,,FoR 4606,0,conference,C,core2,Reviewed stream,185
+APSEC,conf/apsec,APSEC,inproceedings,,FoR 4612,0,conference,C,core3,CORE stream,186
+CAADRIA,,,inproceedings,,FoR 4601,0,conference,C,core3,Unresolved stream,193
+ACL,conf/acl,ACL|ACL/IJCNLP|ACL (Long Papers),inproceedings,,FoR 4602,0,conference,A*,core3,CORE stream,196
+IES,conf/ies2,IES,inproceedings,,FoR 4602,0,conference,C,core2,Reviewed stream,240
+ASE,conf/kbse,ASE,inproceedings,,FoR 4612,0,conference,A*,core3,CORE stream,279
+AST,conf/ast,AST,inproceedings,,FoR 4612,0,conference,C,core3,CORE stream,281
+BSN,conf/bsn,BSN,inproceedings,,FoR 4601,0,conference,C,core3,CORE stream,288
+BMVC,conf/bmvc,BMVC,inproceedings,,FoR 4603,0,conference,A,core3,CORE stream,296
+CTW,conf/colognetwente,CTW,inproceedings,,FoR 4613,1,conference,C,core3,Reviewed stream,319
+CPM,conf/cpm,CPM,inproceedings,,FoR 4603,1,conference,B,core3,CORE stream,321
+CiE,conf/cie,CiE,inproceedings,,FoR 4613,1,conference,C,core3,CORE stream,326
+CAV,conf/cav,CAV,inproceedings,,FoR 4612,1,conference,A*,core3,CORE stream,331
+CAivDE,,,inproceedings,,FoR 4607,0,conference,C,core3,Unresolved stream,333
+CGI,conf/cgi,CGI,inproceedings,,FoR 4607,0,conference,C,core3,CORE stream,335
+ISAGA,conf/isaga,ISAGA,inproceedings,,FoR 4607,0,conference,C,core3,CORE stream,345
+UAI,conf/uai,UAI,inproceedings,,FoR 4602,0,conference,A,core3,CORE stream,346
+APORS,,,inproceedings,,FoR 4602,0,conference,C,core3,Unresolved stream,349
+EAMT,conf/eamt,EAMT,inproceedings,,FoR 4602,0,conference,C,core3,CORE stream,352
+XP,conf/xpu,XP,inproceedings,,FoR 4612,0,conference,B,core3,CORE stream,355
+AAIM,conf/aaim,AAIM,inproceedings,,FoR 4613,1,conference,C,core3,CORE stream,356
+AofA,conf/aofa,AofA,inproceedings,,FoR 4613,1,conference,C,core14,CORE stream,358
+COCOA,conf/cocoa,COCOA,inproceedings,,FoR 4602,1,conference,C,core3,CORE stream,361
+CIDR,conf/cidr,CIDR,inproceedings,,FoR 4605,0,conference,A,core4,CORE stream,369
+IPCO,conf/ipco,IPCO,inproceedings,,FoR 4613,1,conference,B,core4,Reviewed stream,370
+CoNLL,conf/conll,CoNLL,inproceedings,,FoR 4602,0,conference,B,core3,CORE stream,371
+CSEET,conf/csee,CSEET,inproceedings,,FoR 4608,0,conference,C,core4,CORE stream,380
+TAMC,conf/tamc,TAMC,inproceedings,,FoR 4613,1,conference,C,core4,CORE stream,384
+CDVE,conf/cdve,CDVE,inproceedings,,FoR 4608,0,conference,C,core4,CORE stream,398
+SOFSEM,conf/sofsem,SOFSEM,inproceedings,,FoR 46,1,conference,B,core4,CORE stream,407
+DCC,conf/dcc,DCC,inproceedings,,FoR 4605,0,conference,B,core4,CORE stream,408
+DaWaK,conf/dawak,DaWaK,inproceedings,,FoR 4605,0,conference,B,core4,CORE stream,410
+DATE,conf/date,DATE,inproceedings,,FoR CSE,0,conference,A,core4,CORE stream,421
+DIS,conf/ACMdis,DIS|Conference on Designing Interactive Systems,inproceedings,,FoR 4608,0,conference,A,core4,CORE stream,422
+DLT,conf/dlt,DLT,inproceedings,,FoR 4613,1,conference,C,core4,CORE stream,425
+DIGRA,conf/digra,DIGRA,inproceedings,,FoR 4607,0,conference,C,core4,CORE stream,427
+DLS,conf/dls,DLS,inproceedings,,FoR 4612,0,conference,C,core4,CORE stream,439
+EDM,conf/edm,EDM,inproceedings,,FoR 4601,0,conference,B,core4,CORE stream,446
+EMNLP,conf/emnlp,EMNLP|EMNLP/IJCNLP,inproceedings,,FoR 4602,0,conference,A*,core4,CORE stream,448
+ETHICOMP,conf/ethicomp,ETHICOMP,inproceedings,,FoR 4608,0,conference,C,core4,Reviewed stream,457
+Euro XR,conf/eurovr,Euro XR,inproceedings,,FoR 4607,0,conference,C,core4,CORE stream,458
+EUroComb,,,inproceedings,,FoR 4613,1,conference,C,core4,Unresolved stream,459
+EGPGV,conf/egpgv,EGPGV,inproceedings,,FoR 4607,0,conference,C,core4,CORE stream,460
+EGVE,conf/egve,EGVE,inproceedings,,FoR 4607,0,conference,C,core10,CORE stream,461
+EuroVis,conf/vissym,EuroVis,inproceedings,,FoR 4607,0,conference,B,core4,CORE stream,462
+ECRTS,conf/ecrts,ECRTS,inproceedings,,FoR 4606,0,conference,B,core4,CORE stream,463
+SEAA,conf/euromicro,SEAA,inproceedings,,FoR 4612,0,conference,B,core4,CORE stream,464
+PDP,conf/pdp,PDP,inproceedings,,FoR 4606,0,conference,C,core4,CORE stream,465
+EACL,conf/eacl,EACL,inproceedings,,FoR 4602,0,conference,A,core4,CORE stream,468
+ECCO,,,inproceedings,,FoR 4613,1,conference,C,core4,Unresolved stream,469
+ECAI,conf/ecai,ECAI,inproceedings,,FoR 4602,0,conference,A,core5,CORE stream,473
+ECCB,conf/eccb,ECCB,inproceedings,,FoR 4601,0,conference,C,core5,Reviewed stream,475
+ECSCW,conf/ecscw,ECSCW,inproceedings,,FoR 4608,0,conference,B,core5,CORE stream,478
+ECCV,conf/eccv,ECCV,inproceedings,,FoR 4603,0,conference,A*,core5,CORE stream,479
+ECDG,,,inproceedings,,FoR 4601,0,conference,C,core5,Unresolved stream,480
+EUROGP,conf/eurogp,EUROGP,inproceedings,,FoR 4602,0,conference,B,core5,CORE stream,481
+ECIR,conf/ecir,ECIR,inproceedings,,FoR 4605,0,conference,A,core5,CORE stream,483
+ECOOP,conf/ecoop,ECOOP,inproceedings,,FoR 4612,0,conference,A,core5,CORE stream,488
+EURO,,,inproceedings,,FoR 4602,0,conference,C,core5,Unresolved stream,489
+PKDD,conf/pkdd,ECML PKDD|ECML/PKDD,inproceedings,,FoR 4611,0,conference,A,core5,CORE stream,491
+Interspeech,conf/interspeech,Interspeech,inproceedings,,FoR 4602,0,conference,A,core18,CORE stream,494
+ECSQARU,conf/ecsqaru,ECSQARU,inproceedings,,FoR 4602,0,conference,C,core5,CORE stream,495
+EWSN,conf/ewsn,EWSN,inproceedings,,FoR 4606,0,conference,B,core11,CORE stream,497
+EuroMPI,conf/pvm,EuroMPI,inproceedings,,FoR 4606,0,conference,C,core5,CORE stream,505
+ECMS,conf/ecms,ECMS,inproceedings,,FoR 4602,0,conference,C,core13,CORE stream,507
+EuroSPI,conf/eurospi,EuroSPI,inproceedings,,FoR 4612,0,conference,B,core5,CORE stream,510
+ESA,conf/esa,ESA,inproceedings,,FoR 4613,1,conference,A,core5,CORE stream,511
+ESANN,conf/esann,ESANN,inproceedings,,FoR 4611,0,conference,B,core5,CORE stream,512
+ESOP,conf/esop,ESOP,inproceedings,,FoR 4612,1,conference,A,core5,CORE stream,514
+ESORICS,conf/esorics,ESORICS,inproceedings,,FoR 4604,0,conference,A,core5,CORE stream,515
+EuroCG,conf/ewcg,EuroCG,inproceedings,,FoR 4613,1,conference,C,core5,Reviewed stream,519
+EUMAS,conf/eumas,EUMAS,inproceedings,,FoR 4602,0,conference,C,core5,CORE stream,521
+EJC,conf/ejc,EJC,inproceedings,,FoR 4605,0,conference,C,core5,CORE stream,524
+EuroSys,conf/eurosys,EuroSys,inproceedings,,FoR 4606,0,conference,A,core5,CORE stream,525
+EMMSAD,conf/emmsad,EMMSAD,inproceedings,,FoR 4612,0,conference,C,core5,CORE stream,527
+EDBT,conf/edbt,EDBT,inproceedings,,FoR 4605,0,conference,B,core5,CORE stream,528
+FC,conf/fc,FC|Financial Cryptography,inproceedings,,FoR 4604,0,conference,A,core5,CORE stream,533
+FQAS,conf/fqas,FQAS,inproceedings,,FoR 4605,0,conference,C,core5,CORE stream,537
+FM,conf/fm,FM,inproceedings,,FoR 4612,1,conference,B,core16,CORE stream,540
+FDL,conf/fdl,FDL,inproceedings,,FoR 4612,0,conference,C,core5,CORE stream,544
+FOGA,conf/foga,FOGA,inproceedings,,FoR 4602,0,conference,A,core5,CORE stream,546
+FoSSaCS,conf/fossacs,FOSSACS|FoSSaCS,inproceedings,,FoR 4613,1,conference,B,core5,CORE stream,547
+FASE,conf/fase,FASE,inproceedings,,FoR 4612,0,conference,B,core5,CORE stream,554
+GECCO,conf/gecco,GECCO,inproceedings,,FoR 4602,0,conference,A,core5,CORE stream,556
+GMP,conf/gmp,GMP,inproceedings,,FoR 4613,1,conference,C,core5,Reviewed stream,560
+DIMVA,conf/dimva,DIMVA,inproceedings,,FoR 4604,0,conference,B,core5,CORE stream,565
+GD,conf/gd,GD,inproceedings,,FoR 4613,1,conference,A,core5,CORE stream,572
+GI (Graphics Interface),conf/graphicsinterface,GI|Graphics Interface,inproceedings,,FoR 4607,0,conference,B,core5,CORE stream,573
+HASKELL,conf/haskell,HASKELL,inproceedings,,FoR 4612,0,conference,C,core5,CORE stream,574
+HCW,conf/hcw,HCW,inproceedings,,FoR 4606,0,conference,C,core6,Reviewed stream,579
+HSI,conf/hsi,HSI,inproceedings,,FoR 4608,0,conference,C,core6,CORE stream,584
+CIARP,conf/ciarp,CIARP,inproceedings,,FoR 4603,0,conference,C,core6,CORE stream,592
+ASRU,conf/asru,ASRU,inproceedings,,FoR 4602,0,conference,C,core6,CORE stream,595
+BIBE,conf/bibe,BIBE,inproceedings,,FoR 4601,0,conference,C,core6,CORE stream,596
+CSF,conf/csfw,CSF,inproceedings,,FoR 4604,0,conference,A,core6,CORE stream,599
+CCC,conf/coco,CCC,inproceedings,,FoR 4613,1,conference,A,core6,CORE stream,602
+CVPR,conf/cvpr,CVPR,inproceedings,,FoR 4603,0,conference,A*,core6,CORE stream,604
+LCN,conf/lcn,LCN,inproceedings,,FoR 4606,0,conference,B,core6,CORE stream,607
+SECON,conf/secon,SECON,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,610
+SMC,conf/smc,SMC,inproceedings,,FoR 4608,0,conference,B,core6,CORE stream,611
+SERVICES,conf/services,SERVICES,inproceedings,,FoR 4606,0,conference,B,core6,CORE stream,615
+IEEE CCNC,conf/ccnc,IEEE CCNC|CCNC,inproceedings,,FoR 4606,0,conference,B,core6,CORE stream,616
+GI (Global Internet),,,inproceedings,,FoR 4606,0,conference,C,core6,Unresolved stream,620
+ICALT,conf/icalt,ICALT,inproceedings,,FoR 4601,0,conference,B,core6,CORE stream,628
+FG,conf/fgr,FG,inproceedings,,FoR 4603,0,conference,B,core6,CORE stream,629
+CLOUD,conf/IEEEcloud,CLOUD|IEEE CLOUD,inproceedings,,FoR 4606,0,conference,B,core6,CORE stream,631
+CLUSTER,conf/cluster,CLUSTER,inproceedings,,FoR 4606,0,conference,C,core6,CORE stream,632
+ICCI,conf/IEEEicci,ICCI,inproceedings,,FoR 4602,0,conference,C,core6,CORE stream,633
+CIT,conf/cit,CIT,inproceedings,,FoR 46,0,conference,C,core6,CORE stream,637
+ICCV,conf/iccv,ICCV,inproceedings,,FoR 4603,0,conference,A*,core6,CORE stream,638
+CIS,,,inproceedings,,FoR 4602,0,conference,C,core6,Unresolved stream,641
+ICDM,conf/icdm,ICDM,inproceedings,,FoR 4605,0,conference,A*,core6,CORE stream,642
+DCOSS,conf/dcoss,DCOSS|DCOSS-IoT,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,644
+ICECCS,conf/iceccs,ICECCS,inproceedings,,FoR 4612,0,conference,B,core7,CORE stream,646
+e-Science,conf/eScience,e-Science,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,648
+FUZZ-IEEE,conf/fuzzIEEE,FUZZ-IEEE,inproceedings,,FoR 4602,0,conference,B,core7,CORE stream,649
+ICGSE,conf/icgse,ICGSE,inproceedings,,FoR 4612,0,conference,C,core7,CORE stream,650
+HPCC,conf/hpcc,HPCC,inproceedings,,FoR 4606,0,conference,C,core7,CORE stream,652
+ICIP,conf/icip,ICIP,inproceedings,,FoR 4603,0,conference,B,core7,CORE stream,654
+ISI,conf/isi,ISI,inproceedings,,FoR 4604,0,conference,C,core7,CORE stream,658
+IEEE IS,conf/is,IEEE IS|IEEE Conf. on Intelligent Systems|IS,inproceedings,,FoR 4602,0,conference,C,core7,CORE stream,661
+MASS,conf/mass,MASS,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,663
+ICME,conf/icmcs,ICME,inproceedings,,FoR 4603,0,conference,A,core7,CORE stream,664
+PERCOM,conf/percom,PERCOM,inproceedings,,FoR 4608,0,conference,A*,core7,CORE stream,669
+IEEE SSE,conf/IEEEscc,IEEE SSE,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,674
+ICSME,conf/icsm,ICSME,inproceedings,,FoR 4612,0,conference,A,core7,CORE stream,676
+ICWS,conf/icws,ICWS,inproceedings,,FoR 4606,0,conference,A,core7,CORE stream,678
+WiMob,conf/wimob,WiMob,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,679
+EDOC,conf/edoc,EDOC,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,682
+IGARSS,conf/igarss,IGARSS,inproceedings,,FoR 4601,0,conference,C,core7,CORE stream,683
+IJCNN,conf/ijcnn,IJCNN,inproceedings,,FoR 4611,0,conference,B,core7,CORE stream,685
+IOLTS,conf/iolts,IOLTS,inproceedings,,FoR CSE,0,conference,C,core18,CORE stream,687
+IPDPS,conf/ipps,IPDPS,inproceedings,,FoR 4606,0,conference,A,core7,CORE stream,688
+IPCCC,conf/ipccc,IPCCC,inproceedings,,FoR 4606,0,conference,C,core7,CORE stream,689
+RE,conf/re,RE,inproceedings,,FoR 4612,0,conference,A,core7,CORE stream,690
+WoWMoM,conf/wowmom,WoWMoM,inproceedings,,FoR 4606,0,conference,C,core7,CORE stream,691
+IEEE ADPRL,,,inproceedings,,FoR 4611,0,conference,C,core7,Unresolved stream,692
+IEEE Alife,conf/ieeealife,IEEE Alife|ALIFE,inproceedings,,FoR 4602,0,conference,C,core7,Reviewed stream,693
+CCGRID,conf/ccgrid,CCGRID,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,695
+DS-RT,conf/dsrt,DS-RT,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,696
+ISIT,conf/isit,ISIT,inproceedings,,FoR 46,0,conference,B,core7,CORE stream,699
+ISM,conf/ism,ISM,inproceedings,,FoR 4603,0,conference,C,core7,CORE stream,701
+NCA,conf/nca,NCA,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,702
+ISORC,conf/isorc,ISORC,inproceedings,,FoR 4606,0,conference,C,core8,CORE stream,703
+ISPA,conf/ispa,ISPA,inproceedings,,FoR 4606,0,conference,C,core7,CORE stream,704
+ISPASS,conf/ispass,ISPASS,inproceedings,,FoR 4612,0,conference,B,core7,CORE stream,705
+PIMRC,conf/pimrc,PIMRC,inproceedings,,FoR 4606,0,conference,B,core7,CORE stream,706
+ITC,conf/itc,ITC,inproceedings,,FoR CSE,0,conference,A,core8,CORE stream,710
+MSR,conf/msr,MSR,inproceedings,,FoR 4612,0,conference,A,core8,CORE stream,711
+IWQoS,conf/iwqos,IWQoS,inproceedings,,FoR 4606,0,conference,B,core8,CORE stream,717
+SCAM,conf/scam,SCAM,inproceedings,,FoR 4612,0,conference,C,core8,CORE stream,718
+VISSOFT,conf/vissoft,VISSOFT,inproceedings,,FoR 4608,0,conference,B,core8,CORE stream,720
+NOMS,conf/noms,NOMS,inproceedings,,FoR 4606,0,conference,B,core8,CORE stream,723
+PacificVis,conf/pacificvis,PacificVis,inproceedings,,FoR 4608,0,conference,B,core8,CORE stream,724
+RTAS,conf/rtas,RTAS,inproceedings,,FoR 4606,0,conference,A,core8,CORE stream,725
+SEW,conf/sew,SEW,inproceedings,,FoR 4612,0,conference,C,core8,Reviewed stream,726
+IEEE SIS,,,inproceedings,,FoR 4602,0,conference,C,core8,Unresolved stream,727
+CIDM,conf/cidm,CIDM,inproceedings,,FoR 4605,0,conference,C,core8,Reviewed stream,731
+COG,conf/cig,COG,inproceedings,,FoR 4607,0,conference,C,core4,CORE stream,732
+IEEE CIFEr,conf/cifer,IEEE CIFEr|CIFEr,inproceedings,,FoR 4601,0,conference,C,core8,CORE stream,733
+IEEE CIMSIVP,conf/cimsivp,IEEE CIMSIVP|CIMSIVP|CIMSVP,inproceedings,,FoR 4603,0,conference,C,core8,Reviewed stream,735
+IEEE CISDA,conf/cisda,IEEE CISDA|CISDA,inproceedings,,FoR 4601,0,conference,C,core8,Reviewed stream,736
+CIBCB,conf/cibcb,CIBCB,inproceedings,,FoR 4601,0,conference,C,core8,CORE stream,737
+IEEE CICA,conf/cica,IEEE CICA|CICA,inproceedings,,FoR 4602,0,conference,C,core8,Reviewed stream,738
+IEEE CICS,conf/cics,IEEE CICS|CICS,inproceedings,,FoR 4604,0,conference,C,core8,Reviewed stream,739
+ARITH,conf/arith,ARITH,inproceedings,,FoR 4613,1,conference,C,core8,CORE stream,743
+ISCC,conf/iscc,ISCC,inproceedings,,FoR 4606,0,conference,C,core8,CORE stream,744
+FOCS,conf/focs,FOCS,inproceedings,,FoR 4613,1,conference,A*,core8,CORE stream,745
+LICS,conf/lics,LICS,inproceedings,,FoR 4613,1,conference,A*,core8,CORE stream,748
+RSP,conf/rsp,RSP,inproceedings,,FoR 4612,0,conference,C,core8,CORE stream,749
+SP,conf/sp,SP|IEEE Symposium on Security and Privacy,inproceedings,,FoR 4604,0,conference,A*,core8,CORE stream,750
+VL/HCC,conf/vl,VL/HCC,inproceedings,,FoR 4608,0,conference,B,core8,CORE stream,752
+Tencon,conf/tencon,Tencon,inproceedings,,FoR 46,0,conference,C,core8,CORE stream,756
+VTC,conf/vtc,VTC|VTC Spring|VTC Fall|VTC2023-Spring,inproceedings,,FoR 4606,0,conference,B,core8,CORE stream,757
+VR,conf/vr,VR,inproceedings,,FoR 4607,0,conference,A*,core6,CORE stream,758
+IEEE VIS,conf/visualization,IEEE VIS,inproceedings,,FoR 4608,0,conference,A,core8,CORE stream,759
+WCNC,conf/wcnc,WCNC,inproceedings,,FoR 4606,0,conference,B,core8,CORE stream,760
+WACV,conf/wacv,WACV,inproceedings,,FoR 4603,0,conference,A,core8,CORE stream,763
+HPSR,conf/hpsr,HPSR,inproceedings,,FoR 4606,0,conference,C,core8,CORE stream,771
+ICIS,conf/ACISicis,ICIS,inproceedings,,FoR 46,0,conference,C,core8,CORE stream,782
+ICCAD,conf/iccad,ICCAD,inproceedings,,FoR CSE,0,conference,A,core8,CORE stream,783
+ISMAR,conf/ismar,ISMAR,inproceedings,,FoR 4607,0,conference,A*,core8,CORE stream,785
+DSN,conf/dsn,DSN,inproceedings,,FoR 4606,0,conference,A,core8,CORE stream,787
+EUC,conf/euc,EUC,inproceedings,,FoR 4606,0,conference,C,core8,CORE stream,788
+TrustCom,conf/trustcom,TrustCom,inproceedings,,FoR 4604,0,conference,B,core15,CORE stream,790
+ICSA,conf/icsa,ICSA,inproceedings,,FoR 4612,0,conference,A,core14,CORE stream,791
+IROS,conf/iros,IROS,inproceedings,,FoR 4602,0,conference,A,core8,CORE stream,792
+WI,conf/webi,WI,inproceedings,,FoR 4602,0,conference,B,core8,Reviewed stream,794
+SSSC,,,inproceedings,,FoR 4612,0,conference,C,core8,Unresolved stream,796
+SAFEProcess,,,inproceedings,,FoR 4604,0,conference,C,core8,Unresolved stream,797
+DAIS,conf/dais,DAIS,inproceedings,,FoR 4606,0,conference,C,core9,CORE stream,801
+IFIP SEC,conf/sec,IFIP SEC|SEC,inproceedings,,FoR 4604,0,conference,B,core8,CORE stream,804
+FORTE,conf/forte,FORTE,inproceedings,,FoR 4612,1,conference,C,core9,Reviewed stream,805
+Networking,conf/networking,Networking|IFIP Networking,inproceedings,,FoR 4606,0,conference,B,core9,CORE stream,806
+Interact,conf/interact,Interact,inproceedings,,FoR 4608,0,conference,B,core9,CORE stream,807
+PRO-VE,conf/ifip5-5,PRO-VE,inproceedings,,FoR 4606,0,conference,C,core9,Reviewed stream,809
+NPC,conf/npc,NPC,inproceedings,,FoR 4606,0,conference,C,core9,CORE stream,810
+IM,conf/im,IM,inproceedings,,FoR 4606,0,conference,B,core9,CORE stream,812
+CNSM,conf/cnsm,CNSM,inproceedings,,FoR 4606,0,conference,B,core13,CORE stream,813
+IFSA,conf/ifsa,IFSA,inproceedings,,FoR 4602,0,conference,C,core9,CORE stream,814
+IMACC,conf/ima,IMACC,inproceedings,,FoR 4604,1,conference,C,core9,CORE stream,816
+ILP,conf/ilp,ILP,inproceedings,,FoR 4613,1,conference,B,core9,CORE stream,819
+ISC (simulation),,,inproceedings,,FoR 4602,0,conference,C,core9,Unresolved stream,820
+IIWAS,conf/iiwas,IIWAS,inproceedings,,FoR 46,0,conference,C,core9,CORE stream,822
+ISPEC,conf/ispec,ISPEC,inproceedings,,FoR 4604,0,conference,C,core9,CORE stream,825
+ISC (security),conf/isw,ISC,inproceedings,,FoR 4604,0,conference,C,core9,Reviewed stream,827
+ITW,conf/itw,ITW,inproceedings,,FoR 4613,1,conference,B,core9,CORE stream,830
+InfVis,,,inproceedings,,FoR 4608,0,conference,C,core9,Unresolved stream,831
+IVBI,,,inproceedings,,FoR 4601,0,conference,C,core9,Unresolved stream,833
+InSITE,,,inproceedings,,FoR 4608,0,conference,C,core9,Unresolved stream,834
+IAAI,conf/iaai,IAAI,inproceedings,,FoR 4602,0,conference,C,core9,Reviewed stream,836
+I4CS,conf/iics,I4CS,inproceedings,,FoR 4601,0,conference,C,core12,CORE stream,837
+FMICS,conf/fmics,FMICS|FMICS-AVoCS|FMICS/PDMC,inproceedings,,FoR 4612,1,conference,C,core9,CORE stream,839
+IFM,conf/ifm,IFM,inproceedings,,FoR 4612,1,conference,B,core9,CORE stream,842
+IDA,conf/ida,IDA,inproceedings,,FoR 4605,0,conference,B,core9,CORE stream,845
+ISMB,conf/ismb,ISMB,inproceedings,,FoR 4601,0,conference,A,core9,CORE stream,847
+IVA,conf/iva,IVA,inproceedings,,FoR 4602,0,conference,B,core9,CORE stream,849
+IDC,conf/acmidc,IDC,inproceedings,,FoR 4608,0,conference,B,core9,Reviewed stream,851
+ICALP,conf/icalp,ICALP,inproceedings,,FoR 4613,1,conference,A*,core9,CORE stream,864
+SIROCCO,conf/sirocco,SIROCCO,inproceedings,,FoR 4613,1,conference,B,core9,CORE stream,866
+ICTAC,conf/ictac,ICTAC,inproceedings,,FoR 4613,1,conference,C,core9,CORE stream,867
+COMPSAC,conf/compsac,COMPSAC,inproceedings,,FoR 4601,0,conference,B,core9,CORE stream,871
+ICER,conf/icer,ICER,inproceedings,,FoR 4608,0,conference,A,core9,CORE stream,872
+HPC Asia,conf/hpcasia,HPC Asia,inproceedings,,FoR 4606,0,conference,C,core9,CORE stream,873
+ICFCA,conf/icfca,ICFCA,inproceedings,,FoR 4613,1,conference,C,core10,CORE stream,876
+BPM,conf/bpm,BPM,inproceedings,,FoR 4612,0,conference,A,core10,CORE stream,878
+ABZ,conf/zum,ABZ,inproceedings,,FoR 4612,0,conference,C,core9,CORE stream,882
+ADMA,conf/adma,ADMA,inproceedings,,FoR 4605,0,conference,C,core10,CORE stream,888
+AINA,conf/aina,AINA,inproceedings,,FoR 4606,0,conference,B,core10,CORE stream,890
+CaiSE,conf/caise,CaiSE,inproceedings,,FoR 4605,0,conference,A,core10,CORE stream,891
+ACHI,conf/achi,ACHI,inproceedings,,FoR 4608,0,conference,C,core10,Reviewed stream,895
+MOMM,conf/momm,MOMM,inproceedings,,FoR 4606,0,conference,C,core10,CORE stream,899
+ACII,conf/acii,ACII,inproceedings,,FoR 4608,0,conference,B,core10,CORE stream,901
+ICAART,conf/icaart,ICAART,inproceedings,,FoR 4602,0,conference,B,core10,CORE stream,902
+ICA3PP,conf/ica3pp,ICA3PP,inproceedings,,FoR 4606,0,conference,C,core10,CORE stream,905
+CIAC,conf/ciac,CIAC,inproceedings,,FoR 4613,1,conference,C,core10,CORE stream,906
+ACNS,conf/acns,ACNS,inproceedings,,FoR 4604,0,conference,B,core10,CORE stream,907
+ICAIL,conf/icail,ICAIL,inproceedings,,FoR 4602,0,conference,C,core10,CORE stream,910
+AISTATS,conf/aistats,AISTATS,inproceedings,,FoR 4611,0,conference,A,core10,CORE stream,913
+ICANN,conf/icann,ICANN,inproceedings,,FoR 4611,0,conference,C,core10,CORE stream,915
+ArtsIT,conf/artsit,ArtsIT,inproceedings,,FoR 4607,0,conference,C,core2,CORE stream,917
+CADE,conf/cade,CADE,inproceedings,,FoR 4602,1,conference,A,core10,CORE stream,918
+ICAPS,conf/icaps,ICAPS,inproceedings,,FoR 4602,0,conference,A*,core10,CORE stream,919
+ATC,conf/atc,ATC,inproceedings,,FoR 4604,0,conference,C,core10,CORE stream,921
+AAMAS,conf/ifaamas,AAMAS,inproceedings,,FoR 4602,0,conference,A,core15,CORE stream,922
+ARES,conf/IEEEares,ARES,inproceedings,,FoR 4604,0,conference,B,core10,CORE stream,923
+Broadnets,conf/broadnets,Broadnets,inproceedings,,FoR 4606,0,conference,C,core10,CORE stream,925
+ICCBR,conf/iccbr,ICCBR,inproceedings,,FoR 4602,0,conference,C,core10,CORE stream,928
+CloudCom,conf/cloudcom,CloudCom,inproceedings,,FoR 4606,0,conference,C,core6,CORE stream,931
+CollaborateCom,conf/colcom,CollaborateCom,inproceedings,,FoR 4606,0,conference,C,core10,CORE stream,933
+CC,conf/cc,CC,inproceedings,,FoR 4606,0,conference,B,core10,CORE stream,936
+CISIS,conf/cisis,CISIS,inproceedings,,FoR 4606,0,conference,C,core10,CORE stream,939
+CCA,conf/cca,CCA,inproceedings,,FoR 4613,1,conference,C,core10,Reviewed stream,941
+ICCCI,conf/iccci,ICCCI,inproceedings,,FoR 4602,0,conference,B,core10,CORE stream,942
+COLING,conf/coling,COLING|LREC/COLING,inproceedings,,FoR 4602,0,conference,B,core10,CORE stream,949
+RECOMB,conf/recomb,RECOMB,inproceedings,,FoR 4601,0,conference,B,core11,CORE stream,950
+ICCSA (computational science),conf/iccsa,ICCSA,inproceedings,,FoR 46,0,conference,C,core11,CORE stream,953
+CAIP,conf/caip,CAIP,inproceedings,,FoR 4603,0,conference,C,core11,CORE stream,955
+SiggraphA,conf/siggrapha,SiggraphA,inproceedings,,FoR 4607,0,conference,A*,core19,CORE stream,957
+SAFECOMP,conf/safecomp,SAFECOMP,inproceedings,,FoR 4604,0,conference,B,core11,CORE stream,961
+CSCWD,conf/cscwd,CSCWD,inproceedings,,FoR 4608,0,conference,C,core11,CORE stream,962
+ICVS,conf/icvs,ICVS,inproceedings,,FoR 4603,0,conference,C,core11,CORE stream,964
+ICCHP,conf/icchp,ICCHP,inproceedings,,FoR 4601,0,conference,C,core11,CORE stream,966
+ICCE,conf/icce,ICCE,inproceedings,,FoR 4601,0,conference,C,core11,Reviewed stream,967
+ICOCI,,,inproceedings,,FoR 46,0,conference,C,core11,Unresolved stream,970
+ER,conf/er,ER,inproceedings,,FoR 4605,0,conference,A,core11,CORE stream,971
+CONCUR,conf/concur,CONCUR,inproceedings,,FoR 4613,1,conference,B,core11,CORE stream,973
+ICARCV,conf/icarcv,ICARCV,inproceedings,,FoR 4602,0,conference,C,core11,CORE stream,977
+CoopIS,conf/coopis,CoopIS,inproceedings,,FoR 4608,0,conference,B,core11,Reviewed stream,979
+Coordination,conf/coordination,Coordination,inproceedings,,FoR 4606,0,conference,C,core11,CORE stream,980
+CANS,conf/cans,CANS,inproceedings,,FoR 4604,0,conference,B,core11,CORE stream,982
+CW,conf/cw,CW,inproceedings,,FoR 4607,0,conference,C,core11,CORE stream,985
+ICDE,conf/icde,ICDE,inproceedings,,FoR 4605,0,conference,A*,core11,CORE stream,986
+DEXA,conf/dexa,DEXA,inproceedings,,FoR 4605,0,conference,C,core11,CORE stream,987
+DASFAA,conf/dasfaa,DASFAA,inproceedings,,FoR 4605,0,conference,B,core11,CORE stream,988
+ICDT,conf/icdt,ICDT,inproceedings,,FoR 4605,1,conference,A,core11,CORE stream,989
+DASC,conf/dasc,DASC,inproceedings,,FoR 4604,0,conference,C,core11,CORE stream,992
+ICDS,conf/icds,ICDS,inproceedings,,FoR 4601,0,conference,C,core11,Reviewed stream,997
+ICDCS,conf/icdcs,ICDCS,inproceedings,,FoR 4606,0,conference,A,core11,CORE stream,1002
+DC,conf/dc,DC,inproceedings,,FoR 4605,0,conference,C,core11,Reviewed stream,1004
+ICEC (commerce),conf/ACMicec,ICEC,inproceedings,,FoR 4601,0,conference,C,core11,Reviewed stream,1006
+EANN,conf/eann,EANN,inproceedings,,FoR 4611,0,conference,C,core11,CORE stream,1011
+ICEC (entertainment),conf/iwec,ICEC,inproceedings,,FoR 4607,0,conference,C,core11,CORE stream,1019
+EASE,conf/ease,EASE,inproceedings,,FoR 4612,0,conference,A,core11,CORE stream,1022
+ENASE,conf/enase,ENASE,inproceedings,,FoR 4612,0,conference,B,core11,CORE stream,1023
+ICFEM,conf/icfem,ICFEM,inproceedings,,FoR 4612,1,conference,C,core12,CORE stream,1031
+FOIS,conf/fois,FOIS,inproceedings,,FoR 4602,0,conference,C,core12,CORE stream,1033
+ICFHR,conf/icfhr,ICFHR,inproceedings,,FoR 4603,0,conference,B,core12,CORE stream,1035
+ICFP,conf/icfp,ICFP,inproceedings,,FoR 4612,0,conference,A,core12,CORE stream,1037
+GPCE,conf/gpce,GPCE,inproceedings,,FoR 4612,0,conference,B,core12,CORE stream,1039
+ICGT,conf/gg,ICGT,inproceedings,,FoR 4613,1,conference,B,core12,CORE stream,1042
+GPC,conf/gpc,GPC,inproceedings,,FoR 4606,0,conference,C,core12,CORE stream,1044
+CHI,conf/chi,CHI,inproceedings,,FoR 4608,0,conference,A*,core12,CORE stream,1053
+MobileHCI,conf/mhci,MobileHCI,inproceedings,,FoR 4608,0,conference,B,core12,CORE stream,1054
+HIS,conf/his,HIS,inproceedings,,FoR 4602,0,conference,C,core12,CORE stream,1056
+ICISP,conf/icisp,ICISP,inproceedings,,FoR 4603,0,conference,C,core12,CORE stream,1060
+CIAA,conf/wia,CIAA,inproceedings,,FoR 4613,1,conference,C,core12,CORE stream,1062
+IEA/AIE,conf/ieaaie,IEA/AIE,inproceedings,,FoR 4602,0,conference,C,core12,CORE stream,1064
+ICTD,conf/ictd,ICTD,inproceedings,,FoR 4601,0,conference,C,core12,CORE stream,1066
+ENTER,conf/enter,ENTER,inproceedings,,FoR 4601,0,conference,C,core12,CORE stream,1067
+ICICS,conf/icics,ICICS,inproceedings,,FoR 4604,0,conference,C,core12,CORE stream,1068
+FUSION,conf/fusion,FUSION,inproceedings,,FoR 4605,0,conference,C,core12,CORE stream,1072
+IPMU,conf/ipmu,IPMU,inproceedings,,FoR 4605,0,conference,C,core12,CORE stream,1073
+SECRYPT,conf/secrypt,SECRYPT,inproceedings,,FoR 4604,0,conference,C,core12,CORE stream,1076
+IV,conf/iv,IV,inproceedings,,FoR 4608,0,conference,C,core12,CORE stream,1087
+CPAIOR,conf/cpaior,CPAIOR,inproceedings,,FoR 4602,0,conference,B,core12,CORE stream,1090
+IDEAL,conf/ideal,IDEAL,inproceedings,,FoR 46,0,conference,C,core12,CORE stream,1093
+ISDA,conf/isda,ISDA,inproceedings,,FoR 4602,0,conference,C,core12,CORE stream,1098
+CICLING,conf/cicling,CICLING,inproceedings,,FoR 4602,0,conference,C,core12,CORE stream,1099
+ITS,conf/its,ITS,inproceedings,,FoR 4601,0,conference,B,core12,CORE stream,1100
+IUI,conf/iui,IUI,inproceedings,,FoR 4608,0,conference,A,core12,CORE stream,1101
+ICIW,conf/iciw,ICIW,inproceedings,,FoR 4606,0,conference,C,core13,Reviewed stream,1104
+ICICSE,,,inproceedings,,FoR 4606,0,conference,C,core13,Unresolved stream,1106
+ICIMP,,,inproceedings,,FoR 4604,0,conference,C,core13,Unresolved stream,1107
+EKAW,conf/ekaw,EKAW,inproceedings,,FoR 4605,0,conference,B,core13,CORE stream,1110
+KEOD,conf/ic3k,KEOD,inproceedings,,FoR 4605,0,conference,C,core13,Reviewed stream,1111
+KSEM,conf/ksem,KSEM,inproceedings,,FoR 4602,0,conference,C,core13,CORE stream,1112
+KES,conf/kes,KES,inproceedings,,FoR 4602,0,conference,B,core13,CORE stream,1113
+LATA,conf/lata,LATA,inproceedings,,FoR 4613,1,conference,C,core13,CORE stream,1115
+JURIX,conf/jurix,JURIX,inproceedings,,FoR 4601,0,conference,C,core13,CORE stream,1117
+ICLP,conf/iclp,ICLP,inproceedings,,FoR 4613,1,conference,B,core13,CORE stream,1119
+LPNMR,conf/lpnmr,LPNMR,inproceedings,,FoR 4602,1,conference,B,core13,CORE stream,1120
+ICML,conf/icml,ICML,inproceedings,,FoR 4611,0,conference,A*,core13,CORE stream,1121
+ICMLA,conf/icmla,ICMLA,inproceedings,,FoR 4611,0,conference,C,core13,CORE stream,1122
+ICMV,conf/icmv,ICMV,inproceedings,,FoR 4603,0,conference,C,core13,CORE stream,1124
+Mobiquitous,conf/mobiquitous,Mobiquitous,inproceedings,,FoR 4606,0,conference,C,core13,CORE stream,1131
+MDM,conf/mdm,MDM,inproceedings,,FoR 4605,0,conference,B,core13,CORE stream,1133
+UBICOMM,,,inproceedings,,FoR 4606,0,conference,C,core13,Unresolved stream,1134
+MDAI,conf/mdai,MDAI,inproceedings,,FoR 4602,0,conference,B,core13,CORE stream,1140
+MMM,conf/mmm,MMM,inproceedings,,FoR 4603,0,conference,B,core13,CORE stream,1143
+ICMI,conf/icmi,ICMI,inproceedings,,FoR 4608,0,conference,B,core13,CORE stream,1144
+NSS,conf/nss,NSS,inproceedings,,FoR 4604,0,conference,B,core13,CORE stream,1146
+ICNP,conf/icnp,ICNP,inproceedings,,FoR 4606,0,conference,B,core13,CORE stream,1147
+ICONIP,conf/iconip,ICONIP,inproceedings,,FoR 4611,0,conference,B,core13,CORE stream,1152
+ICOTA,,,inproceedings,,FoR 4602,0,conference,C,core13,Unresolved stream,1160
+Pairing,conf/pairing,Pairing,inproceedings,,FoR 4604,1,conference,C,core13,Reviewed stream,1161
+PDCAT,conf/pdcat,PDCAT,inproceedings,,FoR 4606,0,conference,C,core13,CORE stream,1162
+ICPADS,conf/icpads,ICPADS,inproceedings,,FoR 4606,0,conference,B,core13,CORE stream,1164
+PACT,conf/IEEEpact,PACT,inproceedings,,FoR 4606,0,conference,B,core14,CORE stream,1165
+ICPP,conf/icpp,ICPP,inproceedings,,FoR 4606,0,conference,B,core14,CORE stream,1167
+ICPR,conf/icpr,ICPR,inproceedings,,FoR 4603,0,conference,B,core14,CORE stream,1169
+Persuasive,conf/persuasive,Persuasive,inproceedings,,FoR 0806,0,conference,B,core14,CORE stream,1170
+CP,conf/cp,CP,inproceedings,,FoR 4602,1,conference,A,core14,CORE stream,1175
+PPDP,conf/ppdp,PPDP,inproceedings,,FoR 4613,1,conference,C,core14,CORE stream,1176
+OPODIS,conf/opodis,OPODIS,inproceedings,,FoR 4606,0,conference,B,core14,CORE stream,1177
+ICPC,conf/iwpc,ICPC,inproceedings,,FoR 4612,0,conference,A,core7,CORE stream,1181
+ProvSec,conf/provsec,ProvSec,inproceedings,,FoR 4604,0,conference,C,core14,CORE stream,1182
+Qshine,conf/qshine,Qshine,inproceedings,,FoR 4606,0,conference,C,core12,CORE stream,1184
+QRS,conf/qrs,QRS,inproceedings,,FoR 4612,0,conference,C,core19,CORE stream,1185
+RTCSA,conf/rtcsa,RTCSA,inproceedings,,FoR 4606,0,conference,B,core11,CORE stream,1186
+RAMiCS,conf/RelMiCS,RAMiCS,inproceedings,,FoR 4613,1,conference,C,core14,CORE stream,1189
+RCIS,conf/rcis,RCIS,inproceedings,,FoR 46,0,conference,B,core14,CORE stream,1192
+CRiSIS,conf/crisis,CRiSIS,inproceedings,,FoR 4604,0,conference,C,core14,CORE stream,1193
+IJCRS (was RSCTC),conf/ijcrs,IJCRS (was RSCTC),inproceedings,,FoR 4602,0,conference,C,core15,CORE stream,1195
+SSDBM,conf/ssdbm,SSDBM,inproceedings,,FoR 4605,0,conference,B,core14,CORE stream,1197
+SecureComm,conf/securecomm,SecureComm,inproceedings,,FoR 4604,0,conference,C,core14,CORE stream,1198
+SIN,conf/sin,SIN,inproceedings,,FoR 4604,0,conference,C,core14,CORE stream,1200
+SETA,conf/seta,SETA,inproceedings,,FoR 4604,0,conference,C,core14,Reviewed stream,1203
+ICSOC,conf/icsoc,ICSOC,inproceedings,,FoR 4606,0,conference,A,core14,CORE stream,1204
+ICSoft,conf/icsoft,ICSoft,inproceedings,,FoR 4612,0,conference,C,core14,CORE stream,1206
+ICSE,conf/icse,ICSE,inproceedings,,FoR 4612,0,conference,A*,core14,CORE stream,1209
+ICSEA,conf/icsea,ICSEA,inproceedings,,FoR 4612,0,conference,C,core14,Reviewed stream,1210
+SEFM,conf/sefm,SEFM,inproceedings,,FoR 4612,1,conference,B,core14,CORE stream,1211
+SEKE,conf/seke,SEKE,inproceedings,,FoR 4612,0,conference,C,core14,CORE stream,1212
+SNPD,conf/snpd,SNPD,inproceedings,,FoR 4612,0,conference,C,core14,CORE stream,1214
+SLE,conf/sle,SLE,inproceedings,,FoR 4612,0,conference,B,core14,CORE stream,1215
+SoMeT,conf/somet,SoMeT,inproceedings,,FoR 4612,0,conference,C,core12,CORE stream,1216
+ICSSP,conf/ispw,ICSSP,inproceedings,,FoR 4612,0,conference,B,core14,CORE stream,1217
+IWSM Mensura,conf/iwsm,IWSM Mensura,inproceedings,,FoR 4612,0,conference,C,core18,CORE stream,1218
+SQM,conf/sqm,SQM,inproceedings,,FoR 4612,0,conference,C,core14,Reviewed stream,1219
+ICSR,conf/icsr,ICSR,inproceedings,,FoR 4612,0,conference,B,core14,CORE stream,1220
+ICST,conf/icst,ICST,inproceedings,,FoR 4612,0,conference,A,core14,CORE stream,1221
+ICSEng,conf/icseng,ICSEng,inproceedings,,FoR 46,0,conference,C,core14,CORE stream,1229
+TAP,conf/tap,TAP,inproceedings,,FoR 4612,1,conference,C,core14,CORE stream,1236
+Petri Nets,conf/apn,Petri Nets,inproceedings,,FoR 4606,1,conference,B,core15,CORE stream,1237
+FDG,conf/fdg,FDG,inproceedings,,FoR 4607,0,conference,C,core15,CORE stream,1238
+KR,conf/kr,KR,inproceedings,,FoR 4602,0,conference,A*,core15,CORE stream,1239
+ALIFE,conf/isalalife,ALIFE,inproceedings,,FoR 4602,0,conference,C,core15,Reviewed stream,1240
+JADT,,,inproceedings,,FoR 4602,0,conference,C,core15,Unresolved stream,1241
+EUROCRYPT,conf/eurocrypt,EuroCrypt|EUROCRYPT,inproceedings,,FoR 4604,1,conference,A*,core15,CORE stream,1242
+ASIACRYPT,conf/asiacrypt,ASIACRYPT,inproceedings,,FoR 4604,1,conference,A,core15,CORE stream,1243
+MODELS,conf/models,MODELS,inproceedings,,FoR 4612,0,conference,A,core13,CORE stream,1244
+ITP,conf/itp,ITP,inproceedings,,FoR 4613,1,conference,B,core4,CORE stream,1245
+TABLEAUX,conf/tableaux,TABLEAUX,inproceedings,,FoR 4613,1,conference,B,core15,CORE stream,1246
+SAT,conf/sat,SAT,inproceedings,,FoR 4602,1,conference,A,core15,CORE stream,1250
+ICTAI,conf/ictai,ICTAI,inproceedings,,FoR 4602,0,conference,B,core15,CORE stream,1251
+TrustBus,conf/trustbus,TrustBus,inproceedings,,FoR 4604,0,conference,B,core15,CORE stream,1253
+UIC,conf/uic,UIC,inproceedings,,FoR 4606,0,conference,C,core15,CORE stream,1254
+UC,conf/uc,UC,inproceedings,,FoR 4613,1,conference,C,core15,CORE stream,1255
+UMAP,conf/um,UMAP,inproceedings,,FoR 4608,0,conference,A,core15,CORE stream,1259
+VLDB,conf/vldb,VLDB,inproceedings,,FoR 4605,0,conference,A*,core15,CORE stream,1261
+VEE,conf/vee,VEE,inproceedings,,FoR 4606,0,conference,B,core15,CORE stream,1262
+ICWE,conf/icwe,ICWE,inproceedings,,FoR 4605,0,conference,B,core15,CORE stream,1269
+WEBIST,conf/webist,WEBIST,inproceedings,,FoR 46,0,conference,C,core15,CORE stream,1270
+WISE,conf/wise,WISE,inproceedings,,FoR 4605,0,conference,B,core15,CORE stream,1271
+PKC,conf/pkc,PKC|Public Key Cryptography,inproceedings,,FoR 4604,1,conference,B,core14,CORE stream,1279
+ICCAM,,,inproceedings,,FoR 4613,1,conference,C,core15,Unresolved stream,1288
+IDEAS,conf/ideas,IDEAS,inproceedings,,FoR 4605,0,conference,C,core15,CORE stream,1297
+FLINS,,,inproceedings,,FoR 4602,0,conference,C,core15,Unresolved stream,1303
+IJCAI,conf/ijcai,IJCAI,inproceedings,,FoR 4602,0,conference,A*,core15,CORE stream,1313
+IJCAR,conf/ijcar,IJCAR,inproceedings,,FoR 4602,1,conference,A,core15,CORE stream,1314
+IC3K,conf/ic3k,IC3K,inproceedings,,FoR 4605,0,conference,C,core15,CORE stream,1316
+IJCNLP,conf/ijcnlp,IJCNLP|AACL/IJCNLP|IJCNLP-AACL (long papers),inproceedings,,FoR 4602,0,conference,B,core15,CORE stream,1317
+KES AMSTA,conf/kesamsta,KES AMSTA|KES-AMSTA,inproceedings,,FoR 4602,0,conference,C,core15,Reviewed stream,1320
+DNA,conf/dna,DNA,inproceedings,,FoR 4601,0,conference,B,core4,CORE stream,1324
+INLG,conf/inlg,INLG,inproceedings,,FoR 4602,0,conference,B,core15,CORE stream,1327
+INOC,conf/inoc,INOC,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,1329
+PCS,conf/pcs,PCS,inproceedings,,FoR 4603,0,conference,C,core16,CORE stream,1331
+ISWC,conf/semweb,ISWC,inproceedings,,FoR 4605,0,conference,A,core16,CORE stream,1338
+SAGT,conf/sagt,SAGT,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1348
+ISAAC,conf/isaac,ISAAC,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1349
+AROB,,,inproceedings,,FoR 4602,0,conference,C,core16,Unresolved stream,1355
+ATVA,conf/atva,ATVA,inproceedings,,FoR 4612,1,conference,B,core16,CORE stream,1357
+ISARC,,,inproceedings,,FoR 4602,0,conference,C,core16,Unresolved stream,1358
+ISADS,conf/isads,ISADS,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,1359
+CGO,conf/cgo,CGO,inproceedings,,FoR 4612,0,conference,A,core16,CORE stream,1362
+ISCO,conf/iscopt,ISCO,inproceedings,,FoR 4613,1,conference,C,core16,CORE stream,1364
+SBAC-PAD,conf/sbac-pad,SBAC-PAD,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,1370
+DISC,conf/wdag,DISC,inproceedings,,FoR 4606,1,conference,A,core16,CORE stream,1374
+ESEM,conf/esem,ESEM,inproceedings,,FoR 4612,0,conference,A,core16,CORE stream,1376
+SEA,conf/wea,SEA,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1378
+ISMIS,conf/ismis,ISMIS,inproceedings,,FoR 4602,0,conference,C,core16,CORE stream,1380
+FCT,conf/fct,FCT,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1383
+ISGC,,,inproceedings,,FoR 4606,0,conference,C,core16,Unresolved stream,1385
+HPCA,conf/hpca,HPCA,inproceedings,,FoR CSE,0,conference,A*,core16,CORE stream,1386
+IAS,conf/IEEEias,IAS,inproceedings,,FoR 4604,0,conference,C,core16,Reviewed stream,1388
+ISITA,conf/isita,ISITA,inproceedings,,FoR 4613,1,conference,C,core16,CORE stream,1390
+INISTA,conf/inista,INISTA,inproceedings,,FoR 4602,0,conference,C,core16,CORE stream,1391
+LATIN,conf/latin,LATIN,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1395
+ISoLA,conf/isola,ISoLA,inproceedings,,FoR 4612,0,conference,C,core16,CORE stream,1396
+LOPSTR,conf/lopstr,LOPSTR,inproceedings,,FoR 4613,1,conference,C,core16,CORE stream,1397
+MFCS,conf/mfcs,MFCS,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1398
+ISMM,conf/iwmm,ISMM,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,1400
+WiOpt,conf/wiopt,WiOpt,inproceedings,,FoR 4606,0,conference,B,core16,CORE stream,1401
+ISNN,conf/isnn,ISNN,inproceedings,,FoR 4611,0,conference,C,core16,CORE stream,1402
+ISPDC,conf/ispdc,ISPDC,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,1405
+RAID,conf/raid,RAID,inproceedings,,FoR 4604,0,conference,A,core19,CORE stream,1408
+ISRR,conf/isrr,ISRR,inproceedings,,FoR 4602,0,conference,C,core16,CORE stream,1410
+ISSRE,conf/issre,ISSRE,inproceedings,,FoR 4612,0,conference,A,core17,CORE stream,1411
+ISSTA,conf/issta,ISSTA,inproceedings,,FoR 4612,0,conference,A,core17,CORE stream,1412
+SDH,conf/sdh,SDH,inproceedings,,FoR 4601,0,conference,C,core17,Reviewed stream,1413
+ISSDQ,,,inproceedings,,FoR 4601,0,conference,C,core17,Unresolved stream,1415
+SSTD,conf/ssd,SSTD,inproceedings,,FoR 4601,0,conference,B,core17,CORE stream,1416
+SPIRE,conf/spire,SPIRE,inproceedings,,FoR 4605,0,conference,C,core17,CORE stream,1418
+ISSAC,conf/issac,ISSAC,inproceedings,,FoR 4613,1,conference,B,core17,CORE stream,1420
+ISTAS,conf/istas,ISTAS,inproceedings,,FoR 46,0,conference,C,core17,Reviewed stream,1423
+TIME,conf/time,TIME,inproceedings,,FoR 4602,0,conference,C,core17,CORE stream,1424
+MTNS,,,inproceedings,,FoR 4606,0,conference,C,core17,Unresolved stream,1425
+STACS,conf/stacs,STACS,inproceedings,,FoR 4613,1,conference,A,core17,CORE stream,1426
+OPENSYM,conf/wikis,OPENSYM,inproceedings,,FoR 4612,0,conference,C,core16,CORE stream,1432
+GWC,conf/wordnet,GWC,inproceedings,,FoR 4605,0,conference,C,core17,CORE stream,1439
+Algosensors,conf/algosensors,Algosensors,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,1447
+WALCOM,conf/walcom,WALCOM,inproceedings,,FoR 4613,1,conference,B,core9,CORE stream,1448
+APPROX/RANDOM,conf/approx,APPROX/RANDOM,inproceedings,,FoR 4613,1,conference,A,core17,CORE stream,1451
+CIMA,,,inproceedings,,FoR 4602,0,conference,C,core17,Unresolved stream,1458
+IWOCA,conf/iwoca,IWOCA,inproceedings,,FoR 4613,1,conference,C,core17,CORE stream,1459
+IWCIA,conf/iwcia,IWCIA,inproceedings,,FoR 4603,0,conference,C,core17,CORE stream,1460
+CRITIS,conf/critis,CRITIS,inproceedings,,FoR 4604,0,conference,C,core17,CORE stream,1463
+DOLAP,conf/dolap,DOLAP,inproceedings,,FoR 4605,0,conference,C,core17,CORE stream,1464
+IWDW,conf/iwdw,IWDW,inproceedings,,FoR 4604,0,conference,C,core17,CORE stream,1466
+EOMAS,conf/caise,EOMAS,inproceedings,,FoR 4612,0,conference,C,core17,Reviewed stream,1471
+HealthCom,conf/healthcom,HealthCom,inproceedings,,FoR 4601,0,conference,C,core7,CORE stream,1472
+FSE (Fast Software Encryption),conf/fse,FSE,inproceedings,,FoR 4604,1,conference,B,core17,CORE stream,1475
+FMIS,conf/fmis,FMIS,inproceedings,,FoR 4612,1,conference,C,core17,Reviewed stream,1476
+WG,conf/wg,WG,inproceedings,,FoR 4613,1,conference,B,core17,CORE stream,1484
+HLPP,,,inproceedings,,FoR 4606,0,conference,C,core17,Unresolved stream,1486
+HIPS,conf/hips,HIPS,inproceedings,,FoR 4606,0,conference,C,core17,Reviewed stream,1487
+IH&MMSec,conf/ih,IH&MMSec,inproceedings,,FoR 4604,0,conference,C,core9,CORE stream,1493
+MISE,conf/icse,MISE,inproceedings,,FoR 4612,0,conference,C,core17,Reviewed stream,1504
+MABS,conf/mabs,MABS,inproceedings,,FoR 4602,0,conference,C,core17,CORE stream,1506
+MMSP,conf/mmsp,MMSP,inproceedings,,FoR 4603,0,conference,C,core17,CORE stream,1508
+IPEC,conf/iwpec,IPEC,inproceedings,,FoR 4613,1,conference,B,core16,CORE stream,1510
+PQCrypto,conf/pqcrypto,PQCrypto,inproceedings,,FoR 4604,1,conference,C,core17,CORE stream,1514
+REFSQ,conf/refsq,REFSQ,inproceedings,,FoR 4612,0,conference,B,core17,CORE stream,1521
+SCOPES,conf/scopes,SCOPES,inproceedings,,FoR 4606,0,conference,C,core17,CORE stream,1529
+WAFR,conf/wafr,WAFR,inproceedings,,FoR 4602,0,conference,C,core17,CORE stream,1536
+VizSec,conf/vizsec,VizSec,inproceedings,,FoR 4608,0,conference,C,core17,CORE stream,1540
+W2GIS,conf/w2gis,W2GIS,inproceedings,,FoR 4601,0,conference,C,core18,CORE stream,1541
+WETICE,conf/wetice,WETICE,inproceedings,,FoR 4606,0,conference,C,core18,CORE stream,1546
+WWW,conf/www,WWW,inproceedings,,FoR 4606,0,conference,A*,core18,CORE stream,1548
+IMC,conf/imc,IMC,inproceedings,,FoR 4606,0,conference,A,core18,CORE stream,1551
+CAINE,conf/caine,CAINE,inproceedings,,FoR 4601,0,conference,C,core18,Reviewed stream,1556
+KES IDT,conf/kesidt,KES IDT|KES-IDT,inproceedings,,FoR 4602,0,conference,C,core18,Reviewed stream,1579
+K-CAP,conf/kcap,K-CAP,inproceedings,,FoR 4605,0,conference,B,core18,CORE stream,1582
+KV,,,inproceedings,,FoR 4608,0,conference,C,core18,Unresolved stream,1586
+CLEI,conf/clei,CLEI,inproceedings,,FoR 4602,0,conference,C,core18,CORE stream,1589
+LAGOS,conf/lagos,LAGOS,inproceedings,,FoR 4613,1,conference,C,core18,CORE stream,1592
+LPAR,conf/lpar,LPAR,inproceedings,,FoR 4613,1,conference,B,core18,CORE stream,1596
+JELIA,conf/jelia,JELIA,inproceedings,,FoR 4613,1,conference,B,core18,CORE stream,1598
+MT SUMMIT,conf/mtsummit,MT SUMMIT,inproceedings,,FoR 4602,0,conference,C,core18,CORE stream,1599
+MPC,conf/mpc,MPC,inproceedings,,FoR 4613,1,conference,B,core18,CORE stream,1605
+MICCAI,conf/miccai,MICCAI,inproceedings,,FoR 4601,0,conference,A,core18,CORE stream,1607
+MUM,conf/mum,MUM,inproceedings,,FoR 4608,0,conference,B,core18,CORE stream,1615
+AAAI,conf/aaai,AAAI,inproceedings,,FoR 4602,0,conference,A*,core18,CORE stream,1629
+NOSSDAV,conf/nossdav,NOSSDAV,inproceedings,,FoR 4606,0,conference,B,core18,CORE stream,1638
+NSPW,conf/nspw,NSPW,inproceedings,,FoR 4604,0,conference,C,core18,CORE stream,1642
+NAACL,conf/naacl,NAACL|NAACL-HLT,inproceedings,,FoR 4602,0,conference,A,core18,CORE stream,1648
+Onward,conf/onward,Onward,inproceedings,,FoR 4612,0,conference,C,core16,CORE stream,1653
+PACLIC,conf/paclic,PACLIC,inproceedings,,FoR 4602,0,conference,C,core18,CORE stream,1658
+PRICAI,conf/pricai,PRICAI,inproceedings,,FoR 4602,0,conference,B,core18,CORE stream,1661
+PRDC,conf/prdc,PRDC,inproceedings,,FoR 4612,0,conference,C,core18,CORE stream,1662
+PRIMA,conf/prima,PRIMA,inproceedings,,FoR 4602,0,conference,B,core14,CORE stream,1663
+PKAW,conf/pkaw,PKAW,inproceedings,,FoR 4602,0,conference,C,core18,CORE stream,1664
+PAKDD,conf/pakdd,PAKDD,inproceedings,,FoR 4605,0,conference,B,core18,CORE stream,1667
+PSIVT,conf/psivt,PSIVT,inproceedings,,FoR 4603,0,conference,C,core18,CORE stream,1670
+PPSN,conf/ppsn,PPSN,inproceedings,,FoR 4611,0,conference,A,core18,CORE stream,1676
+PAM,conf/pam,PAM,inproceedings,,FoR 4606,0,conference,B,core18,CORE stream,1678
+PLOP,conf/plop,PLOP,inproceedings,,FoR 4612,0,conference,C,core18,Reviewed stream,1680
+PADL,conf/padl,PADL,inproceedings,,FoR 4612,0,conference,C,core19,CORE stream,1686
+PATAT,conf/patat,PATAT,inproceedings,,FoR 4601,0,conference,C,core19,Reviewed stream,1688
+PPoPP,conf/ppopp,PPoPP,inproceedings,,FoR 4606,0,conference,B,core19,CORE stream,1691
+MPLR,conf/pppj,MPLR|ManLang|PPPJ,inproceedings,,FoR 4612,0,conference,C,core13,CORE stream,1692
+PSD,conf/psd,PSD,inproceedings,,FoR 4604,0,conference,C,core19,CORE stream,1693
+PROFES,conf/profes,PROFES,inproceedings,,FoR 4612,0,conference,B,core19,CORE stream,1696
+RTSS,conf/rtss,RTSS,inproceedings,,FoR 4606,0,conference,A,core19,CORE stream,1701
+RoboCup,conf/robocup,RoboCup,inproceedings,,FoR 4602,0,conference,C,core19,CORE stream,1708
+CT-RSA,conf/ctrsa,CT-RSA,inproceedings,,FoR 4604,1,conference,B,core4,CORE stream,1710
+DM,,,inproceedings,,FoR 4613,1,conference,C,core19,Unresolved stream,1724
+OP,,,inproceedings,,FoR 4602,0,conference,C,core19,Unresolved stream,1726
+SDM,conf/sdm,SDM,inproceedings,,FoR 4605,0,conference,A,core19,CORE stream,1727
+SIGdial,conf/sigdial,SIGdial,inproceedings,,FoR 4602,0,conference,B,core2,CORE stream,1729
+CARDIS,conf/cardis,CARDIS,inproceedings,,FoR 4604,0,conference,C,core19,CORE stream,1737
+VCIP,conf/vcip,VCIP,inproceedings,,FoR 4603,0,conference,C,core7,CORE stream,1757
+SAS,conf/sas,SAS,inproceedings,,FoR 4612,1,conference,B,core19,CORE stream,1763
+SSPR,conf/ssspr,SSPR,inproceedings,,FoR 4603,0,conference,B,core19,CORE stream,1766
+MASCOTS,conf/mascots,MASCOTS,inproceedings,,FoR 4606,0,conference,B,core19,CORE stream,1771
+AAAC,,,inproceedings,,FoR 4613,1,conference,C,core19,Unresolved stream,1772
+SACMAT,conf/sacmat,SACMAT,inproceedings,,FoR 4604,0,conference,C,coreall,CORE stream,1775
+ADBIS,conf/adbis,ADBIS,inproceedings,,FoR 4605,0,conference,C,core19,CORE stream,1777
+SGP,conf/sgp,SGP,inproceedings,,FoR 4607,0,conference,B,core19,CORE stream,1784
+SPAA,conf/spaa,SPAA,inproceedings,,FoR 4606,1,conference,B,core19,CORE stream,1790
+SRDS,conf/srds,SRDS,inproceedings,,FoR 4606,0,conference,B,core19,CORE stream,1792
+SSS,conf/sss,SSS,inproceedings,,FoR 4604,0,conference,C,core19,CORE stream,1794
+TEI,conf/tei,TEI,inproceedings,,FoR 4608,0,conference,B,core19,CORE stream,1798
+DIAGRAMS,conf/diagrams,DIAGRAMS,inproceedings,,FoR 4602,0,conference,C,core19,CORE stream,1812
+TARK,conf/tark,TARK,inproceedings,,FoR 4613,1,conference,B,core19,Reviewed stream,1814
+TCC,conf/tcc,TCC|TCC (A1)|TCC (A2)|TCC (B1)|TCC (B2),inproceedings,,FoR 4604,1,conference,B,core19,Reviewed stream,1815
+TACAS,conf/tacas,TACAS,inproceedings,,FoR 4612,1,conference,A,core20,CORE stream,1818
+MCU,conf/mcu,MCU,inproceedings,,FoR 4613,1,conference,C,core18,CORE stream,1834
+USENIX,conf/usenix,USENIX|USENIX ATC,inproceedings,,FoR 4606,0,conference,A,core20,CORE stream,1838
+FAST,conf/fast,FAST,inproceedings,,FoR 4605,0,conference,A,core4,CORE stream,1839
+NDSS,conf/ndss,NDSS,inproceedings,,FoR 4604,0,conference,A*,core20,CORE stream,1840
+USENIX-Security,conf/uss,USENIX-Security|USENIX Security Symposium,inproceedings,,FoR 4604,0,conference,A*,core20,CORE stream,1841
+OSDI,conf/osdi,OSDI,inproceedings,,FoR 4606,0,conference,A*,core20,CORE stream,1842
+HotOS,conf/hotos,HotOS,inproceedings,,FoR 4606,0,conference,A,core20,CORE stream,1845
+VMCAI,conf/vmcai,VMCAI,inproceedings,,FoR 4612,1,conference,B,core20,CORE stream,1847
+EuroVA,,,inproceedings,,FoR 4608,0,conference,C,core20,Unresolved stream,1851
+VINCI,conf/vinci,VINCI,inproceedings,,FoR 4608,0,conference,C,core20,CORE stream,1853
+WISTP,conf/wistp,WISTP,inproceedings,,FoR 4604,0,conference,C,core20,CORE stream,1867
+ALENEX,conf/alenex,ALENEX,inproceedings,,FoR 4613,1,conference,A,core20,Reviewed stream,1870
+ATMOS,conf/atmos,ATMOS,inproceedings,,FoR 4613,1,conference,C,core20,CORE stream,1871
+WAW,conf/waw,WAW,inproceedings,,FoR 4613,1,conference,C,core20,CORE stream,1873
+WABI,conf/wabi,WABI,inproceedings,,FoR 4601,1,conference,C,core20,CORE stream,1874
+Graph-hoc,,,inproceedings,,FoR 4606,0,conference,C,core20,Unresolved stream,1878
+WAOA,conf/waoa,WAOA,inproceedings,,FoR 4613,1,conference,B,core20,CORE stream,1879
+WCO,conf/wco,WCO,inproceedings,,FoR 4613,1,conference,C,core20,Reviewed stream,1891
+COPLAS,,,inproceedings,,FoR 4602,0,conference,C,core20,Unresolved stream,1893
+CHES,conf/ches,CHES,inproceedings,,FoR 4604,0,conference,A,core20,CORE stream,1894
+DSM,,,inproceedings,,FoR 4612,0,conference,C,core20,Unresolved stream,1900
+FDTC,conf/fdtc,FDTC,inproceedings,,FoR 4604,0,conference,C,core20,CORE stream,1904
+FTfJP,conf/ftfjp,FTfJP,inproceedings,,FoR 4612,0,conference,C,core20,Reviewed stream,1905
+JSSPP,conf/jsspp,JSSPP,inproceedings,,FoR 4606,0,conference,C,core20,CORE stream,1909
+WoLLIC,conf/wollic,WoLLIC,inproceedings,,FoR 4613,1,conference,C,core20,CORE stream,1912
+PLOS,conf/plos,PLOS,inproceedings,,FoR 4606,0,conference,C,core20,Reviewed stream,1927
+RV,conf/rv,RV,inproceedings,,FoR 4612,1,conference,B,core14,CORE stream,1932
+WAIFI,conf/waifi,WAIFI,inproceedings,,FoR 4613,1,conference,C,core20,CORE stream,1936
+AIED,conf/aied,AIED,inproceedings,,FoR 4601,0,conference,A,core10,CORE stream,1961
+CSL,conf/csl,CSL,inproceedings,,FoR 4613,1,conference,B,core2,CORE stream,1995
+DAC,conf/dac,DAC,inproceedings,,FoR CSE,0,conference,A*,core4,CORE stream,1996
+DAFX,conf/dafx,DAFX,inproceedings,,FoR 4603,0,conference,C,core4,CORE stream,1997
+DAS,conf/das,DAS,inproceedings,,FoR 4605,0,conference,B,core17,CORE stream,1998
+DocEng,conf/doceng,DocEng,inproceedings,,FoR 4605,0,conference,B,core2,CORE stream,2003
+DX,conf/dx,DX,inproceedings,,FoR 4612,0,conference,C,core17,Reviewed stream,2009
+TPDL,conf/ercimdl,TPDL,inproceedings,,FoR 4605,0,conference,B,core15,CORE stream,2013
+ED-MEDIA,,,inproceedings,,FoR 4601,0,conference,C,core20,Unresolved stream,2014
+ESWC,conf/esws,ESWC,inproceedings,,FoR 4605,0,conference,B,core5,CORE stream,2021
+EuroPar,conf/europar,EuroPar,inproceedings,,FoR 4606,0,conference,B,core15,CORE stream,2022
+FIE,conf/fie,FIE,inproceedings,,FoR 4608,0,conference,C,core5,CORE stream,2027
+GLOBECOM,conf/globecom,GLOBECOM,inproceedings,,FoR 4606,0,conference,B,core6,CORE stream,2030
+HOTCHIPS (HCS),conf/hotchips,HOTCHIPS (HCS),inproceedings,,FoR 4606,0,conference,C,core19,CORE stream,2033
+IADIS AC,conf/iadis,IADIS AC,inproceedings,,FoR 4601,0,conference,C,core6,Reviewed stream,2036
+ICCCN,conf/icccn,ICCCN,inproceedings,,FoR 4606,0,conference,B,core11,CORE stream,2038
+ICCSA (communication),conf/csa,ICCSA|Communication Systems and Applications,inproceedings,,FoR 4606,0,conference,C,core10,Reviewed stream,2046
+ICDAR,conf/icdar,ICDAR,inproceedings,,FoR 4605,0,conference,A,core7,CORE stream,2047
+ICRA,conf/icra,ICRA,inproceedings,,FoR 4602,0,conference,A*,core7,CORE stream,2051
+CEC,conf/cec,CEC|IEEE Congress on Evolutionary Computation,inproceedings,,FoR 4602,0,conference,B,core6,CORE stream,2061
+IEEE-IV,conf/ivs,IEEE-IV|IV,inproceedings,,FoR 4602,0,conference,B,core9,CORE stream,2062
+iEMSs,,,inproceedings,,FoR 4601,0,conference,C,core9,Unresolved stream,2065
+DBSEC,conf/dbsec,DBSEC,inproceedings,,FoR 4604,0,conference,B,core9,CORE stream,2067
+INFOCOM,conf/infocom,INFOCOM,inproceedings,,FoR 4606,0,conference,A*,core6,CORE stream,2074
+LANMAN,conf/lanman,LANMAN,inproceedings,,FoR 4606,0,conference,C,core8,CORE stream,2088
+LREC,conf/lrec,LREC,inproceedings,,FoR 4602,0,conference,B,core18,CORE stream,2092
+MICRO,conf/micro,MICRO,inproceedings,,FoR CSE,0,conference,A*,core16,CORE stream,2098
+SPICE,conf/spice,SPICE,inproceedings,,FoR 4612,0,conference,C,core19,Reviewed stream,2136
+EMAS,conf/emas,EMAS,inproceedings,,FoR 4602,0,conference,B,core4,CORE stream,2159
+COINE,conf/coin-ws,COINE,inproceedings,,FoR 4602,0,conference,C,core17,CORE stream,2160
+ICIDS,conf/icids,ICIDS,inproceedings,,FoR 4607,0,conference,C,core13,CORE stream,2161
+ECSA,conf/ecsa,ECSA,inproceedings,,FoR 4612,0,conference,B,core5,CORE stream,2165
+SOUPS,conf/soups,SOUPS,inproceedings,,FoR 4608,0,conference,A,core19,CORE stream,2167
+ICWSM,conf/icwsm,ICWSM,inproceedings,,FoR 4601,0,conference,A,core15,CORE stream,2169
+EATIS,conf/eatis,EATIS,inproceedings,,FoR 4606,0,conference,C,core4,CORE stream,2170
+ACML,conf/acml,ACML,inproceedings,,FoR 4611,0,conference,C,core3,CORE stream,2174
+ITCS,conf/innovations,ITCS,inproceedings,,FoR 4613,1,conference,A,core9,Reviewed stream,2176
+DeSE,conf/dese,DeSE,inproceedings,,FoR 46,0,conference,C,core4,CORE stream,2177
+ICOST,conf/icost,ICOST,inproceedings,,FoR 4601,0,conference,C,core14,CORE stream,2178
+IE,conf/intenv,IE|Intelligent Environments,inproceedings,,FoR 4602,0,conference,B,core19,CORE stream,2179
+WorldCIST,conf/worldcist,WorldCIST,inproceedings,,FoR 46,0,conference,C,core20,CORE stream,2181
+EuroS&P,conf/eurosp,EuroS&P,inproceedings,,FoR 4604,0,conference,A,core6,CORE stream,2185
+ACIIDS,conf/aciids,ACIIDS,inproceedings,,FoR 4605,0,conference,B,core3,CORE stream,2188
+DS,conf/dis,DS|Discovery Science,inproceedings,,FoR 4611,0,conference,B,core4,CORE stream,2191
+EvoCOP,conf/evoW,EvoCOP,inproceedings,,FoR 4602,0,conference,B,core5,CORE stream,2195
+FMCAD,conf/fmcad,FMCAD,inproceedings,,FoR 4612,1,conference,B,core5,CORE stream,2196
+ICCC,conf/icccrea,ICCC,inproceedings,,FoR 46,0,conference,C,core10,CORE stream,2199
+ISNCC,conf/isncc,ISNCC,inproceedings,,FoR 4606,0,conference,C,core16,CORE stream,2204
+MEDES,conf/medes,MEDES,inproceedings,,FoR 4606,0,conference,C,core13,CORE stream,2205
+SoCS,conf/socs,SoCS,inproceedings,,FoR 4602,0,conference,B,core19,CORE stream,2212
+VECoS,conf/vecos,VECoS,inproceedings,,FoR 4606,1,conference,C,core19,CORE stream,2213
+HAI,conf/hai,HAI,inproceedings,,FoR 4608,0,conference,B,core6,CORE stream,2215
+RuleML+RR,conf/rulemlrr,RuleML+RR,inproceedings,,FoR 4602,0,conference,B,core15,CORE stream,2216
+EUSFLAT,conf/eusflat,EUSFLAT|IFSA-EUSFLAT|EUSFLAT Conf.,inproceedings,,FoR 4602,0,conference,C,core3,CORE stream,2217
+EvoApplications,conf/evoW,EvoApplications,inproceedings,,FoR 4602,0,conference,B,core10,CORE stream,2218
+FedCSIS,conf/fedcsis,FedCSIS,inproceedings,,FoR 4602,0,conference,C,core3,CORE stream,2219
+ICORES,conf/icores,ICORES,inproceedings,,FoR 4602,0,conference,C,core13,CORE stream,2220
+IJCCI,conf/ijcci,IJCCI,inproceedings,,FoR 4602,0,conference,C,core15,CORE stream,2221
+SASHIMI,conf/sashimi-ws,SASHIMI,inproceedings,,FoR 4602,0,conference,C,core19,CORE stream,2222
+CD-MAKE,conf/cdmake,CD-MAKE,inproceedings,,FoR 4602,0,conference,C,core15,CORE stream,2223
+ICINCO,conf/icinco,ICINCO,inproceedings,,FoR 4602,0,conference,C,core12,CORE stream,2226
+LDK,conf/ldk,LDK,inproceedings,,FoR 4602,0,conference,C,core18,CORE stream,2227
+ICPRAM,conf/icpram,ICPRAM,inproceedings,,FoR 4603,0,conference,C,core14,CORE stream,2230
+ICISSP,conf/icissp,ICISSP,inproceedings,,FoR 4604,0,conference,C,core12,CORE stream,2234
+DSAA,conf/dsaa,DSAA,inproceedings,,FoR 4605,0,conference,B,core6,CORE stream,2237
+DaMoN,conf/damon,DaMoN,inproceedings,,FoR 4605,0,conference,C,core17,CORE stream,2238
+MEDI,conf/medi,MEDI,inproceedings,,FoR 4605,0,conference,C,core13,CORE stream,2239
+SISAP,conf/sisap,SISAP,inproceedings,,FoR 4605,0,conference,B,core14,CORE stream,2240
+ICT4AWE,conf/ict4ageingwell,ICT4AWE,inproceedings,,FoR 4601,0,conference,C,core12,Reviewed stream,2241
+IPIN,conf/ipin,IPIN,inproceedings,,FoR 4606,0,conference,C,core12,CORE stream,2244
+NetSoft,conf/netsoft,NetSoft,inproceedings,,FoR 4606,0,conference,B,core13,CORE stream,2245
+ICFEC,conf/icfec,ICFEC,inproceedings,,FoR 4606,0,conference,C,core7,CORE stream,2248
+WINCOM,conf/wincom,WINCOM,inproceedings,,FoR 4606,0,conference,C,core15,CORE stream,2257
+ASSETS,conf/assets,ASSETS,inproceedings,,FoR 4608,0,conference,A,core9,CORE stream,2258
+CHIRA,conf/chira,CHIRA,inproceedings,,FoR 4608,0,conference,C,core11,CORE stream,2260
+CSEDU,conf/csedu,CSEDU,inproceedings,,FoR 4608,0,conference,B,core11,CORE stream,2261
+EC-TEL,conf/ectel,EC-TEL,inproceedings,,FoR 4601,0,conference,B,core5,CORE stream,2262
+ETRA,conf/etra,ETRA,inproceedings,,FoR 4608,0,conference,B,core5,CORE stream,2263
+HCOMP,conf/hcomp,HCOMP,inproceedings,,FoR 4608,0,conference,B,coreall,CORE stream,2264
+iLRN,conf/ilrn,iLRN,inproceedings,,FoR 4601,0,conference,C,core10,CORE stream,2266
+LAK,conf/lak,LAK,inproceedings,,FoR 4608,0,conference,A,core13,CORE stream,2268
+ICLR,conf/iclr,ICLR,inproceedings,,FoR 4611,0,conference,A*,core13,CORE stream,2273
+BigData,conf/bigdataconf,BigData|IEEE BigData|IEEE Big Data,inproceedings,,FoR 4605,0,conference,B,core6,CORE stream,2274
+BDCAT,conf/bdc,BDCAT|BDC,inproceedings,,FoR 4611,0,conference,C,core8,CORE stream,2275
+IDDM,conf/iddm,IDDM,inproceedings,,FoR 4611,0,conference,C,core12,CORE stream,2276
+ICPE,conf/wosp,ICPE,inproceedings,,FoR 4612,0,conference,B,core2,CORE stream,2278
+MEMOCODE,conf/memocode,MEMOCODE,inproceedings,,FoR 4612,0,conference,C,core12,CORE stream,2279
+SANER,conf/saner,SANER,inproceedings,,FoR 4612,0,conference,A,core7,CORE stream,2280
+SEAMS,conf/seams,SEAMS,inproceedings,,FoR 4612,0,conference,A,core16,CORE stream,2281
+SPLC,conf/splc,SPLC|SPLC (A),inproceedings,,FoR 4612,0,conference,B,core19,CORE stream,2282
+SSBSE,conf/ssbse,SSBSE,inproceedings,,FoR 4612,0,conference,B,core16,CORE stream,2283
+ICTSS,conf/pts,ICTSS,inproceedings,,FoR 4612,0,conference,C,core14,CORE stream,2285
+CoDIT,conf/codit,CoDIT,inproceedings,,FoR 4612,0,conference,C,core11,CORE stream,2286
+ECMFA,conf/ecmdafa,ECMFA,inproceedings,,FoR 4612,0,conference,B,core5,CORE stream,2287
+TechDebt,conf/icse,TechDebt,inproceedings,,FoR 4612,0,conference,B,core14,CORE stream,2288
+CASC,conf/casc,CASC,inproceedings,,FoR 4613,1,conference,B,core3,CORE stream,2289
+FSCD,conf/fscd,FSCD,inproceedings,,FoR 4613,1,conference,B,core12,CORE stream,2290
+CALCO,conf/calco,CALCO,inproceedings,,FoR 4613,1,conference,B,core3,CORE stream,2291
+CICM,conf/mkm,CICM,inproceedings,,FoR 4613,1,conference,C,core4,CORE stream,2292
+MFPS,conf/mfps,MFPS,inproceedings,,FoR 4613,1,conference,B,core13,CORE stream,2293
+COMPLEXIS,conf/complexis,COMPLEXIS,inproceedings,,FoR 4613,1,conference,C,core10,CORE stream,2294
+MODELSWARD,conf/modelsward,MODELSWARD,inproceedings,,FoR 4606,0,conference,C,core13,CORE stream,2297
+SIMULTECH,conf/simultech,SIMULTECH,inproceedings,,FoR 4606,0,conference,C,core14,CORE stream,2298
+VEHITS,conf/vehits,VEHITS,inproceedings,,FoR 4606,0,conference,C,core15,CORE stream,2299
+CLOSER,conf/closer,CLOSER,inproceedings,,FoR 4606,0,conference,C,core10,CORE stream,2300
+IoTBDS,conf/iotbd,IoTBDS,inproceedings,,FoR 4604,0,conference,C,core13,CORE stream,2301
+DATA,conf/data,DATA,inproceedings,,FoR 4605,0,conference,C,core11,CORE stream,2302
+ICBC,conf/icbc2,ICBC|IEEE ICBC,inproceedings,,FoR 4606,0,conference,C,core6,CORE stream,2304
+IJCB,conf/icb,IJCB,inproceedings,,FoR 4603,0,conference,B,core15,CORE stream,2305
+PEMWN,conf/pemwn,PEMWN,inproceedings,,FoR 4606,0,conference,C,core9,CORE stream,2306
+ICPM,conf/icpm,ICPM,inproceedings,,FoR 4605,0,conference,B,core14,CORE stream,2307
+RC,conf/rc,RC,inproceedings,,FoR 4613,1,conference,C,core14,CORE stream,2309
+HRI,conf/hri,HRI,inproceedings,,FoR 4608,0,conference,A*,core2,CORE stream,2310
+ASONAM,conf/asunam,ASONAM,inproceedings,,FoR 4605,0,conference,B,core8,CORE stream,2311
+QoMEX,conf/qomex,QoMEX,inproceedings,,FoR 4608,0,conference,B,core14,CORE stream,2312
+ACM_WiSec,conf/wisec,ACM_WiSec|WiSec,inproceedings,,FoR 4604,0,conference,B,coreall,CORE stream,2313
+EvoMUSART,conf/evomusart,EvoMUSART,inproceedings,,FoR 4602,0,conference,C,core10,CORE stream,2314
+ETS,conf/ets,ETS,inproceedings,,FoR CSE,0,conference,B,core6,CORE stream,2316
+ISCAS,conf/iscas,ISCAS,inproceedings,,FoR CSE,0,conference,C,core7,CORE stream,2317
+FPL,conf/fpl,FPL,inproceedings,,FoR CSE,0,conference,B,core5,CORE stream,2318
+FPGA,conf/fpga,FPGA,inproceedings,,FoR CSE,0,conference,A,coreall,CORE stream,2319
+ICCD,conf/iccd,ICCD,inproceedings,,FoR CSE,0,conference,C,core6,CORE stream,2320
+IECON,conf/iecon,IECON,inproceedings,,FoR CSE,0,conference,C,core6,CORE stream,2321
+ETFA,conf/etfa,ETFA,inproceedings,,FoR CSE,0,conference,C,core7,CORE stream,2322
+INDIN,conf/indin,INDIN,inproceedings,,FoR CSE,0,conference,C,core7,CORE stream,2323
+COMMA,conf/comma,COMMA,inproceedings,,FoR 4602,0,conference,C,core11,CORE stream,2326
+MIG,conf/mig,MIG,inproceedings,,FoR 4607,0,conference,C,coreall,CORE stream,2327
+WFCS,conf/wfcs,WFCS,inproceedings,,FoR CSE,0,conference,C,core12,CORE stream,2328
+DDECS,conf/ddecs,DDECS,inproceedings,,FoR CSE,0,conference,C,core16,CORE stream,2329
+AFT,conf/aft,AFT,inproceedings,,FoR 4606,0,conference,B,core2,CORE stream,2330
+ISLPED,conf/islped,ISLPED,inproceedings,,FoR CSE,0,conference,A,core8,CORE stream,2331
+IC2E,conf/ic2e,IC2E,inproceedings,,FoR 4606,0,conference,B,core10,CORE stream,2332
+IPAS,conf/ipas2,IPAS,inproceedings,,FoR 4603,0,conference,C,core12,CORE stream,2333
+DSD,conf/dsd,DSD,inproceedings,,FoR CSE,0,conference,C,core4,CORE stream,2334
+CHIIR,conf/chiir,CHIIR,inproceedings,,FoR 4605,0,conference,B,coreall,CORE stream,2335
+MMSys,conf/mmsys,MMSys,inproceedings,,FoR 4606,0,conference,A,coreall,CORE stream,2336
+CAIN,conf/cain,CAIN,inproceedings,,FoR 4612,0,conference,B,core10,CORE stream,2337
+MM_Asia,conf/mmasia,MM_Asia,inproceedings,,FoR 4603,0,conference,C,coreall,CORE stream,2338
+SmartComp,conf/smartcomp,SmartComp,inproceedings,,FoR 4601,0,conference,B,core7,CORE stream,2339
+NeSy,conf/nesy,NeSy,inproceedings,,FoR 4602,0,conference,C,core13,CORE stream,2340
+CPP,conf/cpp,CPP,inproceedings,,FoR 4613,1,conference,B,core3,CORE stream,2341
+CBMI,conf/cbmi,CBMI,inproceedings,,FoR 4603,0,conference,C,core6,CORE stream,2342
+ICCP,conf/iccp,ICCP,inproceedings,,FoR 4603,0,conference,B,core6,CORE stream,2343
+EMO,conf/emo,EMO,inproceedings,,FoR 4602,0,conference,C,core11,CORE stream,2344
+RO-MAN,conf/ro-man,RO-MAN,inproceedings,,FoR 4608,0,conference,B,core7,CORE stream,2345
+C&C,conf/candc,C&C,inproceedings,,FoR 4608,0,conference,B,core4,CORE stream,2346
+EDUCON,conf/educon,EDUCON,inproceedings,,FoR 4601,0,conference,C,core6,CORE stream,2347
+CHASE,conf/icse-chase,CHASE,inproceedings,,FoR 4608,0,conference,B,core11,CORE stream,2348
+Automotive_UI,conf/automotiveUI,Automotive_UI|AutomotiveUI,inproceedings,,FoR 4608,0,conference,B,core9,CORE stream,2349
+CBMS,conf/cbms,CBMS,inproceedings,,FoR 4601,0,conference,B,core7,CORE stream,2350
+IMX,conf/tvx,IMX,inproceedings,,FoR 4608,0,conference,C,coreall,CORE stream,2351
+SAP,conf/apgv,SAP,inproceedings,,FoR 4608,0,conference,B,core2,CORE stream,2352
+COMPASS,conf/dev,COMPASS,inproceedings,,FoR 4608,0,conference,C,core19,CORE stream,2353
+AIES,conf/aies,AIES|AIES (Main Track I),inproceedings,,FoR 4608,0,conference,C,coreall,CORE stream,2354
+L@S,conf/lats,L@S,inproceedings,,FoR 4601,0,conference,B,coreall,CORE stream,2355
+VLSI-SOC,conf/vlsi,VLSI-SOC,inproceedings,,FoR CSE,0,conference,C,core8,CORE stream,2356
+CSCW,journals/pacmhci,,article,CSCW|CSCW1|CSCW2,FoR 4608,0,conference,A,coreall,Proceedings track,13
+OOPSLA,journals/pacmpl,,article,OOPSLA|OOPSLA1|OOPSLA2,FoR 4612,0,conference,A,coreall,Proceedings track,18
+PODS,journals/pacmmod,,article,2,FoR 4605,1,conference,A*,coreall,Proceedings track,46
+FSE (software engineering),journals/pacmse,,article,FSE,FoR 4612,0,conference,A*,coreall,Proceedings track,52
+AsiaCCS,conf/ccs,AsiaCCS,inproceedings,,FoR 4604,0,conference,A,core2,Historical stream,61
+POPL,journals/pacmpl,,article,POPL,FoR 4612,1,conference,A*,core2,Proceedings track,82
+PLDI,journals/pacmpl,,article,PLDI,FoR 4612,0,conference,A*,core2,Proceedings track,84
+IV-App,conf/grapp,VISIGRAPP (3: IVAPP)|IVAPP,inproceedings,,FoR 4608,0,conference,C,core2,Historical stream,143
+ICAPS,conf/aips,ICAPS,inproceedings,,FoR 4602,0,conference,A*,core10,Historical stream,919
+AAMAS,conf/atal,AAMAS,inproceedings,,FoR 4602,0,conference,A,core15,Historical stream,922
+ICFP,journals/pacmpl,,article,ICFP,FoR 4612,0,conference,A,core12,Proceedings track,1037
+CHI,journals/pacmhci,,article,CHI,FoR 4608,0,conference,A*,core12,Proceedings track,1053
+ALIFE,conf/alife,ALIFE,inproceedings,,FoR 4602,0,conference,C,core15,Historical stream,1240
+VLDB,journals/pvldb,,article,,FoR 4605,0,conference,A*,core15,Proceedings track,1261
+PETS,journals/popets,,article,,FoR 4604,0,conference,A,core19,Proceedings track,1442
+FSE (Fast Software Encryption),journals/tosc,,article,,FoR 4604,1,conference,B,core17,Proceedings track,1475
+CHES,journals/tches,,article,,FoR 4604,0,conference,A,core20,Proceedings track,1894
+DX,conf/safeprocess,DX,inproceedings,,FoR 4612,0,conference,C,core17,Historical stream,2009
+RuleML+RR,conf/ruleml,RuleML+RR,inproceedings,,FoR 4602,0,conference,B,core15,Historical stream,2216
+EvoApplications,conf/evoapps,EvoApplications,inproceedings,,FoR 4602,0,conference,B,core10,Historical stream,2218
+ETRA,journals/pacmhci,,article,ETRA,FoR 4608,0,conference,B,core5,Proceedings track,2263
+SANER,conf/wcre,SANER,inproceedings,,FoR 4612,0,conference,A,core7,Historical stream,2280
+FSCD,conf/rta,FSCD,inproceedings,,FoR 4613,1,conference,B,core12,Historical stream,2290
+JACM,journals/jacm,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Theoretical Computer Science,journals/tcs,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Information and Computation,journals/iandc,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Journal of Computer and System Sciences,journals/jcss,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Theory of Computing Systems,journals/mst,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Theory of Computing,journals/toc,,article,,Foundations,1,journal,,dblp,Journal comparison,
+ACM Trans. Comput. Theory,journals/toct,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Computational Complexity,journals/cc,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Acta Informatica,journals/acta,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Int. J. Found. Comput. Sci.,journals/ijfcs,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Fundamenta Informaticae,journals/fuin,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Inf. Process. Lett.,journals/ipl,,article,,Foundations,1,journal,,dblp,Journal comparison,
+Math. Struct. Comput. Sci.,journals/mscs,,article,,Foundations,1,journal,,dblp,Journal comparison,
+SICOMP,journals/siamcomp,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+TALG,journals/talg,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Algorithmica,journals/algorithmica,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+SIAM J. Discret. Math.,journals/siamdm,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Discret. Math. Theor. Comput. Sci.,journals/dmtcs,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Discret. Appl. Math.,journals/dam,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Discret. Math.,journals/dm,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Discret. Comput. Geom.,journals/dcg,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Comput. Geom.,journals/comgeo,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+J. Comput. Geom.,journals/jocg,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+J. Graph Algorithms Appl.,journals/jgaa,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+J. Graph Theory,journals/jgt,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Eur. J. Comb.,journals/ejc,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Journal of Combinatorial Theory A and B,journals/jct,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+Distributed Comput.,journals/dc,,article,,Algorithms and discrete mathematics,1,journal,,dblp,Journal comparison,
+LMCS,journals/lmcs,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+TOCL,journals/tocl,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Log. Comput.,journals/logcom,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Symb. Log.,journals/jsyml,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Autom. Lang. Comb.,journals/jalc,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Autom. Reason.,journals/jar,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Log. Algebraic Methods Program.,journals/jlap,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Symb. Comput.,journals/jsc,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+Log. J. IGPL,journals/igpl,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+J. Funct. Program.,journals/jfp,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+ACM Trans. Program. Lang. Syst.,journals/toplas,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+Theory and Practice of Logic Programming,journals/tplp,,article,,Logic and languages,1,journal,,dblp,Journal comparison,
+Formal Aspects of Computing,journals/fac,,article,,Verification and formal methods,1,journal,,dblp,Journal comparison,
+Formal Methods in System Design,journals/fmsd,,article,,Verification and formal methods,1,journal,,dblp,Journal comparison,
+STTT,journals/sttt,,article,,Verification and formal methods,1,journal,,dblp,Journal comparison,
+Journal of Cryptology,journals/joc,,article,,Cryptography,1,journal,,dblp,Journal comparison,
+Des. Codes Cryptogr.,journals/dcc,,article,,Cryptography,1,journal,,dblp,Journal comparison,
+Journal of Mathematical Cryptology,journals/jmc,,article,,Cryptography,1,journal,,dblp,Journal comparison,
