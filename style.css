@@ -109,7 +109,7 @@ main>.filters label{min-width:0}
 main>.filters select{text-overflow:ellipsis}
 @media(min-width:721px){
   main>.scores{grid-template-columns:repeat(3,minmax(0,1fr))}
-  main>.scores:has(#coreFilter:not([hidden])),main>.scores:has(#pubFilter:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
+  main>.scores:has(:is(#coreFilter,#pubFilter,#awardFilter):not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
   main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:repeat(5,minmax(0,1fr))}
 }
 main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr}
@@ -122,7 +122,7 @@ main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr
 }
 @media(max-width:720px){
   main>.scores{grid-template-columns:repeat(2,minmax(0,1fr))}
-  main>.scores:has(#coreFilter[hidden]):has(#pubFilter[hidden]) label:has(#limit),
+  main>.scores:has(#coreFilter[hidden]):has(#pubFilter[hidden]):has(#awardFilter[hidden]) label:has(#limit),
   main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])) label:has(#limit){grid-column:span 2}
 }
 @media(max-width:720px){
