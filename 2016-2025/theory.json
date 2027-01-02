@@ -333,7 +333,7 @@
       "output": "179/24",
       "output_rank": 2,
       "output_reason": "",
-      "pending": 2,
+      "pending": 0,
       "person": "p0d60b2e8cb",
       "recognition": 8,
       "recognition_rank": 1,
@@ -460,8 +460,8 @@
       "impact_rank": 11,
       "impact_reason": "",
       "institutions": "uhasselt",
-      "journal_count": 7,
-      "journals": "121/60",
+      "journal_count": 8,
+      "journals": "47/20",
       "matched": 37,
       "mature": "1411897441/28000000",
       "name": "Jan Van den Bussche",
@@ -481,7 +481,7 @@
       "theory_works": "531131641/10000000",
       "valid": 37,
       "vods_topics": "Database systems and architectures (01020502)|Database theory (01020503)",
-      "with_journals": "191/30"
+      "with_journals": "67/10"
     },
     {
       "a_or_higher": "127/105",
