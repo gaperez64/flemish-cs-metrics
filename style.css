@@ -30,6 +30,16 @@ summary{cursor:pointer;font-weight:600}
 details{border-top:1px solid var(--line);padding:15px 0}
 #notice{border-left:4px solid #b45b18;padding:8px 14px;background:#fff2df;font-size:14px}
 #count{font-variant-numeric:tabular-nums}
+#filterNote{margin:12px 0}
+#topicRank:not([hidden]){display:inline-flex;align-items:center;gap:7px;margin-right:8px;font-size:14px;font-weight:600;color:var(--accent);cursor:pointer}
+#within{width:17px;height:17px;accent-color:var(--accent);margin:0}
+#cutoff{margin:12px 0;padding:13px 16px;background:#e6eeea;border-left:4px solid var(--accent);font-variant-numeric:tabular-nums}
+#cutoff.ambiguous{background:#fff2df;border-color:#b45b18}
+#cutoff p{font-size:14px;margin:4px 0}
+#cutoff small{display:block;margin-top:8px}
+#cutoff details{border:none;padding:3px 0;font-size:14px}
+#showall,#cutoff summary{color:var(--accent)}
+#showall{padding:0 3px;border:0;text-decoration:underline}
 #rankings{overflow-anchor:none}
 #head th{white-space:normal;line-height:1.35;vertical-align:bottom;overflow-wrap:normal}
 #head th:first-child{width:7em}
