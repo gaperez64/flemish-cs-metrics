@@ -94,7 +94,9 @@
       "categories": {
         "Dagstuhl talk": 2,
         "ERC-StG": 1,
-        "FWO fundamental": 1
+        "Editorial board": 1,
+        "FWO fundamental": 1,
+        "Steering committee": 1
       },
       "citations": 947,
       "coverage": "43/44",
@@ -121,7 +123,7 @@
       "output_reason": "",
       "pending": 2,
       "person": "p173dc98496",
-      "recognition": 4,
+      "recognition": 6,
       "recognition_rank": 1,
       "recognition_reason": "",
       "relaxed": "3308464691/43000000",
@@ -195,7 +197,7 @@
       "pending": 1,
       "person": "p0d60b2e8cb",
       "recognition": 4,
-      "recognition_rank": 1,
+      "recognition_rank": 2,
       "recognition_reason": "",
       "relaxed": "721360833/10250000",
       "strict": null,
@@ -226,6 +228,7 @@
       "career": null,
       "categories": {
         "Dagstuhl talk": 1,
+        "Editorial board": 1,
         "FWO fundamental": 1
       },
       "citations": 707,
@@ -253,7 +256,7 @@
       "output_reason": "",
       "pending": 0,
       "person": "p75b8b4c189",
-      "recognition": 2,
+      "recognition": 3,
       "recognition_rank": 4,
       "recognition_reason": "",
       "relaxed": "580863913/8500000",
@@ -293,7 +296,8 @@
       },
       "career": null,
       "categories": {
-        "Dagstuhl talk": 2
+        "Dagstuhl talk": 2,
+        "Editorial board": 1
       },
       "citations": 478,
       "coverage": "21/23",
@@ -320,7 +324,7 @@
       "output_reason": "",
       "pending": 0,
       "person": "p5e3bbe03c0",
-      "recognition": 2,
+      "recognition": 3,
       "recognition_rank": 4,
       "recognition_reason": "",
       "relaxed": "123717301/2100000",
@@ -392,7 +396,7 @@
       "pending": 5,
       "person": "p9c688ed832",
       "recognition": 4,
-      "recognition_rank": 1,
+      "recognition_rank": 2,
       "recognition_reason": "",
       "relaxed": "3452086623/52000000",
       "strict": "3452086623/52000000",
@@ -430,44 +434,44 @@
       },
       {
         "changes": {
-          "p0d60b2e8cb": 0,
+          "p0d60b2e8cb": 1,
           "p173dc98496": -3,
           "p5e3bbe03c0": -1,
           "p70a44171eb": 3,
           "p75b8b4c189": -2,
-          "p9c688ed832": -1
+          "p9c688ed832": 0
         },
         "excluded": 0,
         "excluded_total": 0,
         "first": "output",
-        "kendall_tau_b": 0.3892494720807615,
+        "kendall_tau_b": 0.21483446221182986,
         "n": 6,
         "second": "recognition",
-        "spearman": 0.49377071987869414,
+        "spearman": 0.3236694374850748,
         "tied_pairs": [
           0,
-          4
+          2
         ]
       },
       {
         "changes": {
-          "p0d60b2e8cb": -1,
+          "p0d60b2e8cb": 0,
           "p173dc98496": 0,
           "p5e3bbe03c0": -2,
           "p70a44171eb": 2,
           "p75b8b4c189": 1,
-          "p9c688ed832": -4
+          "p9c688ed832": -3
         },
         "excluded": 0,
         "excluded_total": 0,
         "first": "impact",
-        "kendall_tau_b": 0.3892494720807615,
+        "kendall_tau_b": 0.5012804118276031,
         "n": 6,
         "second": "recognition",
-        "spearman": 0.4320493798938574,
+        "spearman": 0.5590653920196746,
         "tied_pairs": [
           0,
-          4
+          2
         ]
       }
     ],
@@ -495,44 +499,44 @@
       },
       {
         "changes": {
-          "p0d60b2e8cb": 0,
+          "p0d60b2e8cb": 1,
           "p173dc98496": -3,
           "p5e3bbe03c0": -1,
           "p70a44171eb": 3,
           "p75b8b4c189": -2,
-          "p9c688ed832": -1
+          "p9c688ed832": 0
         },
         "excluded": 0,
         "excluded_total": 0,
         "first": "output",
-        "kendall_tau_b": 0.3892494720807615,
+        "kendall_tau_b": 0.21483446221182986,
         "n": 6,
         "second": "recognition",
-        "spearman": 0.49377071987869414,
+        "spearman": 0.3236694374850748,
         "tied_pairs": [
           0,
-          4
+          2
         ]
       },
       {
         "changes": {
-          "p0d60b2e8cb": -1,
+          "p0d60b2e8cb": 0,
           "p173dc98496": 0,
           "p5e3bbe03c0": -2,
           "p70a44171eb": 2,
           "p75b8b4c189": 1,
-          "p9c688ed832": -4
+          "p9c688ed832": -3
         },
         "excluded": 0,
         "excluded_total": 0,
         "first": "impact",
-        "kendall_tau_b": 0.3892494720807615,
+        "kendall_tau_b": 0.5012804118276031,
         "n": 6,
         "second": "recognition",
-        "spearman": 0.4320493798938574,
+        "spearman": 0.5590653920196746,
         "tied_pairs": [
           0,
-          4
+          2
         ]
       }
     ],
@@ -675,12 +679,12 @@
       },
       {
         "changes": {
-          "p0d60b2e8cb": 0,
+          "p0d60b2e8cb": -1,
           "p173dc98496": 0,
           "p5e3bbe03c0": -3,
           "p70a44171eb": -5,
           "p75b8b4c189": -3,
-          "p9c688ed832": 0
+          "p9c688ed832": -1
         },
         "excluded": 0,
         "first": "recognition",
@@ -689,27 +693,27 @@
         "second": "fellowships",
         "spearman": null,
         "tied_pairs": [
-          4,
+          2,
           15
         ]
       },
       {
         "changes": {
-          "p0d60b2e8cb": 1,
+          "p0d60b2e8cb": 0,
           "p173dc98496": 0,
           "p5e3bbe03c0": -2,
           "p70a44171eb": -4,
           "p75b8b4c189": -2,
-          "p9c688ed832": 1
+          "p9c688ed832": 0
         },
         "excluded": 0,
         "first": "recognition",
-        "kendall_tau_b": 0.40451991747794525,
+        "kendall_tau_b": 0.6201736729460423,
         "n": 6,
         "second": "erc_only",
-        "spearman": 0.4242640687119285,
+        "spearman": 0.674199862463242,
         "tied_pairs": [
-          4,
+          2,
           10
         ]
       }
