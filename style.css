@@ -31,6 +31,10 @@ details{border-top:1px solid var(--line);padding:15px 0}
 #notice{border-left:4px solid #b45b18;padding:8px 14px;background:#fff2df;font-size:14px}
 #count{font-variant-numeric:tabular-nums}
 #filterNote{margin:12px 0}
+#fieldNote{margin:6px 0 12px;font-size:14px;max-width:none;color:var(--muted)}
+#fieldGuide :is(td,th){min-width:0;font-weight:400;padding:9px 12px;white-space:normal}
+#fieldGuide th{font-weight:600}
+#fieldGuide tbody th{position:static;background:white}
 #topicRank:not([hidden]){display:inline-flex;align-items:center;gap:7px;margin-right:8px;font-size:14px;font-weight:600;color:var(--accent);cursor:pointer}
 #within{width:17px;height:17px;accent-color:var(--accent);margin:0}
 #cutoff{margin:12px 0;padding:13px 16px;background:#e6eeea;border-left:4px solid var(--accent);font-variant-numeric:tabular-nums}
@@ -110,7 +114,7 @@ main>.filters select{text-overflow:ellipsis}
 @media(min-width:721px){
   main>.scores{grid-template-columns:repeat(3,minmax(0,1fr))}
   main>.scores:has(:is(#coreFilter,#pubFilter,#awardFilter):not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
-  main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:repeat(5,minmax(0,1fr))}
+  main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:1fr 1fr 1.8fr 1fr 1fr}
 }
 main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr}
 #theoryNote{font-size:14px;border-left:3px solid var(--accent);padding:7px 12px;background:#e6eeea}
@@ -122,8 +126,9 @@ main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr
 }
 @media(max-width:720px){
   main>.scores{grid-template-columns:repeat(2,minmax(0,1fr))}
-  main>.scores:has(#coreFilter[hidden]):has(#pubFilter[hidden]):has(#awardFilter[hidden]) label:has(#limit),
-  main>.scores:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])) label:has(#limit){grid-column:span 2}
+  main>.scores:has(#coreFilter[hidden]):has(#awardFilter[hidden]) label:has(#limit),
+  main>.scores #pubFilter,.profile .filters #pubFilter{grid-column:span 2}
+  #fieldGuide :is(th,td){padding:6px;font-size:13px}
 }
 @media(max-width:720px){
   #log table,#papers{display:block}
@@ -149,8 +154,6 @@ main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr
 #journalList{line-height:1.75}
 #papers td.journal::before{content:none}
 @media(min-width:721px){
-  .profile .filters:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){max-width:950px;grid-template-columns:2fr 1fr 1.2fr 1fr}
-}
-@media(max-width:600px){
-  .profile .filters:has(#pubFilter:not([hidden])) #coreFilter{grid-column:span 2}
+  .profile .filters:has(#pubFilter:not([hidden])){max-width:950px;grid-template-columns:2fr 1fr 2fr}
+  .profile .filters:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:2fr 1fr 2fr 1fr}
 }
