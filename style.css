@@ -157,3 +157,78 @@ main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr
   .profile .filters:has(#pubFilter:not([hidden])){max-width:950px;grid-template-columns:2fr 1fr 2fr}
   .profile .filters:has(#pubFilter:not([hidden])):has(#coreFilter:not([hidden])){grid-template-columns:2fr 1fr 2fr 1fr}
 }
+#axis span:first-child{float:left}
+#axis span:last-child{float:right}
+#rankings details{display:none}
+#selectedScore{font-size:17px;font-weight:600;background:#e6eeea;padding:12px 16px}
+#jumpPanel{float:right;padding:0 0 0 10px;color:var(--accent);font-size:14px;text-decoration:underline}
+#panelComparison{margin:18px 0 10px;padding-bottom:8px;scroll-margin-top:16px}
+#panelComparison h2{margin:0}
+#panelComparison label{display:block;max-width:48rem;margin:14px 0}
+#panelComparison details{padding:10px 0;font-size:14px}
+.panelLead{display:flex;align-items:center;gap:12px 30px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.panelLead strong{font:normal 44px/1.05 Georgia,serif;color:var(--accent);display:block}
+.panelLead span,.panelLead p{font-size:14px;margin:2px 0}
+.shares,.ranges{background:white;border:1px solid var(--line);table-layout:fixed}
+.shares :is(th,td),.ranges :is(th,td){min-width:0;white-space:normal;overflow-wrap:anywhere}
+.shares :is(th,td){padding:6px 12px;text-align:right;font-size:14px;vertical-align:middle}
+.shares th:first-child,.ranges th:first-child{width:32%;text-align:left}
+.shares :is(th,td):nth-child(n+3){width:11%}
+.shares .plot{padding-inline:16px}
+.shares tbody th,.ranges tbody th{background:transparent;position:static;font-weight:400}
+.shares tbody td,.ranges td{font-weight:400}
+.shares .neither{color:var(--muted)}
+#axis{text-align:center;color:var(--muted);font-size:13px;font-weight:400}
+.paired{position:relative;height:2px;background:linear-gradient(to right,#e1e9e6 min(var(--x),var(--y)),#819790 min(var(--x),var(--y)) max(var(--x),var(--y)),#e1e9e6 max(var(--x),var(--y)))}
+.dot,.square,.paired:before,.paired:after{display:inline-block;width:10px;height:10px;content:""}
+.dot,.paired:before{border-radius:50%;background:var(--accent)}
+.square,.paired:after{border:2px solid #aa5112;background:white}
+.paired:before,.paired:after{box-sizing:border-box;position:absolute;top:50%;transform:translate(-50%,-50%)}
+.paired:before{left:var(--x);margin-top:-2px}
+.paired:after{left:var(--y);margin-top:2px}
+.ranges strong{font:normal 30px/1.3 Georgia,serif;color:var(--ink)}
+.ranges td:nth-child(3) strong{color:var(--accent)}
+.ranges p{margin:4px 0}
+.ranges details{font-size:13px;border:0;padding:4px 0}
+.ranges details div{margin-top:10px}
+.ranges tr:target{background:#e6eeea}
+.ranges tr{scroll-margin:80px}
+#ranges h1{max-width:24ch}
+#ranges .filters{max-width:62rem;margin:20px 0}
+#ranges select{min-width:0;text-overflow:ellipsis}
+@media(max-width:900px){
+ .shares .plot,.shares .dot,.shares .square{display:none}
+ .shares th:first-child{width:43%}
+ .shares :is(th,td):nth-child(n+3){width:19%}
+ .shares :is(th,td){font-size:13px;padding:6px}
+}
+@media(max-width:720px){
+ #jumpPanel:not([hidden]){float:none;display:block;padding:0;margin:6px 0}
+ main{margin-top:12px}
+ #notice,#scopeNote,#fieldNote,#method,#theoryNote{font-size:13px;margin:5px 0}
+ #notice{padding:5px 10px}
+ .population{margin:6px 0}
+ main>.filters{gap:6px}
+ main>.filters :is(select,input){padding:8px}
+ main>.people label:has(#taxonomy){grid-column:span 2;grid-row:2}
+ main>.people label:has(#query){grid-row:1;grid-column:2}
+ #rankings details{display:block;border:0;padding:4px 0 0;font-size:12px}
+ #rankings summary{color:var(--accent)}
+ #rankings.recognition :is(td,th):last-child{display:none}
+ #rankings.recognition th:nth-child(3){width:21%}
+ .stack,.stack tbody,.stack tr,.stack tbody th{display:block;width:100%}
+ .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .stack tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+ .stack td[data-label]{display:grid;grid-template-columns:34% minmax(0,1fr);gap:10px;min-width:0;max-width:none;white-space:normal;padding:4px 0;border:0}
+ .stack td::before{content:attr(data-label);font-size:13px;font-weight:500;color:var(--muted)}
+ .ranges tbody th:first-child{width:100%;font-weight:600;padding:6px 0}
+ .ranges td>*{grid-column:2}
+ .ranges td:before{grid-row:1;align-self:center}
+ .ranges strong{font-size:24px}
+ #ranges .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panelComparison select{font-size:13px;text-overflow:ellipsis}
+ #panelComparison .row{gap:6px}
+ .shares :is(th,td){font-size:12px;padding:6px 3px}
+ .panelLead strong{font-size:36px}
+ .panelLead{gap:4px}
+}

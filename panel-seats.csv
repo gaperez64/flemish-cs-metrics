@@ -1,0 +1,71 @@
+panel,seat,role,name,affiliation,topics,basis,evidence
+phd,1,Chair,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+phd,2,Member,Buzzi Stefano,"University of Cassino and Southern Latium, Politecnico di Milano",networks|signals,Wireless medium access and signal processing,https://stefano-buzzi.github.io/
+phd,3,Member,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
+phd,4,Member,Georgieva Petia,"University of Aveiro, Institute of Electronics and Informatics Engineering of Aveiro (IEETA)",ml|signals,Machine learning and image processing,https://www.cienciavitae.pt/portal/en/6D1E-22DA-1F69
+phd,5,Member,Jardim-Gonçalves Ricardo,University NOVA Lisboa,data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+phd,6,Member,Mangina Eleni,University College Dublin,ai|graphics,"Intelligent agents, robotics and virtual reality",https://people.ucd.ie/eleni.mangina/grants
+phd,7,Member,Marquez-Barja Johann M.,"UAntwerpen,IMEC",networks|computing,Networking and mobile computing,https://www.uantwerpen.be/en/staff/johann-marquez-barja/research/
+phd,8,Member,Moreira Adriano,University of Minho,computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+phd,9,Member,Nallanathan Arumugam,Queen Mary University of London,networks,Wireless networks and mobile communications,https://kclpure.kcl.ac.uk/portal/en/persons/arumugam-nallanathan/
+phd,10,Member,,,,FWO withholds this member’s name and affiliation.,
+phd,11,Member,Petrovic Milica,"University of Belgrade, Faculty of Mechanical Engineering",ai|ml,Swarm intelligence and machine learning,https://mcsecurity.mas.bg.ac.rs/wp-content/themes/mission-4.0/pdf/cv/CV_Milica_Petrovic.pdf#page=1
+phd,12,Member,Verbert Katrien,KU Leuven,hci|graphics,Interactive systems and visual analytics,https://wms.cs.kuleuven.be/cs/onderzoek/augment/katrien-verbert
+phd,13,Member,Roveda Loris,"Politecnico di Milano, SUPSI-IDSIA",ai|ml,Robotics and machine learning,https://www.supsi.ch/en/loris-roveda-nominato-professore-associato-in-intelligenza-integrata-per-la-robotica
+phd,14,Member,Russo Giulia,University of Catania,bio|computing,Computational immunology and simulation,https://www.dsf.unict.it/faculty/giulia.russo
+pd,1,Chair,Loscri Valeria,INRIA/ Villeneuve d'Ascq,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+pd,2,Member,Buzzi Stefano,"University of Cassino and Southern Latium,Politecnico di Milano",networks|signals,Wireless medium access and signal processing,https://stefano-buzzi.github.io/
+pd,3,Member,Calafate Carlos,Universitat Politècnica de València,networks|security,Vehicular networks and network security,https://orcid.org/0000-0001-5729-3041
+pd,4,Member,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
+pd,5,Member,Georgieva Petia,"University of Aveiro, Institute of Electronics and Informatics Engineering of Aveiro (IEETA)",ml|signals,Machine learning and image processing,https://www.cienciavitae.pt/portal/en/6D1E-22DA-1F69
+pd,6,Member,Hao Jin-Kao,Université d'Angers,theory,Combinatorial search algorithms,https://leria-info.univ-angers.fr/~jinkao.hao/
+pd,7,Member,Jardim-Gonçalves Ricardo,"UNINOVA - Institute for the Development of New Technologies,University NOVA Lisboa",data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+pd,8,Member,Mangina Eleni,University College Dublin,ai|graphics,"Intelligent agents, robotics and virtual reality",https://people.ucd.ie/eleni.mangina/grants
+pd,9,Member,Marquez-Barja Johann M.,"UAntwerpen,IMEC",networks|computing,Networking and mobile computing,https://www.uantwerpen.be/en/staff/johann-marquez-barja/research/
+pd,10,Member,Moreira Adriano,"University of Minho,Centro de Computação Gráfica",computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+pd,11,Member,Nallanathan Arumugam,Queen Mary University of London,networks,Wireless networks and mobile communications,https://kclpure.kcl.ac.uk/portal/en/persons/arumugam-nallanathan/
+pd,12,Member,,,,FWO withholds this member’s name and affiliation.,
+pd,13,Member,Petrovic Milica,"University of Belgrade, Faculty of Mechanical Engineering",ai|ml,Swarm intelligence and machine learning,https://mcsecurity.mas.bg.ac.rs/wp-content/themes/mission-4.0/pdf/cv/CV_Milica_Petrovic.pdf#page=1
+pd,14,Member,Roveda Loris,"Politecnico di Milano, SUPSI-IDSIA",ai|ml,Robotics and machine learning,https://www.supsi.ch/en/loris-roveda-nominato-professore-associato-in-intelligenza-integrata-per-la-robotica
+pd,15,Member,Verbert Katrien,KU Leuven,hci|graphics,Interactive systems and visual analytics,https://wms.cs.kuleuven.be/cs/onderzoek/augment/katrien-verbert
+rp,1,Chair,Magnenat-Thalmann Nadia,University of Geneva,graphics,Computer graphics and animation,https://iss.unige.ch/staff/research-teams/miralab/
+rp,2,Member,Bellavista Paolo,University of Bologna,computing|networks,Cloud services and sensor networks,https://www.unibo.it/sitoweb/paolo.bellavista/research
+rp,3,Member,Ciuonzo Domenico,University of Naples Federico II,signals|networks|ml,"Signal processing, sensor networks and machine learning",https://aiforgood.itu.int/speaker/domenico-ciuonzo/
+rp,4,Member,Jungers Raphael,UCLouvain,theory,"Graph theory, automata and combinatorics",https://perso.uclouvain.be/raphael.jungers/content/research
+rp,5,Member,Kompatsiaris Ioannis,"Information Technologies Institute, Centre for Research & Technology - Hellas,Information Technologies Institute - Centre for Research and Technology Hellas",ai|ml|signals,"Reasoning, machine learning and multimedia analysis",https://www.iti.gr/iti/en/people/kompatsiaris-ioannis/
+rp,6,Member,Krikidis Ioannis,University of Cyprus,networks,Cooperative and wireless sensor networks,https://www.ucy.ac.cy/directory//profile/krikidis?lang=en
+rp,7,Member,Parsons Jeffrey,Memorial University of Newfoundland,data,Conceptual modelling and data management,https://www.mun.ca/business/about-us/our-people/faculty-and-instructor-profiles/jeffrey-parsons.php
+rp,8,Member,Radeva Petia,University of Barcelona,ml|signals,Machine learning and computer vision,https://web.ub.edu/en/web/actualitat/w/la-professora-de-la-ub-petia-radeva-distingida-com-a-dona-referent-en-tic
+rp,9,Member,Seatzu Carla,University of Cagliari,theory,Petri nets and discrete event systems,https://orcid.org/0000-0003-2014-352X
+rp,10,Member,Trancoso Isabel,"Instituto Superior Técnico, Universidade de Lisboa, INESC-ID",signals,Speech recognition and synthesis,https://www.hlt.inesc-id.pt/w/Isabel_Trancoso
+rp,11,Member,Vegni Anna Maria,Roma Tre University,networks,Vehicular networking,https://orcid.org/0000-0002-3069-298X
+rp,12,Member,Weyns Daniel,"KU Leuven, Linnaeus University",software,Software engineering for adaptive systems,https://people.cs.kuleuven.be/~danny.weyns/
+sbo,1,Member,Chatzigiannakis Ioannis,Sapienza University of Rome / Spark Works Ltd. (UK),computing|networks,Distributed algorithms and connected devices,https://research.uniroma1.it/en/researcher/e27fa9c894766cb76d1c6ba28b5233d68ac6dc8552f89220af38c78c
+sbo,2,Member,Lazarova-Molnar Sanja,Karlsruhe Institute of Technology / Syddansk University,computing,Simulation and digital twins,https://sydsen.aifb.kit.edu/21_70.php
+sbo,3,Member,Lopelli Emanuele,"Qualcomm Technologies, Inc.",,Wireless circuit design. No clear W&T5 topic.,https://patents.justia.com/inventor/emanuele-lopelli
+sbo,4,Member,Owen Gabrielle,Authority for Digital Infrastructure / ETSI,,Radio spectrum engineering. No clear W&T5 topic.,https://www.etsi.org/speakers/dr-gabrielle-owen-coordinator-engineering-for-spectrum-management-radiocommunications-agency-nl-ministry-of-economic-affairs-and-climate-the-netherlands/
+sbo,5,Member,Poelmans Jonas,Luxair Group,data|ml,Data architecture and machine learning for scheduling,https://medium.com/%40jonaspoelmans120/constraint-programming-vs-machine-learning-for-scheduling-when-to-use-what-ba8d31ae30fa
+sb_a,1,Member,Damljanovic Danica,Sentient Machines,signals,Natural language processing,https://emotional-api.com/press
+sb_a,2,Member,Danudibroto Adriyana,Agfa Radiology Solutions,signals,Medical image enhancement,https://wms.cs.kuleuven.be/cs/studeren/master-artificial-intelligence/MAI_SIP/masters-thesis/thesis-topics-2025-2026/format-3/mai_thesisproposalform2526format3_enhancement.pdf#page=1
+sb_a,3,Member,Diependaele Kevin,AP University of Applied Sciences and Arts,ml|ai,Machine learning and applied AI,https://www.ap.be/expert/kevin-diependaele
+sb_a,4,Member,Garcke Jochen,Fraunhofer SCAI / University of Bonn,ml|computing,Machine learning and scientific computing,https://www.uni-bonn.de/de/forschung-lehre/forschungsprofil/transdisziplinaere-forschungsbereiche/modelling/mitgliederverzeichnis/jochen-garcke
+sb_a,5,Member,Guillaume Florence,,,No affiliation listed. We could not verify a research profile.,
+sb_a,6,Member,Handl Julia,University of Manchester,ml,Machine learning and optimisation,https://research.manchester.ac.uk/en/persons/julia.handl/
+sb_a,7,Member,Hassani Amin,Siemens Digital Industries Software /Connexounds,signals,Signal processing for sound and acoustics,https://blogs.sw.siemens.com/simcenter/physical-test-ai-master-class-2026/
+sb_a,8,Member,Horbach Serge,Radboud Universiteit Nijmegen,,Research on peer review and scientific integrity. No clear W&T5 topic.,https://www.ru.nl/en/people/horbach-s
+sb_a,9,Member,Petitjean Caroline,University of Rouen Normandy,signals|ml,Medical images and machine learning,https://pagesperso.litislab.fr/cpetitjean/
+sb_a,10,Member,Roscher Ribana,Research Center Jülich / University of Bonn,ml,Machine learning for agricultural data,https://lamarr-institute.org/person/roscher-ribana/
+sb_a,11,Member,Schiele Gregor,University Duisburg-Essen,architecture,Embedded systems,https://www.uni-due.de/es/en/en_gregor_schiele.php
+sb_a,12,Member,Shum Pak Ho,Durham University,ai|graphics|signals,"AI, graphics and computer vision",https://www.durham.ac.uk/staff/hubert-shum/
+sb_b,1,Member,Acer Utku Günay,Nokia Bell Labs,networks,Routing and mobile networks,https://www.nokia.com/people/utku-acer/
+sb_b,2,Member,Baunach Marcel,Graz University of Technology,architecture,Embedded systems and architectures,https://www.tugraz.at/en/institutes/iti/about/team/prof-marcel-baunach
+sb_b,3,Member,Correia Nuno,Universidade Nova de Lisboa,hci,Interaction with multimedia systems,https://execed.fct.unl.pt/en/faculty_nova/nuno-corria/
+sb_b,4,Member,Fraga Lamas Paula,University of A Coruña,computing,Edge and fog computing,https://portalinvestigacion.udc.gal/investigadores/213281/detalle?lang=en
+sb_b,5,Member,Hamaekers Jan,University of Bonn,computing,Scientific computing and numerical simulation,https://www.uni-bonn.de/de/forschung-lehre/forschungsprofil/transdisziplinaere-forschungsbereiche/modelling/mitgliederverzeichnis/jan-hamaekers
+sb_b,6,Member,Lemaire Laurens,Agentschap Wegen en Verkeer,security,Security of cyber-physical systems,https://www.cs.kuleuven.be/publicaties/lirias/TEST2/dtaiphd.php?year=2018
+sb_b,7,Member,Mascia Carla,DataKrypto,security,Cryptography,https://datakrypto.ai/company
+sb_b,8,Member,Perez Hernandez Maria,Universidad Politécnica de Madrid,computing|ml,Parallel computing and data mining,https://oeg.etsiinf.upm.es/index.php/en/teachers/43-mperez/index.html
+sb_b,9,Member,Vandeginste Ruben,PeopleWare,software,Software architecture,https://www.manning.com/authors/ruben-vandeginste
+sb_b,10,Member,Vanderhulst Geert,Freelance Software Consultant,hci|computing,Interfaces for mobile computing,https://documentserver.uhasselt.be/bitstream/1942/11092/1/Pervasive%20maps.pdf#page=1
+sb_b,11,Member,Varbanescu Ana Lucia,Universiteit Twente,computing|architecture,High-performance computing and heterogeneous architectures,https://sc24.conference-program.com/presenter/?uid=396063
+sb_b,12,Member,Zimmerling Marco,TU Darmstadt,architecture|networks,Networked embedded systems,https://nes-lab.org/marco-zimmerling/
