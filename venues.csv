@@ -20,7 +20,7 @@ HPDC,conf/hpdc,HPDC,inproceedings,,FoR 4606,0,conference,A,coreall,CORE stream,3
 IWCMC,conf/iwcmc,IWCMC,inproceedings,,FoR 4606,0,conference,B,coreall,CORE stream,34
 ACMMM,conf/mm,ACMMM|ACM Multimedia,inproceedings,,FoR 4603,0,conference,A*,coreall,CORE stream,37
 SIGGRAPH,conf/siggraph,SIGGRAPH|SIGGRAPH (Conference Paper Track),inproceedings,,FoR 4607,0,conference,A*,coreall,CORE stream,38
-SIGMETRICS,conf/sigmetrics,SIGMETRICS,inproceedings,,FoR 4612,0,conference,A*,core18,CORE stream,39
+SIGMETRICS,conf/sigmetrics,SIGMETRICS,inproceedings,,FoR 4612,1,conference,A*,core18,CORE stream,39
 SCA,conf/sca,SCA,inproceedings,,FoR 4607,0,conference,B,coreall,CORE stream,42
 ICMR,conf/mir,ICMR,inproceedings,,FoR 4603,0,conference,B,core13,CORE stream,44
 Mobisys,conf/mobisys,Mobisys,inproceedings,,FoR 4606,0,conference,A,coreall,CORE stream,45
@@ -800,6 +800,7 @@ L@S,conf/lats,L@S,inproceedings,,FoR 4601,0,conference,B,coreall,CORE stream,235
 VLSI-SOC,conf/vlsi,VLSI-SOC,inproceedings,,FoR CSE,0,conference,C,core8,CORE stream,2356
 CSCW,journals/pacmhci,,article,CSCW|CSCW1|CSCW2,FoR 4608,0,conference,A,coreall,Proceedings track,13
 OOPSLA,journals/pacmpl,,article,OOPSLA|OOPSLA1|OOPSLA2,FoR 4612,0,conference,A,coreall,Proceedings track,18
+SIGMETRICS,journals/pomacs,,article,1|2|3,FoR 4612,1,conference,A*,core18,Matching SIGMETRICS abstract required,39
 PODS,journals/pacmmod,,article,2,FoR 4605,1,conference,A*,coreall,Proceedings track,46
 FSE (software engineering),journals/pacmse,,article,FSE,FoR 4612,0,conference,A*,coreall,Proceedings track,52
 AsiaCCS,conf/ccs,AsiaCCS,inproceedings,,FoR 4604,0,conference,A,core2,Historical stream,61
