@@ -4,7 +4,7 @@
 <header><span id="badge">Computer science in Flanders</span></header>
 <nav class="siteNav" aria-label="Site"><a href="index.html">Research rankings</a><a href="panels.html">FWO panels</a><span aria-current="page">Ranking filters</span></nav>
 <h1>How much do the filters change topic overlap?</h1>
-<p>For each FWO panel, see which ranking settings produce the lowest and highest topic overlap. Select a result to see the corresponding ranking. Unlike the <a href="panels.html">faculty comparison</a>, this analysis includes only people with a score in that ranking.</p>
+<p>See which ranking settings give the lowest and highest topic overlap with each panel’s latest roster. Only people with a score in that ranking count here. Select a result to see the ranking or <a href="panels.html#history">compare the 2025 and 2026 rosters</a> with the same faculty group.</p>
 <div class="filters">
 <label>Ranking<select id="metric"><option value="">All rankings</option><option value="output">Research output</option><option value="impact">Citation impact</option><option value="recognition">Scientific recognition</option></select></label>
 <label>Researchers<select id="group"><option value="">All groups</option><option value="cs">CS research · All CS</option><option value="theory">CS research · Theory</option><option value="department-cs">CS departments · All CS</option><option value="department-theory">CS departments · Theory</option></select></label>
@@ -152,6 +152,37 @@ function panelLabel(panel) {
 
 function panelSummary(mix) {
  return mix.known+' of '+mix.total+' seats classified.'+(mix.known&&mix.known<5?' Small sample.':'');
+}
+
+// Compare published names, including chairs. Anonymous seats cannot be matched.
+function rosterChange(earlier,later) {
+ const names=panel=>new Set(panel.members.filter(r=>r.name).map(r=>r.name.toLowerCase()));
+ const before=names(earlier),after=names(later);
+ const both=[...before].filter(name=>after.has(name)).length;
+ return {both,onlyBefore:before.size-both,onlyAfter:after.size-both,
+  unknownBefore:earlier.members.length-before.size,unknownAfter:later.members.length-after.size};
+}
+
+function overlapChange(earlier,later,faculty) {
+ const before=topicOverlap(earlier,faculty),after=topicOverlap(later,faculty);
+ return before==null||after==null?null:after-before;
+}
+
+// Explain how the denominator affects the theory share when the tagged names stay fixed.
+function theoryHistory(panel,mixes) {
+ const old=panel.previous,a=mixes.get(old),b=mixes.get(panel);
+ const tagged=p=>({members:p.members.filter(r=>r.topics.includes('theory'))});
+ const {both,onlyBefore,onlyAfter}=rosterChange(tagged(old),tagged(panel));
+ if(!a.known||!b.known||onlyBefore||onlyAfter)return '';
+ if(!both&&b.total>b.known){
+  const missing=b.total-b.known;
+  const unknown=missing===1?'the one unclassified seat':'all '+missing+' unclassified seats';
+  return 'We assigned no named member to theoretical computer science in either year. Counting '+unknown+' in '+panel.year+' entirely towards this topic would give it '+percentage(missing/b.total)+' of all '+b.total+' seats.';
+ }
+ if(both&&a.known!==b.known){
+  return 'We assigned theoretical computer science to the same '+both+' '+(both===1?'member':'members')+' in both years. Its share moves from '+percentage(a.shares.theory)+' to '+percentage(b.shares.theory)+' because the number of classified seats changes from '+a.known+' to '+b.known+'.';
+ }
+ return '';
 }
 
 function topicGaps(panel,faculty,topics) {

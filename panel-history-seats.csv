@@ -1,0 +1,26 @@
+panel,year,seat,role,name,affiliation,topics,basis,evidence
+phd,2025,1,Chair,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+phd,2025,2,Member,Buzzi Stefano,"University of Cassino and Souther Latium, Politecnico di Milano",networks|signals,Wireless medium access and signal processing,https://stefano-buzzi.github.io/
+phd,2025,3,Member,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
+phd,2025,4,Member,Jardim-Gonçalves Ricardo,University NOVA Lisboa,data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+phd,2025,5,Member,Lustrek Mitja,Jozef Stefan Institute,ai|ml,Artificial intelligence and machine learning for health and activity monitoring,https://dis.ijs.si/mitjal/documents/GjoreskiM-Cognitive_load_monitoring_with_wearables-Lessons_learned_from_a_machine_learning_challenge-IEEE_Access-21.pdf#page=12
+phd,2025,6,Member,Marquez-Barja Johann M.,"UAntwerpen,IMEC",networks|computing,Networking and mobile computing,https://www.uantwerpen.be/en/staff/johann-marquez-barja/research/
+phd,2025,7,Member,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+phd,2025,8,Member,Moreira Adriano,University of Minho,computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+phd,2025,9,Member,Nallanathan Arumugam,Queen Mary University of London,networks,Wireless networks and mobile communications,https://kclpure.kcl.ac.uk/portal/en/persons/arumugam-nallanathan/
+phd,2025,10,Member,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+phd,2025,11,Member,Petrovic Milica,"University of Belgrade, Faculty of Mechanical Engineering",ai|ml,Swarm intelligence and machine learning,https://mcsecurity.mas.bg.ac.rs/wp-content/themes/mission-4.0/pdf/cv/CV_Milica_Petrovic.pdf#page=1
+phd,2025,12,Member,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+rp,2025,1,Chair,Magnenat-Thalmann Nadia,University of Geneva,graphics,Computer graphics and animation,https://iss.unige.ch/staff/research-teams/miralab/
+rp,2025,2,Member,Bellavista Paolo,University of Bologna,computing|networks,Cloud services and sensor networks,https://www.unibo.it/sitoweb/paolo.bellavista/research
+rp,2025,3,Member,Ciuonzo Domenico,University of Naples Federico II,signals|networks|ml,"Signal processing, sensor networks and machine learning",https://aiforgood.itu.int/speaker/domenico-ciuonzo/
+rp,2025,4,Member,Dán György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
+rp,2025,5,Member,Dede Luca,Politecnico di Milano,computing|ml,Scientific computing and machine learning,https://mox.polimi.it/people/people-details/?id_staff=551
+rp,2025,6,Member,Jungers raphael,UCLouvain,theory,"Graph theory, automata and combinatorics",https://perso.uclouvain.be/raphael.jungers/content/research
+rp,2025,7,Member,Kompatsiaris Ioannis,"Information Technologies Institute, Centre for Research & Technology - Hellas,Information Technologies Institute - Centre for Research and Technology Hellas",ai|ml|signals,"Reasoning, machine learning and multimedia analysis",https://www.iti.gr/iti/en/people/kompatsiaris-ioannis/
+rp,2025,8,Member,Krikidis Ioannis,University of Cyprus,networks,Cooperative and wireless sensor networks,https://www.ucy.ac.cy/directory//profile/krikidis?lang=en
+rp,2025,9,Member,Parsons Jeffrey,Memorial University of Newfoundland,data,Conceptual modelling and data management,https://www.mun.ca/business/about-us/our-people/faculty-and-instructor-profiles/jeffrey-parsons.php
+rp,2025,10,Member,Radeva Petia,University of Barcelona,ml|signals,Machine learning and computer vision,https://web.ub.edu/en/web/actualitat/w/la-professora-de-la-ub-petia-radeva-distingida-com-a-dona-referent-en-tic
+rp,2025,11,Member,Seatzu Carla,University of Cagliari,theory,Petri nets and discrete event systems,https://orcid.org/0000-0003-2014-352X
+rp,2025,12,Member,Vegni Anna Maria,Roma Tre University,networks,Vehicular networking,https://orcid.org/0000-0002-3069-298X
+rp,2025,13,Member,Weyns Daniel,"KU Leuven, Linnaeus University",software,Software engineering for adaptive systems,https://people.cs.kuleuven.be/~danny.weyns/

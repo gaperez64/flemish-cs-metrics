@@ -10,10 +10,10 @@
 <p><b>CS research</b> can include faculty from any department. We’re still checking faculty lists. Choose <b>CS departments</b> to see researchers affiliated with a CS department or one of its groups. A group affiliation can differ from a person’s main appointment.</p>
 <p>The department list covers Antwerp Computer Science, Hasselt’s Computer Sciences groups, VUB’s AI Lab, SOFT and WISE, Ghent’s CS groups in Mathematics, Computer Science and Statistics, and KU Leuven’s Computer Science groups across campuses. Antwerp’s Electronics &amp; ICT and KU Leuven’s ESAT appear only under <b>CS research</b>, as does the robotics appointment in KU Leuven’s Mechanical Engineering department.</p>
 <h3>Who appears in Theory?</h3>
-<p><b>All CS</b> includes everyone in the selected group. <b>Theory</b> requires at least one full paper in the selected years at an A or A* conference on our theory list. We use the publication year. Every coauthor qualifies. Select a name to check the papers.</p>
-<p>The list includes all seven <a href="https://csrankings.org/">CSRankings Theory conferences</a>, plus venues such as ICALP, PODS, ICDT and SIGMETRICS. We use <a href="https://portal.core.edu.au/conf-ranks/?source=ICORE2026">ICORE 2026</a> grades for both periods. We use the conference to decide which papers qualify, regardless of each paper’s subject.</p>
+<p><b>All CS</b> includes everyone in the selected staff group. <b>Theory</b> includes anyone with at least one full paper published in the selected years at an A or A* conference on our theory list. Every coauthor qualifies, whatever the paper’s subject. Select a name to check the papers.</p>
+<p>We use <a href="https://portal.core.edu.au/conf-ranks/?source=ICORE2026">ICORE 2026</a> grades for both periods. Our list includes all seven <a href="https://csrankings.org/">CSRankings Theory conferences</a> plus ICALP, PODS, ICDT, SIGMETRICS and others.</p>
 <details><summary>Which conferences qualify a researcher for Theory?</summary><div id="qualifiers"></div></details>
-<p>Once a researcher qualifies, their output can include B and C conferences and selected journals. Changing the ranking, publication type or grade filter keeps the same people.</p>
+<p>The same researchers qualify for all three rankings. Once they qualify, B and C conferences and selected journals can also count towards their output.</p>
 <div class="scroll"><table id="fieldGuide">
 <thead><tr><th scope="col">Measure</th><th scope="col">What changes when you switch from All CS to Theory?</th></tr></thead>
 <tbody><tr><th scope="row">Output</th><td>Theory starts with a smaller set of conferences. Both groups use the same journal list. You can also see all CS conferences for the Theory group.</td></tr>
@@ -23,7 +23,7 @@
 <h3>How do the topic lists differ?</h3>
 <p><a href="https://www.fwo.be/en/evaluation-process/fwo-expert-panels/wt5-computer-science-information-technology-pd/">FWO W&amp;T5</a> groups research into 14 broad areas. With the <a href="https://csrankings.org/">CSRankings</a> list you can choose one of 27 areas or a whole group, such as Theory. Choose <b>Flemish codes</b> for specific disciplines such as database theory (01020503). We use selected codes from the <a href="https://www.researchportal.be/en/disciplines">Flemish Research Discipline Standard</a> by S. Vancauwenbergh and H. Poelmans, ECOOM-Hasselt (VODS 2023, CC BY-NC).</p>
 <p>We assigned topics from research profiles and publications. The labels are our interpretation. Someone can appear in several topics and counts once in each view. Choose <b>Study topics</b> for the terms we started from. <a href="topics.csv">Download the topic mappings</a>.</p>
-<p>Topics filter people. Check <b>Rank within this topic</b> to recalculate ranks. Neither choice changes which work counts. The W&amp;T5 topic “Theoretical computer science” and the CSRankings group “Theory” follow their own topic lists. The Theory ranking uses the publication rule above.</p>
+<p>To find people who work on theory, choose <b>All CS</b> and the W&amp;T5 topic <b>Theoretical computer science</b>. This includes researchers who publish elsewhere. Choosing a topic keeps the original ranks unless you check <b>Rank within this topic</b>. The same work counts either way.</p>
 <h3>How are scores calculated?</h3>
 <p><b>Research output.</b> We split one point equally among the authors of each paper. Four coauthors each earn 0.25 points. All CORE grades carry equal weight.</p>
 <p><b>Citation impact.</b> We average OpenAlex citation percentiles on a scale from 0 to 100. At least five papers and 80% of eligible papers must have a percentile. Recent work has had less time to attract citations.</p>
@@ -212,7 +212,7 @@ const columns={output:['Conference credit','Counted papers'],impact:['Score / 10
 const labels={
  ...titles,pairwise:'Both scores',common:'All three scores',sensitivity:'Alternative measure',
  a_or_higher:'A* and A credit',full:'Conference paper count',with_journals:'Conferences and selected journals',
- mature:'Papers with at least three full years of follow-up',theory_works:'Theory papers only',
+ mature:'Papers with at least three full years of follow-up',theory_works:'Papers tagged as theory',
  relaxed:'At least 3 percentiles and 50% coverage',strict:'At least 5 percentiles and 90% coverage',
  fellowships:'ACM and EATCS fellowships only',erc_only:'ERC grants only',career:'Career distinctions'
 };
@@ -318,7 +318,7 @@ function topicMenu(rows,selected){
    for(const [id,[label,codes]] of Object.entries(data.csGroups)){
     const group=document.createElement('optgroup');
     group.label=label;
-    option(id,label+' · All areas',group);
+    option(id,label+' · All '+codes.length+' areas',group);
     for(const code of codes)option(code,lists[scheme][code],group);
     menu.append(group);
    }
@@ -346,18 +346,17 @@ function variant(){
  const title=[output&&pub!=='conferences'?name:'',grade==='all'||pub==='journals'?'':data.filters[grade][0]].filter(Boolean).join(' · ');
  return {key,pub,grade,name,awards,title:awards==='all'?title:$('awards').selectedOptions[0].text};
 }
-function fieldNote(group,pub){
+function fieldNote(group){
  const theory=group==='theory';
- const requirement='Theory requires one or more full papers at an A or A* conference on our theory list in the selected years.';
- const who=theory?requirement:'All CS includes theorists.';
+ const requirement='One full paper at an A or A* conference on our theory list in the selected years qualifies every coauthor for Theory.';
+ const who=theory?requirement:'All CS includes everyone in the selected staff group.';
  const topicTheory=val('topic')==='theory'||val('topic')==='group-theory';
  let rule;
  if(metric==='impact')rule='Both groups use the same papers. Ranks can change even when scores stay the same.';
  else if(metric==='recognition')rule='Distinctions can cover any subject. Only All CS counts SBO grants, current ELLIS membership and fellowships from AAAI, EurAI, IACR and ISCB.';
  else if(!theory)rule=requirement;
- else if(pub==='cs')rule='We count eligible conferences across all CS areas at the selected CORE grades.';
- else rule='Use Publications to compare the same researchers across all CS conferences.';
- return who+' '+rule+(topicTheory?' Topic labels don’t decide who qualifies for Theory.':'');
+ else rule='Changing the publication or grade filter keeps the same group.';
+ return who+' '+rule+(topicTheory?' The topic filter uses research profiles and publications.':'');
 }
 function showCutoff(result,within){
  const {reference,scored,members,position,boundary,tied}=result;
@@ -445,7 +444,7 @@ function draw(selected=val('topic'),expand=false){
  put('departmentSize',data.analysis[p]['department-'+c].rows.filter(atUniversity).length);
  put('scopeNote',department?'Only faculty affiliated with a CS department or one of its research groups.':'Faculty doing CS research can come from any department, including engineering. Coverage varies by university.');
  const mode=variant(),core=mode.key;
- put('fieldNote',fieldNote(c,mode.pub));
+ put('fieldNote',fieldNote(c));
  const groupName=c==='cs'?'All CS':'Theory';
  put('heading',titles[metric]+' · '+groupName+(mode.title?' · '+mode.title:''));
  $('pubFilter').hidden=metric!=='output';
