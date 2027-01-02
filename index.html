@@ -482,7 +482,6 @@ function draw(selected=val('topic'),expand=false){
  $('includeJournals').hidden=!withJournals;
  put('theoryCoverage',selection.length+' of '+compare.length+' matching researchers qualify for Theory · '+open+' with incomplete publication records.'+journalNote);
  const rows=members.filter(matches);
- if($('panelLink'))$('panelLink').href='panels.html'+(c==='theory'?'?cohort=theory':'');
  const zeros=rows.filter(r=>r[metric]==='0'||r[metric]===0),hide=!expand&&limit!=='full'&&zeros.length>10&&zeros.length<rows.length;
  const rankedHere=selection.filter(r=>r.rank!=null).length;
  const tally=selection.length===reference.length?scored+' of '+counted(reference.length,'researcher')+' ranked':rankedHere+' of '+selection.length+' ranked here · '+scored+(within?' ranked in this topic':' ranked overall');

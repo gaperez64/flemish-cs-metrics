@@ -4,7 +4,7 @@
 <header><span id="badge">Computer science in Flanders</span></header>
 <nav class="siteNav" aria-label="Site"><a href="index.html">Research rankings</a><a href="panels.html">FWO panels</a><span aria-current="page">Ranking filters</span></nav>
 <h1>How much do the filters change topic overlap?</h1>
-<p>See which ranking settings give the lowest and highest topic overlap with each panel’s latest roster. Only people with a score in that ranking count here. Select a result to see the ranking or <a href="panels.html#history">compare W&amp;T5 rosters across years</a> with the same faculty group.</p>
+<p>See which ranking settings give the lowest and highest topic overlap with each panel’s latest roster. Only people with a score in that ranking count here. Select a result to see the ranking. Select a panel name to <a href="panels.html">compare its rosters with All CS</a> across years.</p>
 <div class="filters">
 <label>Ranking<select id="metric"><option value="">All rankings</option><option value="output">Research output</option><option value="impact">Citation impact</option><option value="recognition">Scientific recognition</option></select></label>
 <label>Researchers<select id="group"><option value="">All groups</option><option value="cs">CS research · All CS</option><option value="theory">CS research · Theory</option><option value="department-cs">CS departments · All CS</option><option value="department-theory">CS departments · Theory</option></select></label>
@@ -159,17 +159,32 @@ function editions(panel) {
  return {...panel.history,[panel.year]:panel};
 }
 
-function sharedRosters(programmes,earlier,later) {
- return programmes.flatMap(p=>{
-  const years=editions(p);
-  return years[earlier]&&years[later]?[[years[earlier],years[later]]]:[];
+// Keep missing years on the same axis for all programmes with an archive.
+// Single rosters (including an undated one) have no time axis.
+function rosterSeries(panel,data,faculty) {
+ const records=editions(panel);
+ let years=[panel.year];
+ if(Object.keys(records).length>1){
+  const dated=Object.values(data.panels).filter(p=>p.history)
+   .flatMap(p=>Object.keys(editions(p))).filter(Boolean).map(Number);
+  const first=Math.min(...dated),last=Math.max(...dated);
+  years=Array.from({length:last-first+1},(_,i)=>String(first+i));
+ }
+ return years.map(year=>{
+  const roster=records[year];
+  if(!roster)return {year,roster:null,mix:null,overlap:null};
+  const mix=panelMix(roster,data);
+  return {year,roster,mix,overlap:topicOverlap(mix,faculty)};
  });
 }
 
-function rosterYears(programmes) {
- const available=new Set(programmes.flatMap(p=>Object.keys(editions(p))));
- const first=Math.min(...available),last=Math.max(...available);
- return Array.from({length:last-first+1},(_,i)=>String(first+i));
+function topicShare(mix,id) {
+ return mix?.known?mix.shares[id]:null;
+}
+
+function topicGap(share,reference) {
+ if(share==null||reference==null)return null;
+ return Math.round((share-reference)*1e12)/1e12;
 }
 
 // Compare published names, including chairs. Anonymous seats cannot be matched.
@@ -179,38 +194,6 @@ function rosterChange(earlier,later) {
  const both=[...before].filter(name=>after.has(name)).length;
  return {both,onlyBefore:before.size-both,onlyAfter:after.size-both,
   unknownBefore:earlier.members.length-before.size,unknownAfter:later.members.length-after.size};
-}
-
-function overlapChange(earlier,later,faculty) {
- const before=topicOverlap(earlier,faculty),after=topicOverlap(later,faculty);
- return before==null||after==null?null:after-before;
-}
-
-// Explain how the denominator affects the theory share when the tagged names stay fixed.
-function theoryHistory(old,panel,mixes) {
- const a=mixes.get(old),b=mixes.get(panel);
- const tagged=p=>({members:p.members.filter(r=>r.topics.includes('theory'))});
- const {both,onlyBefore,onlyAfter}=rosterChange(tagged(old),tagged(panel));
- if(!a.known||!b.known||onlyBefore||onlyAfter)return '';
- if(!both){
-  const bounds=[old,panel].flatMap(p=>{
-   const mix=mixes.get(p),missing=mix.total-mix.known;
-   return missing?[percentage(missing/mix.total)+' in '+p.year+' ('+missing+' of '+mix.total+' seats)']:[];
-  });
-  if(bounds.length)return 'No classified seat has the theoretical computer science label in either year. If every unclassified seat counted entirely towards this topic, its share would be '+bounds.join(' and ')+'.';
- }
- if(both&&a.known!==b.known){
-  return 'We assigned theoretical computer science to the same '+both+' '+(both===1?'member':'members')+' in both years. Its share moves from '+percentage(a.shares.theory)+' to '+percentage(b.shares.theory)+' because the number of classified seats changes from '+a.known+' to '+b.known+'.';
- }
- return '';
-}
-
-function topicGaps(panel,faculty,topics) {
- if(!panel.known || !faculty.known)return [];
- return Object.entries(topics).map(([id,label])=>{
-  const x=panel.shares[id],y=faculty.shares[id];
-  return {id,label,panel:x,faculty:y,gap:Math.round((x-y)*1e12)/1e12};
- }).sort((a,b)=>a.gap-b.gap);
 }
 
 function signedPoints(gap) {
@@ -318,7 +301,7 @@ function drawRanges() {
   row.id=panel.panel;
   cell.scope='row';
   const source=document.createElement('a');
-  source.href='panels.html'+($('group').value.endsWith('theory')?'?cohort=theory':'')+'#'+panel.panel;
+  source.href='panels.html#'+panel.panel;
   source.textContent=panelLabel(panel);
   const count=document.createElement('p');
   count.className='meta';count.textContent=panelSummary(mix);
