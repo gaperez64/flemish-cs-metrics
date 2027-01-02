@@ -215,6 +215,13 @@ main>.people{margin-top:10px;grid-template-columns:1fr 1fr minmax(0,2.4fr) 1.2fr
 #overviewTitle{margin:0}
 .rosterViews{display:flex;border-bottom:1px solid var(--line);font-size:15px}
 .rosterViews button{padding:9px 12px}
+#yearOptions{scroll-margin:20px}
+.yearFields{display:grid;grid-template-columns:9rem 9rem 1fr;gap:12px 20px;align-items:center;margin-top:12px}
+.yearFields label{min-width:0}
+.yearFields select{font-size:16px;padding:7px 10px}
+#panels .yearFields p{margin:0}
+#yearCoverage{font-size:15px}
+#panels #missingYears{margin-top:3px}
 .rosterPair>.row{padding:13px 16px 3px;align-items:baseline;gap:4px 12px}
 .rosterPair h3{margin:0;font-size:16px}
 .rosterPair strong{font-size:15px}
@@ -259,7 +266,7 @@ button.panelRow:hover{background:#f5f8f6}
 .selectedYear{background:#edf5f1}
 #yearKey{font-size:15px}
 .dotKey,.otherGap,.barKey{display:inline-block;vertical-align:middle}
-.barKey{width:24px;height:9px;background:var(--accent)}
+.barKey{width:24px;height:9px;background:var(--muted)}
 .dotKey,.otherGap{height:11px;width:11px;background:white;border:2px solid var(--ink);border-radius:50%}
 .otherGap{position:absolute;top:50%;transform:translate(-50%,-50%);z-index:1}
 .neither{color:var(--muted)}
@@ -275,6 +282,8 @@ button.panelRow:hover{background:#f5f8f6}
 #tiles .unknown{background:repeating-linear-gradient(45deg,white,white 3px,#90a29d 3px,#90a29d 5px)}
 .further{padding-top:12px}
 @media(max-width:780px){
+ .yearFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+ .yearFields>div{grid-column:1/-1}
  .siteNav{font-size:14px;gap:14px;margin:5px 0 12px}
  .comparisonGroup{flex-wrap:wrap;padding:10px 12px}
  .comparisonGroup label{display:flex;align-items:center;gap:12px}

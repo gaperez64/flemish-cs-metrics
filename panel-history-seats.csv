@@ -1,26 +1,202 @@
-panel,year,seat,role,name,affiliation,topics,basis,evidence
-phd,2025,1,Chair,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
-phd,2025,2,Member,Buzzi Stefano,"University of Cassino and Souther Latium, Politecnico di Milano",networks|signals,Wireless medium access and signal processing,https://stefano-buzzi.github.io/
-phd,2025,3,Member,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
-phd,2025,4,Member,Jardim-Gonçalves Ricardo,University NOVA Lisboa,data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
-phd,2025,5,Member,Lustrek Mitja,Jozef Stefan Institute,ai|ml,Artificial intelligence and machine learning for health and activity monitoring,https://dis.ijs.si/mitjal/documents/GjoreskiM-Cognitive_load_monitoring_with_wearables-Lessons_learned_from_a_machine_learning_challenge-IEEE_Access-21.pdf#page=12
-phd,2025,6,Member,Marquez-Barja Johann M.,"UAntwerpen,IMEC",networks|computing,Networking and mobile computing,https://www.uantwerpen.be/en/staff/johann-marquez-barja/research/
-phd,2025,7,Member,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
-phd,2025,8,Member,Moreira Adriano,University of Minho,computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
-phd,2025,9,Member,Nallanathan Arumugam,Queen Mary University of London,networks,Wireless networks and mobile communications,https://kclpure.kcl.ac.uk/portal/en/persons/arumugam-nallanathan/
-phd,2025,10,Member,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
-phd,2025,11,Member,Petrovic Milica,"University of Belgrade, Faculty of Mechanical Engineering",ai|ml,Swarm intelligence and machine learning,https://mcsecurity.mas.bg.ac.rs/wp-content/themes/mission-4.0/pdf/cv/CV_Milica_Petrovic.pdf#page=1
-phd,2025,12,Member,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
-rp,2025,1,Chair,Magnenat-Thalmann Nadia,University of Geneva,graphics,Computer graphics and animation,https://iss.unige.ch/staff/research-teams/miralab/
-rp,2025,2,Member,Bellavista Paolo,University of Bologna,computing|networks,Cloud services and sensor networks,https://www.unibo.it/sitoweb/paolo.bellavista/research
-rp,2025,3,Member,Ciuonzo Domenico,University of Naples Federico II,signals|networks|ml,"Signal processing, sensor networks and machine learning",https://aiforgood.itu.int/speaker/domenico-ciuonzo/
-rp,2025,4,Member,Dán György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
-rp,2025,5,Member,Dede Luca,Politecnico di Milano,computing|ml,Scientific computing and machine learning,https://mox.polimi.it/people/people-details/?id_staff=551
-rp,2025,6,Member,Jungers raphael,UCLouvain,theory,"Graph theory, automata and combinatorics",https://perso.uclouvain.be/raphael.jungers/content/research
-rp,2025,7,Member,Kompatsiaris Ioannis,"Information Technologies Institute, Centre for Research & Technology - Hellas,Information Technologies Institute - Centre for Research and Technology Hellas",ai|ml|signals,"Reasoning, machine learning and multimedia analysis",https://www.iti.gr/iti/en/people/kompatsiaris-ioannis/
-rp,2025,8,Member,Krikidis Ioannis,University of Cyprus,networks,Cooperative and wireless sensor networks,https://www.ucy.ac.cy/directory//profile/krikidis?lang=en
-rp,2025,9,Member,Parsons Jeffrey,Memorial University of Newfoundland,data,Conceptual modelling and data management,https://www.mun.ca/business/about-us/our-people/faculty-and-instructor-profiles/jeffrey-parsons.php
-rp,2025,10,Member,Radeva Petia,University of Barcelona,ml|signals,Machine learning and computer vision,https://web.ub.edu/en/web/actualitat/w/la-professora-de-la-ub-petia-radeva-distingida-com-a-dona-referent-en-tic
-rp,2025,11,Member,Seatzu Carla,University of Cagliari,theory,Petri nets and discrete event systems,https://orcid.org/0000-0003-2014-352X
-rp,2025,12,Member,Vegni Anna Maria,Roma Tre University,networks,Vehicular networking,https://orcid.org/0000-0002-3069-298X
-rp,2025,13,Member,Weyns Daniel,"KU Leuven, Linnaeus University",software,Software engineering for adaptive systems,https://people.cs.kuleuven.be/~danny.weyns/
+panel,year,seat,role,name,printed_name,affiliation,topics,basis,evidence
+pd,2019,1,Chair,Slock Dirk,Slock Dirk,Eurocom,signals,Signal processing for wireless communication,https://www.eurecom.fr/en/people/slock-dirk
+pd,2019,2,Member,Achim Alin,Achim Alin,University of Bristol,signals,Signal and image processing,https://www.bristol.ac.uk/person/Alin-Achim-a515a426-727d-480b-8d4e-a4a756d6d8f9/
+pd,2019,3,Member,Berbers Yolande,Berbers Yolande,KU Leuven,software|computing|architecture,"System software, distributed and embedded systems",https://www.kuleuven.be/emeritiforum/hetbestuur/yolande_berbers
+pd,2019,4,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+pd,2019,5,Member,,,University of Florence,,The roster lists an affiliation but leaves the name blank.,
+pd,2019,6,Member,,,Harvard Medical School,,The roster lists an affiliation but leaves the name blank.,
+pd,2019,7,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+pd,2019,8,Member,Moens Marie-Francine,Moens Marie-Francine,KU Leuven,signals|data|ml,"Language processing, information retrieval and statistical learning",https://calculus-project.cs.kuleuven.be/team/sien.html
+pd,2019,9,Member,,,Vrije Universiteit Brussel,,The roster lists an affiliation but leaves the name blank.,
+pd,2019,10,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+pd,2019,11,Member,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+rp,2019,1,Chair,Heskes Tom,Heskes Tom,Radboud University Nijmegen,ai|ml,Artificial intelligence and machine learning,https://www.ru.nl/en/people/heskes-t
+rp,2019,2,Member,Alenya Guillem,Alenya Guillem,Spanish National Research Council,ai|hci,Robotics and human–robot interaction,https://www.iri.upc.edu/people/galenya/
+rp,2019,3,Member,Eeckhout Lieven,Eeckhout Lieven,Universiteit Gent,architecture,Computer architecture,https://www.ugent.be/ea/elis/en/csl/prof-lieven-eeckhout
+rp,2019,4,Member,Huisman Marieke,Huisman Marieke,Twente University,theory|software,Formal methods and software verification,https://mariekehuisman.personalweb.utwente.nl/
+rp,2019,5,Member,Lefèvre Sébastien,Lefèvre Sebastien,Université Bretagne Sud,signals|ml,Image analysis and deep learning for remote sensing,https://cin.philab.esa.int/databases/researchers-db/sbastien-lefvre
+rp,2019,6,Member,Mitrokotsa Katerina,Mitrokotsa Katerina,Chalmers University of Technology,security|theory,Cryptographic protocols and provable security,https://www.unisg.ch/en/university/about-us/organisation/detail/person-id/8ef41c8b-90ff-42fd-87db-f82df58f131e/
+rp,2019,7,Member,Pochet Nathalie,Pochet Nathalie,Harvard Medical School / Broad Institute of MIT and Harvard,bio,Computational biology and gene regulatory networks,https://portals.broadinstitute.org/pochetlab/HMS_R-BioC-meetup_PochetLab_FINAL.pdf#page=1
+rp,2019,8,Member,Preneel Bart,Preneel Bart,KU Leuven,security|theory,Cryptographic algorithms and protocols,https://homes.esat.kuleuven.be/~preneel/
+rp,2019,9,Member,Stavrakakis Ioannis,Stavrakakis Ioannis,National Kapodistrian Univeristy of Athens,networks,Content distribution in computer networks,https://www.di.uoa.gr/en/staff/178
+rp,2019,10,Member,Van Leemput Koen,Van Leemput Koen,Harvard Medical School,signals,Medical image computing,https://users.aalto.fi/~vanlek2/
+phd,2020,1,Chair,Achim Alin,Achim Alin,University of Bristol,signals,Signal and image processing,https://www.bristol.ac.uk/person/Alin-Achim-a515a426-727d-480b-8d4e-a4a756d6d8f9/
+phd,2020,2,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+phd,2020,3,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+phd,2020,4,Member,Frasconi Paolo,Frasconi Paolo,University of Florence,ml|bio,Relational learning and applications to biological data,https://datascience.unifi.it/index.php/steering-group/?staff-category=dinfo
+phd,2020,5,Member,Ignaciuk Przemysław,Ignaciuk Pzremyslaw,Lodz University of Technology,networks,Congestion control in data transmission networks,https://link.springer.com/book/10.1007/978-1-4471-4147-1
+phd,2020,6,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+phd,2020,7,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+phd,2020,8,Member,Moens Marie-Francine,Moens Marie-Francine,KU Leuven,signals|data|ml,"Language processing, information retrieval and statistical learning",https://calculus-project.cs.kuleuven.be/team/sien.html
+phd,2020,9,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+phd,2020,10,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+phd,2020,11,Member,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+phd,2020,12,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+pd,2020,1,Chair,Achim Alin,Achim Alin,University of Bristol,signals,Signal and image processing,https://www.bristol.ac.uk/person/Alin-Achim-a515a426-727d-480b-8d4e-a4a756d6d8f9/
+pd,2020,2,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+pd,2020,3,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+pd,2020,4,Member,Frasconi Paolo,Frasconi Paolo,University of Florence,ml|bio,Relational learning and applications to biological data,https://datascience.unifi.it/index.php/steering-group/?staff-category=dinfo
+pd,2020,5,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+pd,2020,6,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+pd,2020,7,Member,Moens Marie-Francine,Moens Marie-Francine,KU Leuven,signals|data|ml,"Language processing, information retrieval and statistical learning",https://calculus-project.cs.kuleuven.be/team/sien.html
+pd,2020,8,Member,Nowé Ann,Nowé Ann,Vrije Universiteit Brussel,ai|ml,Multi-agent systems and reinforcement learning,https://ai.vub.ac.be/team/ann-nowe/
+pd,2020,9,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+pd,2020,10,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+pd,2020,11,Member,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+pd,2020,12,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+rp,2020,1,Chair,Huisman Marieke,Huisman Marieke,Twente University,theory|software,Formal methods and software verification,https://mariekehuisman.personalweb.utwente.nl/
+rp,2020,2,Member,Alenya Guillem,Alenya Guillem,Spanish National Research Council,ai|hci,Robotics and human–robot interaction,https://www.iri.upc.edu/people/galenya/
+rp,2020,3,Member,Dán György,Dan György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
+rp,2020,4,Member,Delaune Stéphanie,Delaune Stéphanie,IRISA,security|theory|software,Formal verification of security protocols,https://fondation-cnrs.org/en/projets/iot-security-formal-verification-research/
+rp,2020,5,Member,Eeckhout Lieven,Eeckhout Lieven,Universiteit Gent,architecture,Computer architecture,https://www.ugent.be/ea/elis/en/csl/prof-lieven-eeckhout
+rp,2020,6,Member,Lefèvre Sébastien,Lefèvre Sebastien,Université Bretagne Sud,signals|ml,Image analysis and deep learning for remote sensing,https://cin.philab.esa.int/databases/researchers-db/sbastien-lefvre
+rp,2020,7,Member,Mitrokotsa Katerina,Mitrokotsa Katerina,Chalmers University of Technology,security|theory,Cryptographic protocols and provable security,https://www.unisg.ch/en/university/about-us/organisation/detail/person-id/8ef41c8b-90ff-42fd-87db-f82df58f131e/
+rp,2020,8,Member,Pizurica Aleksandra,Pizurica Aleksandra,Universiteit Gent,signals|ml,Statistical image processing and machine learning,https://ai.ugent.be/people/AleksandraPizurica.en.html
+rp,2020,9,Member,Sommer Christoph,Sommer Christoph,Paderborn University,networks,Networking protocols for connected mobile systems,https://www.cms-labs.org/people/sommer/
+rp,2020,10,Member,Stavrakakis Ioannis,Stavrakakis Ioannis,National Kapodistrian Univeristy of Athens,networks,Content distribution in computer networks,https://www.di.uoa.gr/en/staff/178
+rp,2020,11,Member,Van Leemput Koen,Van Leemput Koen,Harvard Medical School,signals,Medical image computing,https://users.aalto.fi/~vanlek2/
+phd,2021,1,Chair,Achim Alin,Achim Alin,University of Bristol,signals,Signal and image processing,https://www.bristol.ac.uk/person/Alin-Achim-a515a426-727d-480b-8d4e-a4a756d6d8f9/
+phd,2021,2,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+phd,2021,3,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+phd,2021,4,Member,Frasconi Paolo,Frasconi Paolo,University of Florence,ml|bio,Relational learning and applications to biological data,https://datascience.unifi.it/index.php/steering-group/?staff-category=dinfo
+phd,2021,5,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+phd,2021,6,Member,Loscri Valeria,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+phd,2021,7,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+phd,2021,8,Member,Moens Marie-Francine,Moens Marie-Francine,KU Leuven,signals|data|ml,"Language processing, information retrieval and statistical learning",https://calculus-project.cs.kuleuven.be/team/sien.html
+phd,2021,9,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+phd,2021,10,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+phd,2021,11,Member,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+phd,2021,12,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+pd,2021,1,Chair,Achim Alin,Achim Alin,University of Bristol,signals,Signal and image processing,https://www.bristol.ac.uk/person/Alin-Achim-a515a426-727d-480b-8d4e-a4a756d6d8f9/
+pd,2021,2,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+pd,2021,3,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+pd,2021,4,Member,Frasconi Paolo,Frasconi Paolo,University of Florence,ml|bio,Relational learning and applications to biological data,https://datascience.unifi.it/index.php/steering-group/?staff-category=dinfo
+pd,2021,5,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+pd,2021,6,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+pd,2021,7,Member,Moens Marie-Francine,Moens Marie-Francine,KU Leuven,signals|data|ml,"Language processing, information retrieval and statistical learning",https://calculus-project.cs.kuleuven.be/team/sien.html
+pd,2021,8,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+pd,2021,9,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+pd,2021,10,Member,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+pd,2021,11,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+rp,2021,1,Chair,Huisman Marieke,Huisman Marieke,Twente University,theory|software,Formal methods and software verification,https://mariekehuisman.personalweb.utwente.nl/
+rp,2021,2,Member,Alenya Guillem,Alenya Guillem,Spanish National Research Council,ai|hci,Robotics and human–robot interaction,https://www.iri.upc.edu/people/galenya/
+rp,2021,3,Member,Dán György,Dan György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
+rp,2021,4,Member,Delaune Stéphanie,Delaune Stéphanie,IRISA,security|theory|software,Formal verification of security protocols,https://fondation-cnrs.org/en/projets/iot-security-formal-verification-research/
+rp,2021,5,Member,Lefèvre Sébastien,Lefèvre Sebastien,Université Bretagne Sud,signals|ml,Image analysis and deep learning for remote sensing,https://cin.philab.esa.int/databases/researchers-db/sbastien-lefvre
+rp,2021,6,Member,Mitrokotsa Katerina,Mitrokotsa Katerina,Chalmers University of Technology,security|theory,Cryptographic protocols and provable security,https://www.unisg.ch/en/university/about-us/organisation/detail/person-id/8ef41c8b-90ff-42fd-87db-f82df58f131e/
+rp,2021,7,Member,Pizurica Aleksandra,Pizurica Aleksandra,Universiteit Gent,signals|ml,Statistical image processing and machine learning,https://ai.ugent.be/people/AleksandraPizurica.en.html
+rp,2021,8,Member,Sommer Christoph,Sommer Christoph,Paderborn University,networks,Networking protocols for connected mobile systems,https://www.cms-labs.org/people/sommer/
+rp,2021,9,Member,Stavrakakis Ioannis,Stavrakakis Ioannis,National Kapodistrian Univeristy of Athens,networks,Content distribution in computer networks,https://www.di.uoa.gr/en/staff/178
+rp,2021,10,Member,Van den Bussche Jan,Van den Bussche Jan,UHasselt,data|theory,Theoretical foundations of databases,https://vdbuss.github.io/
+rp,2021,11,Member,Van Leemput Koen,Van Leemput Koen,Harvard Medical School,signals,Medical image computing,https://users.aalto.fi/~vanlek2/
+phd,2022,1,Chair,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+phd,2022,2,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+phd,2022,3,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+phd,2022,4,Member,Dustdar Schahram,Dustdar Schahram,TU Vienna,computing,Distributed computing and edge systems,https://www.dsg.tuwien.ac.at/team/sd/
+phd,2022,5,Member,Frasconi Paolo,Frasconi Paolo,University of Florence,ml|bio,Relational learning and applications to biological data,https://datascience.unifi.it/index.php/steering-group/?staff-category=dinfo
+phd,2022,6,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+phd,2022,7,Member,Loscri Valeria,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+phd,2022,8,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+phd,2022,9,Member,Moens Marie-Francine,Moens Marie-Francine,KU Leuven,signals|data|ml,"Language processing, information retrieval and statistical learning",https://calculus-project.cs.kuleuven.be/team/sien.html
+phd,2022,10,Member,Moreira Adriano,Moreira Adriano,"University of Minho,Centro de Computação Gráfica",computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+phd,2022,11,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+phd,2022,12,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+phd,2022,13,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+pd,2022,1,Chair,Sicilia Miguel Angel,Sicilia Miguel Angel,Universidad de Alcala,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+pd,2022,2,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+pd,2022,3,Member,Dhaene Tom,Dhaene Tom,Universiteit Gent / Interuniversitair Mirco-Electronica Centrum,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+pd,2022,4,Member,Dustdar Schahram,Dustdar Schahram,TU Vienna,computing,Distributed computing and edge systems,https://www.dsg.tuwien.ac.at/team/sd/
+pd,2022,5,Member,Kwok James,Kwok James,Hong Kong University of Science and Technology,ml|ai,"Machine learning, kernels and artificial intelligence",https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk
+pd,2022,6,Member,Loscri Valeria,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+pd,2022,7,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+pd,2022,8,Member,Moreira Adriano,Moreira Adriano,University of Minho,computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+pd,2022,9,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+pd,2022,10,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+pd,2022,11,Member,Torres-Sospedra Joaquín,Torres-Sospedra Joaquín,Universitat Jaume,signals|ml,Indoor positioning from radio signals using machine learning,https://jtorr.es/
+pd,2022,12,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+rp,2022,1,Chair,Huisman Marieke,Huisman Marieke,Twente University,theory|software,Formal methods and software verification,https://mariekehuisman.personalweb.utwente.nl/
+rp,2022,2,Member,Alenya Guillem,Alenya Guillem,Spanish National Research Council,ai|hci,Robotics and human–robot interaction,https://www.iri.upc.edu/people/galenya/
+rp,2022,3,Member,Dán György,Dan György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
+rp,2022,4,Member,Lefèvre Sébastien,Lefèvre Sebastien,Université Bretagne Sud,signals|ml,Image analysis and deep learning for remote sensing,https://cin.philab.esa.int/databases/researchers-db/sbastien-lefvre
+rp,2022,5,Member,Magnenat-Thalmann Nadia,Magnenat-Thalmann Nadia,University of Geneva,graphics,Computer graphics and animation,https://iss.unige.ch/staff/research-teams/miralab/
+rp,2022,6,Member,Mitrokotsa Katerina,Mitrokotsa Katerina,Chalmers University of Technology,security|theory,Cryptographic protocols and provable security,https://www.unisg.ch/en/university/about-us/organisation/detail/person-id/8ef41c8b-90ff-42fd-87db-f82df58f131e/
+rp,2022,7,Member,Pizurica Aleksandra,Pizurica Aleksandra,Universiteit Gent,signals|ml,Statistical image processing and machine learning,https://ai.ugent.be/people/AleksandraPizurica.en.html
+rp,2022,8,Member,Potkonjak Miodrag,Potkonjak Miodrag,UCLA/Los Angeles,architecture,Embedded systems and system design,https://web.cs.ucla.edu/~miodrag/interests.htm
+rp,2022,9,Member,Sommer Christoph,Sommer Christoph,Paderborn University,networks,Networking protocols for connected mobile systems,https://www.cms-labs.org/people/sommer/
+rp,2022,10,Member,Stavrakakis Ioannis,Stavrakakis Ioannis,National Kapodistrian Univeristy of Athens,networks,Content distribution in computer networks,https://www.di.uoa.gr/en/staff/178
+rp,2022,11,Member,Van den Bussche Jan,Van den Bussche Jan,UHasselt,data|theory,Theoretical foundations of databases,https://vdbuss.github.io/
+rp,2022,12,Member,Van Leemput Koen,Van Leemput Koen,Harvard Medical School,signals,Medical image computing,https://users.aalto.fi/~vanlek2/
+phd,2024,1,Chair,Sicilia Miguel Angel,Sicilia Miguel Angel,University of Alcalá,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+phd,2024,2,Member,Abreu Rui,Abreu Rui,University of Porto,software,Software testing and fault detection,https://2026.msrconf.org/profile/ruiabreu
+phd,2024,3,Member,Cortier Véronique,Cortier Véronique,LORIA,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+phd,2024,4,Member,Dhaene Tom,Dhaene Tom,UGent,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+phd,2024,5,Member,Elouedi Zied,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
+phd,2024,6,Member,Jardim-Gonçalves Ricardo,Jardim-Gonçalves Ricardo,University NOVA Lisboa,data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+phd,2024,7,Member,Loscri Valeria,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+phd,2024,8,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+phd,2024,9,Member,Moreira Adriano,Moreira Adriano,University of Minho,computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+phd,2024,10,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+phd,2024,11,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+phd,2024,12,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+pd,2024,1,Chair,Sicilia Miguel Angel,Sicilia Miguel Angel,Universidad de Alcala,data|ai,Metadata and knowledge representation for the semantic web,https://www.cc.uah.es/msicilia/papers/SICI_IJMSO_06.pdf#page=1
+pd,2024,2,Member,Abreu Rui,Abreu (Maranhão ) Rui,University of Porto,software,Software testing and fault detection,https://2026.msrconf.org/profile/ruiabreu
+pd,2024,3,Member,Cortier Véronique,Cortier Véronique,LORIA/ Vandoeuvre les Nancy,theory|software|security,Formal verification of security protocols,https://members.loria.fr/VCortier/files/Papers/FMSD09.pdf#page=1
+pd,2024,4,Member,Dhaene Tom,Dhaene Tom,UGent,computing|ml,Distributed scientific computing and machine learning,https://www.idlab.ugent.be/people/801000729981
+pd,2024,5,Member,Jardim-Gonçalves Ricardo,Jardim-Gonçalves Ricardo,"UNINOVA - Institute for the Development of New Technologies,University NOVA Lisboa",data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+pd,2024,6,Member,Loscri Valeria,Loscri Valeria,INRIA/ Villeneuve d'Ascq,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+pd,2024,7,Member,Meo Michela,Meo Michela,Politecnico di Torino,networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+pd,2024,8,Member,Moreira Adriano,Moreira Adriano,"University of Minho,Centro de Computação Gráfica",computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+pd,2024,9,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+pd,2024,10,Member,Shu Chi-Wang,Shu Chi-Wang,Brown University,computing,Numerical methods for partial differential equations,https://vivo.brown.edu/display/cshu
+pd,2024,11,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+rp,2024,1,Chair,Huisman Marieke,Huisman Marieke,Twente University,theory|software,Formal methods and software verification,https://mariekehuisman.personalweb.utwente.nl/
+rp,2024,2,Member,Alenya Guillem,Alenya Guillem,CSIC,ai|hci,Robotics and human–robot interaction,https://www.iri.upc.edu/people/galenya/
+rp,2024,3,Member,Bellavista Paolo,Bellavista Paolo,University of Bologna,computing|networks,Cloud services and sensor networks,https://www.unibo.it/sitoweb/paolo.bellavista/research
+rp,2024,4,Member,Ciuonzo Domenico,Ciuonzo Domenico,University of Naples Federico II,signals|networks|ml,"Signal processing, sensor networks and machine learning",https://aiforgood.itu.int/speaker/domenico-ciuonzo/
+rp,2024,5,Member,Dán György,Dán György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
+rp,2024,6,Member,Jungers Raphael,Jungers raphael,UCLouvain,theory,"Graph theory, automata and combinatorics",https://perso.uclouvain.be/raphael.jungers/content/research
+rp,2024,7,Member,Lefèvre Sébastien,Lefèvre Sébastien,Université Bretagne Sud,signals|ml,Image analysis and deep learning for remote sensing,https://cin.philab.esa.int/databases/researchers-db/sbastien-lefvre
+rp,2024,8,Member,Magnenat-Thalmann Nadia,Magnenat-Thalmann Nadia,University of Geneva,graphics,Computer graphics and animation,https://iss.unige.ch/staff/research-teams/miralab/
+rp,2024,9,Member,Panagiotopoulos Panos,Panagiotopoulos Panos,Queen Mary University of London,data,Information systems for digital government,https://www.qmul.ac.uk/business-school/staff/academic/profiles/panagiotopoulosp.html
+rp,2024,10,Member,Parsons Jeffrey,Parsons Jeffrey,Memorial University of Newfoundland,data,Conceptual modelling and data management,https://www.mun.ca/business/about-us/our-people/faculty-and-instructor-profiles/jeffrey-parsons.php
+rp,2024,11,Member,Radeva Petia,Radeva Petia,University of Barcelona,ml|signals,Machine learning and computer vision,https://web.ub.edu/en/web/actualitat/w/la-professora-de-la-ub-petia-radeva-distingida-com-a-dona-referent-en-tic
+rp,2024,12,Member,Vegni Anna Maria,Vegni Anna Maria,Roma Tre University,networks,Vehicular networking,https://orcid.org/0000-0002-3069-298X
+rp,2024,13,Member,Weyns Daniel,Weyns Daniel,"KU Leuven, Linnaeus University",software,Software engineering for adaptive systems,https://people.cs.kuleuven.be/~danny.weyns/
+phd,2025,1,Chair,Loscri Valeria,Loscri Valeria,INRIA,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+phd,2025,2,Member,Buzzi Stefano,Buzzi Stefano,"University of Cassino and Souther Latium, Politecnico di Milano",networks|signals,Wireless medium access and signal processing,https://stefano-buzzi.github.io/
+phd,2025,3,Member,Elouedi Zied,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
+phd,2025,4,Member,Jardim-Gonçalves Ricardo,Jardim-Gonçalves Ricardo,University NOVA Lisboa,data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+phd,2025,5,Member,Lustrek Mitja,Lustrek Mitja,Jozef Stefan Institute,ai|ml,Artificial intelligence and machine learning for health and activity monitoring,https://dis.ijs.si/mitjal/documents/GjoreskiM-Cognitive_load_monitoring_with_wearables-Lessons_learned_from_a_machine_learning_challenge-IEEE_Access-21.pdf#page=12
+phd,2025,6,Member,Marquez-Barja Johann M.,Marquez-Barja Johann M.,"UAntwerpen,IMEC",networks|computing,Networking and mobile computing,https://www.uantwerpen.be/en/staff/johann-marquez-barja/research/
+phd,2025,7,Member,Meo Michela,Meo Michela,"Politecnico di Torino, Italy",networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+phd,2025,8,Member,Moreira Adriano,Moreira Adriano,University of Minho,computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+phd,2025,9,Member,Nallanathan Arumugam,Nallanathan Arumugam,Queen Mary University of London,networks,Wireless networks and mobile communications,https://kclpure.kcl.ac.uk/portal/en/persons/arumugam-nallanathan/
+phd,2025,10,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+phd,2025,11,Member,Petrovic Milica,Petrovic Milica,"University of Belgrade, Faculty of Mechanical Engineering",ai|ml,Swarm intelligence and machine learning,https://mcsecurity.mas.bg.ac.rs/wp-content/themes/mission-4.0/pdf/cv/CV_Milica_Petrovic.pdf#page=1
+phd,2025,12,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+pd,2025,1,Chair,Loscri Valeria,Loscri Valeria,INRIA/ Villeneuve d'Ascq,networks|computing,Communication networks and distributed systems,https://chercheurs.lille.inria.fr/~loscri/home.html
+pd,2025,2,Member,Abreu Rui,Abreu (Maranhão ) Rui,University of Porto,software,Software testing and fault detection,https://2026.msrconf.org/profile/ruiabreu
+pd,2025,3,Member,Buzzi Stefano,Buzzi Stefano,"University of Cassino and Souther Latium,Politecnico di Milano",networks|signals,Wireless medium access and signal processing,https://stefano-buzzi.github.io/
+pd,2025,4,Member,Elouedi Zied,Elouedi Zied,Institut Supérieur de Gestion de Tunis,ai|ml,Decision trees and reasoning under uncertainty,https://www.sciencedirect.com/science/article/pii/S0888613X01000457
+pd,2025,5,Member,Jardim-Gonçalves Ricardo,Jardim-Gonçalves Ricardo,"UNINOVA - Institute for the Development of New Technologies,University NOVA Lisboa",data,Interoperability of industrial information systems,https://novaresearch.unl.pt/en/persons/ricardo-lu%C3%ADs-rosa-jardim-gon%C3%A7alves/
+pd,2025,6,Member,Marquez-Barja Johann M.,Marquez-Barja Johann M.,"UAntwerpen,IMEC",networks|computing,Networking and mobile computing,https://www.uantwerpen.be/en/staff/johann-marquez-barja/research/
+pd,2025,7,Member,Meo Michela,Meo Michela,Politecnico di Torino,networks|ml,Networking and machine learning for networks,https://www.telematica.polito.it/member/michela-meo/
+pd,2025,8,Member,Michiels Wim,Michiels Wim,KU Leuven,computing,Numerical analysis and scientific computing,https://people.cs.kuleuven.be/~wim.michiels/
+pd,2025,9,Member,Moreira Adriano,Moreira Adriano,"University of Minho,Centro de Computação Gráfica",computing|networks,Mobile computing and wireless network simulation,https://algoritmi.uminho.pt/user/adriano-jorge-cardoso-moreira/
+pd,2025,10,Member,Pelckmans Kristiaan,Pelckmans Kristiaan,Uppsala Universiteit,ml,Statistical learning and estimation,https://kristiaanresearch.com/publications/
+pd,2025,11,Member,Petrovic Milica,Petrovic Milica,"University of Belgrade, Faculty of Mechanical Engineering",ai|ml,Swarm intelligence and machine learning,https://mcsecurity.mas.bg.ac.rs/wp-content/themes/mission-4.0/pdf/cv/CV_Milica_Petrovic.pdf#page=1
+pd,2025,12,Member,Verbert Katrien,Verbert Katrien,KU Leuven,hci|graphics,Interactive systems and visual analytics,https://wms.cs.kuleuven.be/cs/onderzoek/augment/katrien-verbert
+pd,2025,13,Member,Zaidi Habib,Zaidi Habib,Geneva University Hospital,signals,Medical imaging and image reconstruction,https://www.hug.ch/sites/interhug/files/structures/pinlab/documents/CMIG2017.pdf#page=1
+rp,2025,1,Chair,Magnenat-Thalmann Nadia,Magnenat-Thalmann Nadia,University of Geneva,graphics,Computer graphics and animation,https://iss.unige.ch/staff/research-teams/miralab/
+rp,2025,2,Member,Bellavista Paolo,Bellavista Paolo,University of Bologna,computing|networks,Cloud services and sensor networks,https://www.unibo.it/sitoweb/paolo.bellavista/research
+rp,2025,3,Member,Ciuonzo Domenico,Ciuonzo Domenico,University of Naples Federico II,signals|networks|ml,"Signal processing, sensor networks and machine learning",https://aiforgood.itu.int/speaker/domenico-ciuonzo/
+rp,2025,4,Member,Dán György,Dán György,KTH Royal Institute of Technology,networks|security,Networked systems and security,https://www.kth.se/profile/gyuri
+rp,2025,5,Member,Dede Luca,Dede Luca,Politecnico di Milano,computing|ml,Scientific computing and machine learning,https://mox.polimi.it/people/people-details/?id_staff=551
+rp,2025,6,Member,Jungers Raphael,Jungers raphael,UCLouvain,theory,"Graph theory, automata and combinatorics",https://perso.uclouvain.be/raphael.jungers/content/research
+rp,2025,7,Member,Kompatsiaris Ioannis,Kompatsiaris Ioannis,"Information Technologies Institute, Centre for Research & Technology - Hellas,Information Technologies Institute - Centre for Research and Technology Hellas",ai|ml|signals,"Reasoning, machine learning and multimedia analysis",https://www.iti.gr/iti/en/people/kompatsiaris-ioannis/
+rp,2025,8,Member,Krikidis Ioannis,Krikidis Ioannis,University of Cyprus,networks,Cooperative and wireless sensor networks,https://www.ucy.ac.cy/directory//profile/krikidis?lang=en
+rp,2025,9,Member,Parsons Jeffrey,Parsons Jeffrey,Memorial University of Newfoundland,data,Conceptual modelling and data management,https://www.mun.ca/business/about-us/our-people/faculty-and-instructor-profiles/jeffrey-parsons.php
+rp,2025,10,Member,Radeva Petia,Radeva Petia,University of Barcelona,ml|signals,Machine learning and computer vision,https://web.ub.edu/en/web/actualitat/w/la-professora-de-la-ub-petia-radeva-distingida-com-a-dona-referent-en-tic
+rp,2025,11,Member,Seatzu Carla,Seatzu Carla,University of Cagliari,theory,Petri nets and discrete event systems,https://orcid.org/0000-0003-2014-352X
+rp,2025,12,Member,Vegni Anna Maria,Vegni Anna Maria,Roma Tre University,networks,Vehicular networking,https://orcid.org/0000-0002-3069-298X
+rp,2025,13,Member,Weyns Daniel,Weyns Daniel,"KU Leuven, Linnaeus University",software,Software engineering for adaptive systems,https://people.cs.kuleuven.be/~danny.weyns/
