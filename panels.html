@@ -10,7 +10,7 @@
 <p id="availability" aria-live="polite"></p>
 </div>
 <div class="chartKey">
-<p id="reading"></p>
+<p id="reading">Read across a row to compare a topic’s share among faculty (All CS) and panel members. We split each person’s contribution equally across their topics. Colour shows the gap in percentage points.</p>
 <div class="gapKey"><span>Below All CS</span><span>Same</span><span>Above All CS</span>
 <div aria-hidden="true"></div><span>−15 or less</span><span>0</span><span>+15 or more</span></div>
 </div>
@@ -249,8 +249,6 @@ function draw(panel){
   if(known&&known<5)availability+=' Each of the '+known+' classified seats accounts for '+percentage(1/known)+'.';
  }
  $('availability').textContent=availability;
- $('reading').textContent=(timeline?'Read across a row to see how a topic’s share changed. ':'')+
-  'Colour shows the gap from All CS in percentage points.';
  $('notation').textContent=(missing.length?'A dash means we couldn’t verify the roster. ':'')+
   'A 0% topic share means we assigned that topic to no one in the group.'+
   (faculty.known&&verified.every(c=>c.mix.known)?'':' We show n/a when nobody in a group has a known topic.');
